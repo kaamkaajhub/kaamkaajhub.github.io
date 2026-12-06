@@ -1127,95 +1127,12 @@ function searchTools() {
 
         tool.style.display = (!query || match) ? "block" : "none";
 
-        if(query && match) found = true;
-
-    });
-
-    if(query && !found) showToast(t("noResults"));
-
-    document.getElementById("calculatorSection").scrollIntoView({
-        behavior: "smooth"
-    });
-
-}
-
-document.getElementById("searchInput").addEventListener("keydown", e => {
-
-    if(e.key === "Enter") searchTools();
-
-});
+    
+            
 
 
-// CATEGORY FILTER
-
-document.querySelectorAll(".category").forEach(category => {
-
-    category.addEventListener("click", () => {
-
-        const selected = category.dataset.key;
-
-        document.querySelectorAll(".tool").forEach(tool => {
-
-            tool.style.display =
-                tool.dataset.category === selected ? "block" : "none";
-
-        });
-
-        document.getElementById("calculatorSection").scrollIntoView({
-            behavior: "smooth"
-        });
-
-    });
-
-});
 
 
-// THEME SYSTEM
-
-function toggleTheme() {
-
-    document.body.classList.toggle("light");
-
-    const light = document.body.classList.contains("light");
-
-    localStorage.setItem("kaamkaajTheme", light ? "light" : "dark");
-
-    document.getElementById("themeBtn").textContent =
-        light ? "🌙" : "☀️";
-
-}
-
-if(localStorage.getItem("kaamkaajTheme") === "light") {
-
-    document.body.classList.add("light");
-
-    document.getElementById("themeBtn").textContent = "🌙";
-
-}
-
-
-// TOAST MESSAGE
-
-function showToast(message) {
-
-    const toast = document.getElementById("toast");
-
-    toast.textContent = message;
-
-    toast.style.display = "block";
-
-    setTimeout(() => {
-
-        toast.style.display = "none";
-
-    }, 2500);
-
-}
-
-
-// INITIALIZE
-
-showWelcome();
 
 </script>
 
@@ -1365,32 +1282,42 @@ showWelcome();
 </div>
 
 <script>
-function enterWebsite() {
+<script>
+const savedVisitorName = localStorage.getItem("kahVisitorName");
 
-    const name = document.getElementById("visitorName")
-        .value.trim();
+if (savedVisitorName) {
+    document.getElementById("welcomeScreen").classList.add("hideWelcome");
+
+    document.getElementById("popupName").textContent =
+        "Welcome Back, " + savedVisitorName + "!";
+
+    document.getElementById("welcomePopup").style.display = "flex";
+
+    setTimeout(function() {
+        document.getElementById("welcomePopup").style.display = "none";
+    }, 2500);
+}
+
+function enterWebsite() {
+    const name = document.getElementById("visitorName").value.trim();
 
     if (!name) {
         alert("Please enter your name!");
         return;
     }
 
-    document.getElementById("popupName").textContent =
-        "Hello, " + name + "!";
+    localStorage.setItem("kahVisitorName", name);
 
-    document.getElementById("welcomePopup").style.display =
-        "flex";
+    document.getElementById("popupName").textContent = "Hello, " + name + "!";
+
+    document.getElementById("welcomePopup").style.display = "flex";
 
     setTimeout(function() {
-
-        document.getElementById("welcomePopup").style.display =
-            "none";
-
-        document.getElementById("welcomeScreen")
-            .classList.add("hideWelcome");
-
+        document.getElementById("welcomePopup").style.display = "none";
+        document.getElementById("welcomeScreen").classList.add("hideWelcome");
     }, 2000);
 }
+</script>
 </script>
 
 <!-- END KAAMKAAJ HUB WELCOME INTRO -->
