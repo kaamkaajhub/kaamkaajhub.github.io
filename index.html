@@ -1,1324 +1,1072 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <head>
-        <meta property="og:type" content="website">
-<meta property="og:title" content="KAAMKAAJ HUB - Free Online Tools">
-<meta property="og:description" content="Free calculators and useful online tools in Hindi, Hinglish and English.">
-<meta property="og:url" content="https://kaamkaajhub.github.io/">
-<meta property="og:image" content="https://kaamkaajhub.github.io/og-image.png">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#080d19">
+  <meta name="description" content="KAAMKAAJ HUB - Free everyday calculators and online tools.">
+  <meta name="author" content="Harsh Singh">
 
-<meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="KAAMKAAJ HUB - Free Online Tools">
-<meta name="twitter:description" content="Your everyday tools, all in one hub.">
-<meta name="twitter:image" content="https://kaamkaajhub.github.io/og-image.png">
-        <link rel="icon" type="image/png" href="favicon.png">
-    <title>KAAMKAAJ HUB - Free Online Tools</title>
+  <title>KAAMKAAJ HUB | Smart Everyday Tools</title>
 
-    <meta name="description" content="KAAMKAAJ HUB offers free online calculators, useful tools and everyday utilities in Hindi, Hinglish and English.">
+  <style>
+    :root {
+      --bg:#080d19;
+      --card:#111a2b;
+      --text:#f7f9ff;
+      --muted:#a3aec2;
+      --accent:#6c8cff;
+      --border:#25324a;
+      --input:#0b1220;
+    }
 
-    <meta name="keywords" content="KAAMKAAJ HUB, online tools, free calculators, Hindi tools, utility tools">
+    body.light {
+      --bg:#f3f6fc;
+      --card:#fff;
+      --text:#172033;
+      --muted:#667085;
+      --accent:#456cf5;
+      --border:#dce3ef;
+      --input:#f8faff;
+    }
 
-    <meta name="author" content="KAAMKAAJ HUB">
+    * {
+      box-sizing:border-box;
+      margin:0;
+      padding:0;
+    }
 
-    <meta name="robots" content="index, follow">
+    body {
+      font-family:Segoe UI,Arial,sans-serif;
+      background:var(--bg);
+      color:var(--text);
+      min-height:100vh;
+      transition:.25s;
+    }
 
-    <!-- Tumhara purana code yahin se continue hoga -->
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="theme-color" content="#080d19">
+    button,input,select {
+      font:inherit;
+    }
 
-<title>KAAMKAAJ | Smart Solutions for Everyday Life</title>
+    button {
+      cursor:pointer;
+    }
 
-<meta name="description" content="KAAMKAAJ is your everyday digital assistant. Calculate discounts, percentages, travel expenses and more in English, Hinglish and Hindi.">
-
-<style>
-* {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
-    font-family: 'Segoe UI', Arial, sans-serif;
-}
-
-:root {
-    --bg: #080d19;
-    --card: #111a2b;
-    --text: #ffffff;
-    --muted: #a3aec2;
-    --accent: #6c8cff;
-    --border: #25324a;
-}
-
-body {
-    background: var(--bg);
-    color: var(--text);
-    transition: 0.3s;
-}
-
-body.light {
-    --bg: #f3f6fc;
-    --card: #ffffff;
-    --text: #172033;
-    --muted: #667085;
-    --border: #dce3ef;
-}
-
-button, input, select {
-    font: inherit;
-}
-
-button {
-    cursor: pointer;
-}
-
-header {
-    padding: 18px 7%;
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    gap: 15px;
-    border-bottom: 1px solid var(--border);
-    position: sticky;
-    top: 0;
-    background: var(--bg);
-    z-index: 10;
-}
-
-.logo {
-    font-size: 27px;
-    font-weight: 900;
-    letter-spacing: 1px;
-}
-
-.logo span {
-    color: var(--accent);
-}
-
-.header-right {
-    display: flex;
-    align-items: center;
-    gap: 12px;
-    flex-wrap: wrap;
-}
-
-select, .theme-btn {
-    background: var(--card);
-    color: var(--text);
-    border: 1px solid var(--border);
-    padding: 10px 13px;
-    border-radius: 9px;
-}
-
-.welcome-user {
-    font-size: 14px;
-    color: var(--muted);
-}
-
-.hero {
-    padding: 85px 7% 65px;
-    text-align: center;
-    background:
-    radial-gradient(ellipse at top, #243b78 0%, transparent 65%);
-}
-
-.badge {
-    display: inline-block;
-    padding: 8px 17px;
-    background: rgba(108,140,255,.15);
-    color: #91aaff;
-    border-radius: 30px;
-    margin-bottom: 22px;
-    font-size: 13px;
-}
-
-.hero h1 {
-    font-size: clamp(38px, 7vw, 70px);
-    font-weight: 900;
-    line-height: 1.15;
-}
-
-.hero h1 span {
-    color: var(--accent);
-}
-
-.hero p {
-    color: var(--muted);
-    margin: 20px auto;
-    font-size: 17px;
-    max-width: 600px;
-    line-height: 1.7;
-}
-
-.search-box {
-    max-width: 650px;
-    margin: 30px auto 0;
-    display: flex;
-    background: var(--card);
-    border: 1px solid var(--border);
-    border-radius: 13px;
-    overflow: hidden;
-}
-
-.search-box input {
-    flex: 1;
-    min-width: 0;
-    padding: 17px;
-    background: transparent;
-    border: none;
-    outline: none;
-    color: var(--text);
-}
-
-.search-box button {
-    border: none;
-    background: var(--accent);
-    color: white;
-    padding: 0 25px;
-    font-weight: bold;
-}
-
-.container {
-    padding: 55px 7%;
-}
-
-.section-title {
-    font-size: 29px;
-    margin-bottom: 10px;
-}
-
-.section-subtitle {
-    color: var(--muted);
-    margin-bottom: 28px;
-}
-
-.categories {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-    gap: 20px;
-}
-
-.category {
-    background: var(--card);
-    border: 1px solid var(--border);
-    padding: 27px;
-    border-radius: 17px;
-    transition: .25s;
-    cursor: pointer;
-}
-
-.category:hover {
-    transform: translateY(-6px);
-    border-color: var(--accent);
-}
-
-.category .icon {
-    font-size: 35px;
-    margin-bottom: 16px;
-}
-
-.category h3 {
-    margin-bottom: 9px;
-    font-size: 19px;
-}
-
-.category p {
-    color: var(--muted);
-    font-size: 14px;
-    line-height: 1.6;
-}
-
-.tools {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
-    gap: 18px;
-}
-
-.tool {
-    background: var(--card);
-    border: 1px solid var(--border);
-    border-radius: 15px;
-    padding: 23px;
-}
-
-.tool h3 {
-    margin-bottom: 17px;
-}
-
-.tool input {
-    width: 100%;
-    padding: 12px;
-    margin-bottom: 12px;
-    background: var(--bg);
-    border: 1px solid var(--border);
-    border-radius: 9px;
-    color: var(--text);
-    outline: none;
-}
-
-.tool button, .primary-btn {
-    width: 100%;
-    padding: 12px;
-    border: none;
-    border-radius: 9px;
-    background: var(--accent);
-    color: white;
-    font-weight: bold;
-}
-
-.result {
-    margin-top: 14px;
-    color: #62d9a0;
-    font-weight: bold;
-    line-height: 1.6;
-}
-
-.social {
-    text-align: center;
-    padding: 55px 7%;
-    background: var(--card);
-    border-top: 1px solid var(--border);
-}
-
-.social h2 {
-    margin-bottom: 15px;
-}
-
-.social p {
-    color: var(--muted);
-    margin-bottom: 25px;
-}
-
-.social-links {
-    display: flex;
-    justify-content: center;
-    gap: 14px;
-    flex-wrap: wrap;
-}
-
-.social-links a {
-    text-decoration: none;
-    color: var(--text);
-    border: 1px solid var(--border);
-    padding: 12px 21px;
-    border-radius: 10px;
-    transition: .2s;
-}
-
-.social-links a:hover {
-    background: var(--accent);
-    color: white;
-}
-
-footer {
-    padding: 25px;
-    text-align: center;
-    color: var(--muted);
-    font-size: 13px;
-}
-
-.modal {
-    position: fixed;
-    inset: 0;
-    background: rgba(0,0,0,.85);
-    display: none;
-    justify-content: center;
-    align-items: center;
-    z-index: 100;
-    padding: 20px;
-}
-
-.modal-box {
-    background: #111a2b;
-    border: 1px solid #34415a;
-    padding: 35px;
-    border-radius: 20px;
-    width: 100%;
-    max-width: 410px;
-    text-align: center;
-    color: white;
-    animation: appear .35s ease;
-}
-
-@keyframes appear {
-    from {opacity:0; transform:translateY(20px);}
-    to {opacity:1; transform:translateY(0);}
-}
-
-.modal-box h2 {
-    margin-bottom: 13px;
-}
-
-.modal-box p {
-    color: #a3aec2;
-    margin-bottom: 22px;
-    line-height: 1.6;
-}
-
-.modal-box input {
-    width: 100%;
-    padding: 14px;
-    border-radius: 9px;
-    border: 1px solid #34415a;
-    background: #080d19;
-    color: white;
-    margin-bottom: 15px;
-    outline: none;
-}
-
-.modal-box button {
-    width: 100%;
-    padding: 13px;
-    background: var(--accent);
-    color: white;
-    border: none;
-    border-radius: 9px;
-    font-weight: bold;
-}
-
-#toast {
-    position: fixed;
-    bottom: 25px;
-    left: 50%;
-    transform: translateX(-50%);
-    background: var(--accent);
-    color: white;
-    padding: 13px 22px;
-    border-radius: 10px;
-    display: none;
-    z-index: 200;
-}
-
-@media(max-width:600px) {
     header {
-        padding: 15px 5%;
+      position:sticky;
+      top:0;
+      z-index:20;
+      display:flex;
+      justify-content:space-between;
+      align-items:center;
+      gap:16px;
+      padding:15px 7%;
+      background:var(--bg);
+      border-bottom:1px solid var(--border);
     }
 
     .logo {
-        font-size: 21px;
+      font-size:25px;
+      font-weight:900;
+      letter-spacing:1px;
+    }
+
+    .logo span {
+      color:var(--accent);
     }
 
     .header-right {
-        gap: 7px;
+      display:flex;
+      align-items:center;
+      gap:10px;
+      flex-wrap:wrap;
     }
 
-    .welcome-user {
-        width: 100%;
-        text-align: right;
-        font-size: 12px;
+    .header-right select,
+    .theme-btn,
+    .name-chip {
+      background:var(--card);
+      color:var(--text);
+      border:1px solid var(--border);
+      border-radius:10px;
+      padding:10px 12px;
     }
 
     .hero {
-        padding: 65px 5%;
+      text-align:center;
+      padding:76px 7% 58px;
+      background:radial-gradient(
+        ellipse at top,
+        #243b78 0%,
+        transparent 67%
+      );
+    }
+
+    .badge {
+      display:inline-block;
+      padding:8px 16px;
+      border-radius:30px;
+      background:rgba(108,140,255,.15);
+      color:#9db2ff;
+      font-size:12px;
+      margin-bottom:20px;
+    }
+
+    .hero h1 {
+      font-size:clamp(38px,7vw,68px);
+      font-weight:900;
+      line-height:1.13;
+    }
+
+    .hero h1 span {
+      color:var(--accent);
+    }
+
+    .hero p {
+      max-width:620px;
+      margin:18px auto;
+      color:var(--muted);
+      font-size:17px;
+      line-height:1.7;
+    }
+
+    .search-box {
+      max-width:650px;
+      margin:28px auto 0;
+      display:flex;
+      background:var(--card);
+      border:1px solid var(--border);
+      border-radius:13px;
+      overflow:hidden;
+    }
+
+    .search-box input {
+      flex:1;
+      min-width:0;
+      padding:16px;
+      background:transparent;
+      border:0;
+      outline:0;
+      color:var(--text);
+    }
+
+    .search-box button,
+    .tool button {
+      border:0;
+      background:var(--accent);
+      color:white;
+      font-weight:700;
+      padding:12px 18px;
     }
 
     .container {
-        padding: 40px 5%;
+      padding:48px 7%;
     }
 
-    .search-box button {
-        padding: 0 15px;
+    .section-title {
+      font-size:28px;
+      margin-bottom:9px;
     }
-}
-</style>
+
+    .section-subtitle {
+      color:var(--muted);
+      margin-bottom:25px;
+    }
+
+    .categories,
+    .tools {
+      display:grid;
+      grid-template-columns:repeat(
+        auto-fit,
+        minmax(220px,1fr)
+      );
+      gap:17px;
+    }
+
+    .category,
+    .tool {
+      background:var(--card);
+      border:1px solid var(--border);
+      border-radius:16px;
+      padding:23px;
+    }
+
+    .category {
+      cursor:pointer;
+      transition:.2s;
+    }
+
+    .category:hover {
+      transform:translateY(-4px);
+      border-color:var(--accent);
+    }
+
+    .category .icon {
+      font-size:32px;
+      margin-bottom:13px;
+    }
+
+    .category h3 {
+      margin-bottom:8px;
+    }
+
+    .category p {
+      color:var(--muted);
+      font-size:14px;
+    }
+
+    .tool h3 {
+      font-size:18px;
+      margin-bottom:15px;
+    }
+
+    .tool input {
+      display:block;
+      width:100%;
+      padding:12px;
+      margin-bottom:11px;
+      background:var(--input);
+      border:1px solid var(--border);
+      border-radius:9px;
+      color:var(--text);
+      outline:none;
+    }
+
+    .tool button {
+      width:100%;
+      border-radius:9px;
+    }
+
+    .result {
+      min-height:22px;
+      margin-top:13px;
+      color:#62d9a0;
+      font-weight:700;
+      line-height:1.65;
+    }
+
+    .filter-row {
+      display:flex;
+      gap:9px;
+      flex-wrap:wrap;
+      margin-bottom:22px;
+    }
+
+    .filter-btn {
+      background:var(--card);
+      color:var(--text);
+      border:1px solid var(--border);
+      border-radius:30px;
+      padding:8px 14px;
+    }
+
+    .filter-btn.active {
+      background:var(--accent);
+      color:white;
+    }
+
+    .social {
+      text-align:center;
+      padding:48px 7%;
+      background:var(--card);
+    }
+
+    .social p {
+      color:var(--muted);
+      margin:12px 0 22px;
+    }
+
+    .social-links {
+      display:flex;
+      justify-content:center;
+      gap:12px;
+      flex-wrap:wrap;
+    }
+
+    .social-links a {
+      text-decoration:none;
+      color:var(--text);
+      border:1px solid var(--border);
+      padding:11px 18px;
+      border-radius:10px;
+    }
+
+    footer {
+      text-align:center;
+      padding:23px;
+      color:var(--muted);
+      font-size:13px;
+    }
+
+    .overlay {
+      position:fixed;
+      inset:0;
+      z-index:1000;
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      padding:20px;
+      background:rgba(3,7,18,.88);
+      backdrop-filter:blur(9px);
+    }
+
+    .welcome-card {
+      width:min(100%,420px);
+      padding:32px 26px;
+      text-align:center;
+      background:#111a2b;
+      color:white;
+      border:1px solid #34415a;
+      border-radius:22px;
+    }
+
+    .profile-photo {
+      width:112px;
+      height:112px;
+      border-radius:50%;
+      object-fit:cover;
+      object-position:center 28%;
+      border:3px solid #6c8cff;
+      margin:0 auto 17px;
+      display:block;
+    }
+
+    .welcome-card h2 {
+      font-size:25px;
+      margin-bottom:9px;
+    }
+
+    .welcome-card p {
+      color:#b7c1d4;
+      line-height:1.6;
+      margin-bottom:19px;
+    }
+
+    .welcome-card input {
+      width:100%;
+      padding:14px;
+      border-radius:10px;
+      border:1px solid #42516d;
+      background:#080d19;
+      color:white;
+      outline:none;
+      margin-bottom:13px;
+    }
+
+    .welcome-card button {
+      width:100%;
+      padding:13px;
+      border:0;
+      border-radius:10px;
+      background:#6c8cff;
+      color:white;
+      font-weight:800;
+    }
+
+    .welcome-error {
+      color:#ff9b9b;
+      font-size:13px;
+      margin-top:10px;
+    }
+
+    .toast {
+      position:fixed;
+      left:50%;
+      bottom:22px;
+      transform:translateX(-50%);
+      z-index:1200;
+      display:none;
+      background:var(--accent);
+      color:white;
+      padding:12px 18px;
+      border-radius:10px;
+    }
+
+    .hidden {
+      display:none!important;
+    }
+
+    @media(max-width:650px) {
+      header {
+        padding:13px 5%;
+        align-items:flex-start;
+      }
+
+      .logo {
+        font-size:20px;
+      }
+
+      .hero {
+        padding:58px 5% 42px;
+      }
+
+      .container {
+        padding:38px 5%;
+      }
+    }
+  </style>
 </head>
 
 <body>
 
 <header>
+  <div class="logo">KAAM<span>KAAJ</span> HUB</div>
 
-    <div class="logo">KAAM<span>KAAJ</span></div>
+  <div class="header-right">
+    <button class="name-chip" id="changeNameBtn" type="button">
+      👤 Guest
+    </button>
 
-    <div class="header-right">
+    <select id="languageSelect">
+      <option value="en">English</option>
+      <option value="hi">Hinglish</option>
+      <option value="hn">हिंदी</option>
+    </select>
 
-        <span class="welcome-user" id="userGreeting"></span>
-
-        <select id="language" onchange="changeLanguage()">
-            <option value="en">English</option>
-            <option value="hi">Hinglish</option>
-            <option value="hn">हिंदी</option>
-        </select>
-
-        <button class="theme-btn" onclick="toggleTheme()" id="themeBtn">
-            ☀️
-        </button>
-
-    </div>
-
+    <button class="theme-btn" id="themeBtn" type="button">
+      ☀️
+    </button>
+  </div>
 </header>
 
+<main>
 
 <section class="hero">
+  <div class="badge" id="heroBadge">
+    YOUR EVERYDAY DIGITAL ASSISTANT
+  </div>
 
-    <div class="badge" id="badge">
-        YOUR EVERYDAY DIGITAL ASSISTANT
-    </div>
+  <h1 id="heroTitle">
+    Smart Solutions<br>
+    <span>For Everyday Life.</span>
+  </h1>
 
-    <h1 id="heroTitle">
-        Smart Solutions<br>
-        <span>For Everyday Life.</span>
-    </h1>
+  <p id="heroDesc">
+    Calculate, plan and simplify your everyday tasks.
+    Everything you need, in one place.
+  </p>
 
-    <p id="heroDesc">
-        Calculate, plan and simplify your everyday tasks.
-        Everything you need, in one place.
-    </p>
-
-    <div class="search-box">
-
-        <input type="text" id="searchInput"
-        placeholder="Search a tool or calculate something...">
-
-        <button onclick="searchTools()" id="searchBtn">
-            Search
-        </button>
-
-    </div>
-
+  <div class="search-box">
+    <input
+      id="searchInput"
+      type="search"
+      placeholder="Search a tool or calculator..."
+    >
+    <button id="searchBtn" type="button">Search</button>
+  </div>
 </section>
-
 
 <section class="container">
+  <h2 class="section-title">Explore Categories</h2>
 
-    <h2 class="section-title" id="catTitle">
-        Explore Categories
-    </h2>
+  <p class="section-subtitle">
+    Choose a category to find the tools you need.
+  </p>
 
-    <p class="section-subtitle" id="catDesc">
-        Everything organized in one place.
-    </p>
+  <div class="categories">
 
-    <div class="categories" id="categories">
+    <article class="category" data-filter="shopping">
+      <div class="icon">🛒</div>
+      <h3>Shopping</h3>
+      <p>Discount and final price calculations.</p>
+    </article>
 
-        <div class="category" data-key="shopping">
-            <div class="icon">🛒</div>
-            <h3 data-en="Shopping" data-hi="Kharidari" data-hn="खरीदारी">Shopping</h3>
-            <p data-en="Discount, GST and final price calculators."
-            data-hi="Discount, GST aur final price ka hisaab."
-            data-hn="छूट, GST और अंतिम कीमत की गणना।">
-            Discount, GST and final price calculators.</p>
-        </div>
+    <article class="category" data-filter="maths">
+      <div class="icon">📊</div>
+      <h3>Maths & Percentage</h3>
+      <p>Percentage and average calculators.</p>
+    </article>
 
-        <div class="category" data-key="finance">
-            <div class="icon">💰</div>
-            <h3 data-en="Finance" data-hi="Paisa" data-hn="वित्त">Finance</h3>
-            <p data-en="Manage savings, budgets and money."
-            data-hi="Savings, budget aur paise ka hisaab."
-            data-hn="बचत, बजट और पैसों का हिसाब।">
-            Manage savings, budgets and money.</p>
-        </div>
+    <article class="category" data-filter="vehicle">
+      <div class="icon">🚗</div>
+      <h3>Vehicle</h3>
+      <p>Fuel requirement and travel fuel cost.</p>
+    </article>
 
-        <div class="category" data-key="maths">
-            <div class="icon">📊</div>
-            <h3 data-en="Maths & Percentage" data-hi="Maths aur Percentage" data-hn="गणित और प्रतिशत">Maths & Percentage</h3>
-            <p data-en="Percentage, average, ratio and more."
-            data-hi="Percentage, average aur ratio."
-            data-hn="प्रतिशत, औसत और अनुपात।">
-            Percentage, average, ratio and more.</p>
-        </div>
+    <article class="category" data-filter="all">
+      <div class="icon">🧰</div>
+      <h3>All Tools</h3>
+      <p>See every available calculator.</p>
+    </article>
 
-        <div class="category" data-key="daily">
-            <div class="icon">🏠</div>
-            <h3 data-en="Daily Life" data-hi="Rozmarra" data-hn="दैनिक जीवन">Daily Life</h3>
-            <p data-en="Useful tools for everyday tasks."
-            data-hi="Roz ke kaam ke useful tools."
-            data-hn="रोजमर्रा के कामों के उपयोगी साधन।">
-            Useful tools for everyday tasks.</p>
-        </div>
-
-        <div class="category" data-key="vehicle">
-            <div class="icon">🚗</div>
-            <h3 data-en="Vehicle" data-hi="Gaadi" data-hn="वाहन">Vehicle</h3>
-            <p data-en="Mileage, fuel cost and travel expenses."
-            data-hi="Mileage, fuel aur travel ka kharcha."
-            data-hn="माइलेज, ईंधन और यात्रा का खर्च।">
-            Mileage, fuel cost and travel expenses.</p>
-        </div>
-
-        <div class="category" data-key="documents">
-            <div class="icon">📄</div>
-            <h3 data-en="Documents" data-hi="Dastavez" data-hn="दस्तावेज़">Documents</h3>
-            <p data-en="PDF and image tools."
-            data-hi="PDF aur image ke tools."
-            data-hn="PDF और इमेज के साधन।">
-            PDF and image tools.</p>
-        </div>
-
-    </div>
-
+  </div>
 </section>
-
 
 <section class="container" id="calculatorSection">
 
-    <h2 class="section-title" id="toolTitle">
-        Popular Calculators
-    </h2>
+  <h2 class="section-title">Popular Calculators</h2>
 
-    <p class="section-subtitle" id="toolDesc">
-        Simple tools. Instant answers.
-    </p>
+  <p class="section-subtitle">
+    Simple tools. Instant answers.
+  </p>
 
-    <div class="tools">
+  <div class="filter-row">
 
-        <div class="tool" data-tool="discount" data-category="shopping">
+    <button class="filter-btn active" data-filter="all" type="button">All</button>
+    <button class="filter-btn" data-filter="shopping" type="button">Shopping</button>
+    <button class="filter-btn" data-filter="maths" type="button">Maths</button>
+    <button class="filter-btn" data-filter="vehicle" type="button">Vehicle</button>
 
-            <h3 id="discountTitle">🛒 Discount Calculator</h3>
+  </div>
 
-            <input type="number" id="price"
-            placeholder="Original Price (₹)" min="0">
+  <div class="tools">
 
-            <input type="number" id="discount"
-            placeholder="Discount (%)" min="0" max="100">
+    <article class="tool" data-tool="discount" data-category="shopping">
 
-            <button onclick="calculateDiscount()" id="discountBtn">
-                Calculate Discount
-            </button>
+      <h3>🛒 Discount Calculator</h3>
 
-            <div class="result" id="discountResult"></div>
+      <input type="number" id="price" min="0" placeholder="Original price (₹)">
 
-        </div>
+      <input type="number" id="discount" min="0" max="100" placeholder="Discount (%)">
 
+      <button id="discountBtn" type="button">Calculate Discount</button>
 
-        <div class="tool" data-tool="percentage" data-category="maths">
+      <div class="result" id="discountResult"></div>
 
-            <h3 id="percentageTitle">📊 Percentage Calculator</h3>
+    </article>
 
-            <input type="number" id="obtained"
-            placeholder="Obtained Marks" min="0">
+    <article class="tool" data-tool="percentage" data-category="maths">
 
-            <input type="number" id="total"
-            placeholder="Total Marks" min="0">
+      <h3>📊 Percentage Calculator</h3>
 
-            <button onclick="calculatePercentage()" id="percentageBtn">
-                Calculate Percentage
-            </button>
+      <input type="number" id="obtained" min="0" placeholder="Obtained marks">
 
-            <div class="result" id="percentageResult"></div>
+      <input type="number" id="total" min="0" placeholder="Total marks">
 
-        </div>
+      <button id="percentageBtn" type="button">Calculate Percentage</button>
 
+      <div class="result" id="percentageResult"></div>
 
-        <div class="tool" data-tool="fuel" data-category="vehicle">
+    </article>
 
-            <h3 id="fuelTitle">🚗 Fuel Cost Calculator</h3>
+    <article class="tool" data-tool="fuel" data-category="vehicle">
 
-            <input type="number" id="distance"
-            placeholder="Distance (KM)" min="0">
+      <h3>🚗 Fuel Cost Calculator</h3>
 
-            <input type="number" id="mileage"
-            placeholder="Mileage (KM/L)" min="0">
+      <input type="number" id="distance" min="0" placeholder="Distance (KM)">
 
-            <input type="number" id="fuelPrice"
-            placeholder="Fuel Price (₹/L)" min="0">
+      <input type="number" id="mileage" min="0" placeholder="Mileage (KM/L)">
 
-            <button onclick="calculateFuel()" id="fuelBtn">
-                Calculate Fuel Cost
-            </button>
+      <input type="number" id="fuelPrice" min="0" placeholder="Fuel price (₹/L)">
 
-            <div class="result" id="fuelResult"></div>
+      <button id="fuelBtn" type="button">Calculate Fuel Cost</button>
 
-        </div>
+      <div class="result" id="fuelResult"></div>
 
+    </article>
 
-        <div class="tool" data-tool="average" data-category="maths">
+    <article class="tool" data-tool="average" data-category="maths">
 
-            <h3 id="averageTitle">📈 Average Calculator</h3>
+      <h3>📈 Average Calculator</h3>
 
-            <input type="text" id="averageNumbers"
-            placeholder="Enter numbers: 10, 20, 30">
+      <input
+        type="text"
+        id="averageNumbers"
+        placeholder="Numbers, e.g. 10, 20, 30"
+      >
 
-            <button onclick="calculateAverage()" id="averageBtn">
-                Calculate Average
-            </button>
+      <button id="averageBtn" type="button">Calculate Average</button>
 
-            <div class="result" id="averageResult"></div>
+      <div class="result" id="averageResult"></div>
 
-        </div>
+    </article>
 
-    </div>
+  </div>
+
+  <p class="hidden" id="noResults">
+    No matching calculators found.
+  </p>
 
 </section>
 
+</main>
 
 <section class="social">
 
-    <h2>Connect With Harsh Singh</h2>
+  <h2>Connect With Harsh Singh</h2>
 
-    <p>Explore my work and follow my journey.</p>
+  <p>Explore my work and follow my journey.</p>
 
-    <div class="social-links">
+  <div class="social-links">
 
-        <a href="https://www.instagram.com/harshu_singh72/"
-        target="_blank" rel="noopener noreferrer">
-            📸 Instagram
-        </a>
+    <a
+      href="https://www.instagram.com/harshu_singh72/"
+      target="_blank"
+      rel="noopener noreferrer"
+    >
+      📸 Instagram
+    </a>
 
-        <a href="https://x.com/legacyholderboy"
-        target="_blank" rel="noopener noreferrer">
-            𝕏 Twitter / X
-        </a>
+    <a
+      href="https://x.com/legacyholderboy"
+      target="_blank"
+      rel="noopener noreferrer"
+    >
+      𝕏 Twitter / X
+    </a>
 
-        <a href="https://www.linkedin.com/"
-        target="_blank" rel="noopener noreferrer">
-            💼 Harsh Singh · LinkedIn
-        </a>
+    <a
+      href="https://www.linkedin.com/"
+      target="_blank"
+      rel="noopener noreferrer"
+    >
+      💼 LinkedIn
+    </a>
 
-    </div>
+  </div>
 
 </section>
 
-
 <footer>
-    © 2026 KAAMKAAJ. All Rights Reserved.
-    <br><br>
-    Made with ❤️ by Harsh Singh
+  © 2026 KAAMKAAJ HUB. All Rights Reserved.
+  <br><br>
+  Made with ❤️ by Harsh Singh
 </footer>
 
+<div class="overlay" id="welcomeOverlay">
 
-<!-- NAME POPUP -->
+  <form class="welcome-card" id="welcomeForm">
 
-<div class="modal" id="nameModal">
+    <img
+      class="profile-photo"
+      src="harsh.jpg"
+      alt="Harsh Singh"
+      onerror="this.style.display='none'"
+    >
 
-    <div class="modal-box">
+    <h2 id="welcomeTitle">
+      Welcome to KAAMKAAJ HUB 👋
+    </h2>
 
-        <h2 id="nameHeading">Welcome to KAAMKAAJ! 👋</h2>
+    <p id="welcomeText">
+      Enter your name and explore your everyday digital tools.
+    </p>
 
-        <p id="nameDesc">
-            Before we begin, what should we call you?
-        </p>
+    <input
+      id="visitorName"
+      type="text"
+      maxlength="30"
+      placeholder="Enter your name"
+      autocomplete="given-name"
+      required
+    >
 
-        <input type="text" id="nameInput"
-        placeholder="Enter your name" maxlength="30">
+    <button id="exploreBtn" type="submit">
+      LET'S EXPLORE →
+    </button>
 
-        <button onclick="saveName()" id="nameButton">
-            Let's Start →
-        </button>
+    <p class="welcome-error" id="welcomeError"></p>
 
-    </div>
-
-</div>
-
-
-<!-- NAMASTE POPUP -->
-
-<div class="modal" id="namasteModal">
-
-    <div class="modal-box">
-
-        <h2 id="namasteHeading">🙏 Namaste!</h2>
-
-        <p id="namasteDesc">
-            Welcome to KAAMKAAJ.
-            Your everyday digital assistant.
-        </p>
-
-        <button onclick="closeNamaste()" id="continueBtn">
-            Continue →
-        </button>
-
-    </div>
+  </form>
 
 </div>
 
-
-<div id="toast"></div>
-
+<div class="toast" id="toast"></div>
 
 <script>
+"use strict";
+
+const $ = id => document.getElementById(id);
+
+let currentLanguage = localStorage.getItem("kahLanguage") || "en";
+let activeCategory = "all";
 
 const translations = {
 
-en: {
-    greeting: "🙏 Hello, ",
-    heroTitle: "Smart Solutions",
-    heroSub: "For Everyday Life.",
-    badge: "YOUR EVERYDAY DIGITAL ASSISTANT",
-    heroDesc: "Calculate, plan and simplify your everyday tasks. Everything you need, in one place.",
-    search: "Search",
-    placeholder: "Search a tool or calculate something...",
-    categories: "Explore Categories",
-    catDesc: "Everything organized in one place.",
-    tools: "Popular Calculators",
-    toolDesc: "Simple tools. Instant answers.",
-    discount: "Calculate Discount",
-    percentage: "Calculate Percentage",
-    fuel: "Calculate Fuel Cost",
-    average: "Calculate Average",
-    nameHeading: "Welcome to KAAMKAAJ! 👋",
-    nameDesc: "Before we begin, what should we call you?",
-    namePlaceholder: "Enter your name",
-    start: "Let's Start →",
-    namaste: "🙏 Namaste, ",
-    welcome: "Welcome to KAAMKAAJ. Your everyday digital assistant.",
-    continue: "Continue →",
-    invalid: "Please enter valid numbers.",
-    priceResult: "Original Price: ",
-    saved: "You Save: ",
-    final: "Final Price: ",
-    percentageResult: "Percentage: ",
-    fuelResult: "Fuel Required: ",
-    costResult: "Estimated Cost: ",
-    averageResult: "Average: ",
-    change: "Change Name",
-    enterName: "Please enter your name.",
-    noResults: "No matching tools found."
-},
+  en: {
+    greeting:"👤 Hello, ",
+    badge:"YOUR EVERYDAY DIGITAL ASSISTANT",
+    title:"Smart Solutions",
+    subtitle:"For Everyday Life.",
+    desc:"Calculate, plan and simplify your everyday tasks. Everything you need, in one place.",
+    search:"Search",
+    searchPlaceholder:"Search a tool or calculator...",
+    categories:"Explore Categories",
+    tools:"Popular Calculators",
+    name:"Enter your name",
+    welcome:"Enter your name and explore your everyday digital tools.",
+    explore:"LET'S EXPLORE →",
+    changeName:"Change name"
+  },
 
-hi: {
-    greeting: "🙏 Namaste, ",
-    heroTitle: "Smart Solutions",
-    heroSub: "Har Roz Ke Liye.",
-    badge: "Aapka Everyday Digital Assistant",
-    heroDesc: "Apne daily kaam ka hisaab lagao, planning karo aur samay bachao.",
-    search: "Search",
-    placeholder: "Koi tool ya calculation search karo...",
-    categories: "Categories Explore Karo",
-    catDesc: "Saare useful tools ek hi jagah.",
-    tools: "Popular Calculators",
-    toolDesc: "Aasan tools, turant jawab.",
-    discount: "Discount Nikalo",
-    percentage: "Percentage Nikalo",
-    fuel: "Fuel Ka Kharcha Nikalo",
-    average: "Average Nikalo",
-    nameHeading: "KAAMKAAJ mein Swagat Hai! 👋",
-    nameDesc: "Shuru karne se pehle apna naam batao.",
-    namePlaceholder: "Apna naam likho",
-    start: "Shuru Karein →",
-    namaste: "🙏 Namaste, ",
-    welcome: "KAAMKAAJ mein aapka swagat hai!",
-    continue: "Aage Badhein →",
-    invalid: "Sahi numbers enter karo.",
-    priceResult: "Original Price: ",
-    saved: "Aapki Bachat: ",
-    final: "Final Price: ",
-    percentageResult: "Percentage: ",
-    fuelResult: "Fuel Lagega: ",
-    costResult: "Andazee Kharcha: ",
-    averageResult: "Average: ",
-    change: "Naam Badlein",
-    enterName: "Apna naam enter karo.",
-    noResults: "Koi matching tool nahi mila."
-},
+  hi: {
+    greeting:"👤 Namaste, ",
+    badge:"AAPKA EVERYDAY DIGITAL ASSISTANT",
+    title:"Smart Solutions",
+    subtitle:"Har Roz Ke Liye.",
+    desc:"Daily calculations aur planning aasaan banao.",
+    search:"Search",
+    searchPlaceholder:"Koi tool ya calculator search karo...",
+    categories:"Categories Explore Karo",
+    tools:"Popular Calculators",
+    name:"Apna naam likho",
+    welcome:"Apna naam likho aur daily-use tools explore karo.",
+    explore:"CHALO EXPLORE KAREIN →",
+    changeName:"Naam badlo"
+  },
 
-hn: {
-    greeting: "🙏 नमस्ते, ",
-    heroTitle: "स्मार्ट समाधान",
-    heroSub: "हर रोज़ के लिए।",
-    badge: "आपका दैनिक डिजिटल सहायक",
-    heroDesc: "अपने रोज़मर्रा के कामों की गणना करें, योजना बनाएँ और समय बचाएँ।",
-    search: "खोजें",
-    placeholder: "कोई टूल या गणना खोजें...",
-    categories: "श्रेणियाँ देखें",
-    catDesc: "सभी उपयोगी साधन एक ही जगह।",
-    tools: "लोकप्रिय कैलकुलेटर",
-    toolDesc: "आसान साधन, तुरंत जवाब।",
-    discount: "छूट निकालें",
-    percentage: "प्रतिशत निकालें",
-    fuel: "ईंधन का खर्च निकालें",
-    average: "औसत निकालें",
-    nameHeading: "KAAMKAAJ में स्वागत है! 👋",
-    nameDesc: "शुरू करने से पहले अपना नाम बताएँ।",
-    namePlaceholder: "अपना नाम लिखें",
-    start: "शुरू करें →",
-    namaste: "🙏 नमस्ते, ",
-    welcome: "KAAMKAAJ में आपका स्वागत है।",
-    continue: "आगे बढ़ें →",
-    invalid: "कृपया सही संख्या दर्ज करें।",
-    priceResult: "मूल कीमत: ",
-    saved: "आपकी बचत: ",
-    final: "अंतिम कीमत: ",
-    percentageResult: "प्रतिशत: ",
-    fuelResult: "ईंधन लगेगा: ",
-    costResult: "अनुमानित खर्च: ",
-    averageResult: "औसत: ",
-    change: "नाम बदलें",
-    enterName: "कृपया अपना नाम लिखें।",
-    noResults: "कोई संबंधित टूल नहीं मिला।"
-}
+  hn: {
+    greeting:"👤 नमस्ते, ",
+    badge:"आपका दैनिक डिजिटल सहायक",
+    title:"स्मार्ट समाधान",
+    subtitle:"हर रोज़ के लिए।",
+    desc:"अपने रोज़मर्रा के कामों की गणना करें और समय बचाएँ।",
+    search:"खोजें",
+    searchPlaceholder:"कोई टूल या कैलकुलेटर खोजें...",
+    categories:"श्रेणियाँ देखें",
+    tools:"लोकप्रिय कैलकुलेटर",
+    name:"अपना नाम लिखें",
+    welcome:"अपना नाम लिखें और रोज़मर्रा के डिजिटल साधन देखें।",
+    explore:"एक्सप्लोर करें →",
+    changeName:"नाम बदलें"
+  }
 
 };
 
-let currentLang = "en";
-
-function t(key) {
-    return translations[currentLang][key];
+function tr(key) {
+  return translations[currentLanguage][key] || key;
 }
 
+function showToast(message) {
 
-// LANGUAGE SYSTEM
+  const toast = $("toast");
 
-function changeLanguage() {
+  toast.textContent = message;
+  toast.style.display = "block";
 
-    currentLang = document.getElementById("language").value;
-
-    document.documentElement.lang =
-        currentLang === "hn" ? "hi" : "en";
-
-    document.getElementById("badge").textContent = t("badge");
-
-    document.getElementById("heroTitle").innerHTML =
-        t("heroTitle") + "<br><span>" + t("heroSub") + "</span>";
-
-    document.getElementById("heroDesc").textContent = t("heroDesc");
-
-    document.getElementById("searchBtn").textContent = t("search");
-
-    document.getElementById("searchInput").placeholder = t("placeholder");
-
-    document.getElementById("catTitle").textContent = t("categories");
-
-    document.getElementById("catDesc").textContent = t("catDesc");
-
-    document.getElementById("toolTitle").textContent = t("tools");
-
-    document.getElementById("toolDesc").textContent = t("toolDesc");
-
-    document.getElementById("discountBtn").textContent = t("discount");
-
-    document.getElementById("percentageBtn").textContent = t("percentage");
-
-    document.getElementById("fuelBtn").textContent = t("fuel");
-
-    document.getElementById("averageBtn").textContent = t("average");
-
-    document.getElementById("nameHeading").textContent = t("nameHeading");
-
-    document.getElementById("nameDesc").textContent = t("nameDesc");
-
-    document.getElementById("nameInput").placeholder = t("namePlaceholder");
-
-    document.getElementById("nameButton").textContent = t("start");
-
-    document.getElementById("continueBtn").textContent = t("continue");
-
-    document.getElementById("namasteHeading").textContent =
-        t("namaste") + (localStorage.getItem("kaamkaajName") || "");
-
-    document.getElementById("namasteDesc").textContent = t("welcome");
-
-    document.querySelectorAll(".category h3, .category p").forEach(el => {
-
-        const value = el.getAttribute("data-" + currentLang);
-
-        if(value) el.textContent = value;
-
-    });
-
-    document.getElementById("userGreeting").textContent =
-        t("greeting") + (localStorage.getItem("kaamkaajName") || "");
-
-    document.getElementById("discountResult").textContent = "";
-    document.getElementById("percentageResult").textContent = "";
-    document.getElementById("fuelResult").textContent = "";
-    document.getElementById("averageResult").textContent = "";
+  setTimeout(() => {
+    toast.style.display = "none";
+  }, 2600);
 
 }
 
+function updateGreeting() {
 
-// NAME SYSTEM
+  const name = localStorage.getItem("kahVisitorName");
 
-function showWelcome() {
-
-    const savedName = localStorage.getItem("kaamkaajName");
-
-    if(savedName) {
-
-        document.getElementById("userGreeting").textContent =
-            t("greeting") + savedName;
-
-    } else {
-
-        document.getElementById("nameModal").style.display = "flex";
-
-    }
+  $("changeNameBtn").textContent = name
+    ? tr("greeting") + name + " · " + tr("changeName")
+    : "👤 Guest";
 
 }
 
-function saveName() {
+function enterWebsite(name) {
 
-    const name = document.getElementById("nameInput").value.trim();
+  const cleanName = name.trim();
 
-    if(!name) {
-        showToast(t("enterName"));
-        return;
-    }
+  if (!cleanName) {
+    $("welcomeError").textContent = "Please enter your name.";
+    $("visitorName").focus();
+    return;
+  }
 
-    localStorage.setItem("kaamkaajName", name);
+  localStorage.setItem("kahVisitorName", cleanName);
 
-    document.getElementById("nameModal").style.display = "none";
+  $("welcomeOverlay").classList.add("hidden");
 
-    document.getElementById("namasteHeading").textContent =
-        t("namaste") + name;
+  updateGreeting();
 
-    document.getElementById("namasteDesc").textContent = t("welcome");
-
-    document.getElementById("namasteModal").style.display = "flex";
-
-    document.getElementById("userGreeting").textContent =
-        t("greeting") + name;
+  showToast("🙏 Namaste, " + cleanName + "! Welcome to KAAMKAAJ.");
 
 }
 
-function closeNamaste() {
+function applyLanguage() {
 
-    document.getElementById("namasteModal").style.display = "none";
+  currentLanguage = $("languageSelect").value;
+
+  localStorage.setItem("kahLanguage", currentLanguage);
+
+  $("heroBadge").textContent = tr("badge");
+
+  $("heroTitle").innerHTML =
+    tr("title") + "<br><span>" + tr("subtitle") + "</span>";
+
+  $("heroDesc").textContent = tr("desc");
+
+  $("searchInput").placeholder = tr("searchPlaceholder");
+
+  $("searchBtn").textContent = tr("search");
+
+  $("categoriesTitle").textContent = tr("categories");
+
+  $("toolsTitle").textContent = tr("tools");
+
+  $("visitorName").placeholder = tr("name");
+
+  $("welcomeText").textContent = tr("welcome");
+
+  $("exploreBtn").textContent = tr("explore");
+
+  updateGreeting();
 
 }
 
+function filterTools() {
 
-// CHANGE NAME
+  const query = $("searchInput").value.trim().toLowerCase();
 
-document.getElementById("userGreeting").style.cursor = "pointer";
+  let count = 0;
 
-document.getElementById("userGreeting").addEventListener("click", () => {
+  document.querySelectorAll(".tool").forEach(tool => {
 
-    const name = prompt(t("change"));
+    const categoryMatch =
+      activeCategory === "all" ||
+      tool.dataset.category === activeCategory;
 
-    if(name && name.trim()) {
+    const searchMatch =
+      !query ||
+      tool.innerText.toLowerCase().includes(query) ||
+      tool.dataset.tool.includes(query);
 
-        localStorage.setItem("kaamkaajName", name.trim());
+    const visible = categoryMatch && searchMatch;
 
-        document.getElementById("userGreeting").textContent =
-            t("greeting") + name.trim();
+    tool.classList.toggle("hidden", !visible);
 
-    }
+    if (visible) count++;
 
-});
+  });
 
+  $("noResults").classList.toggle("hidden", count !== 0);
 
-// DISCOUNT CALCULATOR
+}
+
+function setCategory(category) {
+
+  activeCategory = category;
+
+  document.querySelectorAll(".filter-btn").forEach(button => {
+
+    button.classList.toggle(
+      "active",
+      button.dataset.filter === category
+    );
+
+  });
+
+  filterTools();
+
+  $("calculatorSection").scrollIntoView({
+    behavior:"smooth"
+  });
+
+}
 
 function calculateDiscount() {
 
-    const price = Number(document.getElementById("price").value);
+  const priceText = $("price").value;
+  const discountText = $("discount").value;
 
-    const discount = Number(document.getElementById("discount").value);
+  const price = Number(priceText);
+  const discount = Number(discountText);
 
-    const result = document.getElementById("discountResult");
+  if (
+    priceText === "" ||
+    discountText === "" ||
+    price < 0 ||
+    discount < 0 ||
+    discount > 100
+  ) {
 
-    if(!Number.isFinite(price) || !Number.isFinite(discount) ||
-       document.getElementById("price").value === "" ||
-       document.getElementById("discount").value === "" ||
-       price < 0 || discount < 0 || discount > 100) {
+    $("discountResult").textContent = "Please enter valid values.";
+    return;
 
-        result.textContent = t("invalid");
-        return;
+  }
 
-    }
+  const saving = price * discount / 100;
 
-    const saving = price * discount / 100;
-
-    const finalPrice = price - saving;
-
-    result.innerHTML =
-        t("priceResult") + "₹" + price.toFixed(2) + "<br>" +
-        t("saved") + "₹" + saving.toFixed(2) + "<br>" +
-        t("final") + "₹" + finalPrice.toFixed(2);
+  $("discountResult").innerHTML =
+    "Original Price: ₹" + price.toFixed(2) +
+    "<br>You Save: ₹" + saving.toFixed(2) +
+    "<br>Final Price: ₹" + (price-saving).toFixed(2);
 
 }
-
-
-// PERCENTAGE CALCULATOR
 
 function calculatePercentage() {
 
-    const obtained = Number(document.getElementById("obtained").value);
+  const obtainedText = $("obtained").value;
+  const totalText = $("total").value;
 
-    const total = Number(document.getElementById("total").value);
+  const obtained = Number(obtainedText);
+  const total = Number(totalText);
 
-    const result = document.getElementById("percentageResult");
+  if (
+    obtainedText === "" ||
+    totalText === "" ||
+    obtained < 0 ||
+    total <= 0
+  ) {
 
-    if(document.getElementById("obtained").value === "" ||
-       document.getElementById("total").value === "" ||
-       !Number.isFinite(obtained) ||
-       !Number.isFinite(total) ||
-       total <= 0 || obtained < 0) {
+    $("percentageResult").textContent = "Please enter valid values.";
+    return;
 
-        result.textContent = t("invalid");
-        return;
+  }
 
-    }
-
-    const percentage = obtained / total * 100;
-
-    result.textContent =
-        t("percentageResult") + percentage.toFixed(2) + "%";
+  $("percentageResult").textContent =
+    "Percentage: " + (obtained / total * 100).toFixed(2) + "%";
 
 }
-
-
-// FUEL CALCULATOR
 
 function calculateFuel() {
 
-    const distance = Number(document.getElementById("distance").value);
+  const distanceText = $("distance").value;
+  const mileageText = $("mileage").value;
+  const priceText = $("fuelPrice").value;
 
-    const mileage = Number(document.getElementById("mileage").value);
+  const distance = Number(distanceText);
+  const mileage = Number(mileageText);
+  const price = Number(priceText);
 
-    const price = Number(document.getElementById("fuelPrice").value);
+  if (
+    distanceText === "" ||
+    mileageText === "" ||
+    priceText === "" ||
+    distance < 0 ||
+    mileage <= 0 ||
+    price < 0
+  ) {
 
-    const result = document.getElementById("fuelResult");
+    $("fuelResult").textContent = "Please enter valid values.";
+    return;
 
-    if(document.getElementById("distance").value === "" ||
-       document.getElementById("mileage").value === "" ||
-       document.getElementById("fuelPrice").value === "" ||
-       !Number.isFinite(distance) ||
-       !Number.isFinite(mileage) ||
-       !Number.isFinite(price) ||
-       distance < 0 || mileage <= 0 || price < 0) {
+  }
 
-        result.textContent = t("invalid");
-        return;
+  const fuel = distance / mileage;
+  const cost = fuel * price;
 
-    }
-
-    const fuel = distance / mileage;
-
-    const cost = fuel * price;
-
-    result.innerHTML =
-        t("fuelResult") + fuel.toFixed(2) + " L<br>" +
-        t("costResult") + "₹" + cost.toFixed(2);
+  $("fuelResult").innerHTML =
+    "Fuel Required: " + fuel.toFixed(2) + " L" +
+    "<br>Estimated Cost: ₹" + cost.toFixed(2);
 
 }
-
-
-// AVERAGE CALCULATOR
 
 function calculateAverage() {
 
-    const input = document.getElementById("averageNumbers").value;
+  const input = $("averageNumbers").value.trim();
 
-    const result = document.getElementById("averageResult");
+  const parts = input.split(",");
 
-    const numbers = input.split(",").map(n => n.trim());
+  const values = parts.map(part => Number(part.trim()));
 
-    if(!input.trim() || numbers.some(n => n === "" || !Number.isFinite(Number(n)))) {
+  if (
+    !input ||
+    parts.some(part => part.trim() === "") ||
+    values.some(value => !Number.isFinite(value))
+  ) {
 
-        result.textContent = t("invalid");
-        return;
+    $("averageResult").textContent = "Please enter valid numbers.";
+    return;
 
-    }
+  }
 
-    const values = numbers.map(Number);
+  const average =
+    values.reduce((sum, value) => sum + value, 0) / values.length;
 
-    const average = values.reduce((a,b) => a+b,0) / values.length;
-
-    result.textContent = t("averageResult") + average.toFixed(2);
+  $("averageResult").textContent =
+    "Average: " + average.toFixed(2);
 
 }
 
+function toggleTheme() {
 
-// SEARCH SYSTEM
+  document.body.classList.toggle("light");
 
-function searchTools() {
+  const isLight = document.body.classList.contains("light");
 
-    const query = document.getElementById("searchInput").value.trim().toLowerCase();
+  localStorage.setItem(
+    "kahTheme",
+    isLight ? "light" : "dark"
+  );
 
-    const tools = document.querySelectorAll(".tool");
+  $("themeBtn").textContent = isLight ? "🌙" : "☀️";
 
-    let found = false;
+}
 
-    tools.forEach(tool => {
+document.addEventListener("DOMContentLoaded", function() {
 
-        const match = tool.innerText.toLowerCase().includes(query) ||
-                      tool.dataset.tool.includes(query) ||
-                      tool.dataset.category.includes(query);
+  $("languageSelect").value = currentLanguage;
 
-        tool.style.display = (!query || match) ? "block" : "none";
+  if (localStorage.getItem("kahTheme") === "light") {
 
-    
-            
+    document.body.classList.add("light");
 
+    $("themeBtn").textContent = "🌙";
 
+  }
 
+  const savedName = localStorage.getItem("kahVisitorName");
 
+  if (savedName) {
+
+    $("welcomeOverlay").classList.add("hidden");
+
+  } else {
+
+    $("welcomeOverlay").classList.remove("hidden");
+
+  }
+
+  $("welcomeForm").addEventListener("submit", function(event) {
+
+    event.preventDefault();
+
+    enterWebsite($("visitorName").value);
+
+  });
+
+  $("changeNameBtn").addEventListener("click", function() {
+
+    $("welcomeOverlay").classList.remove("hidden");
+
+    $("visitorName").value =
+      localStorage.getItem("kahVisitorName") || "";
+
+    $("welcomeError").textContent = "";
+
+    $("visitorName").focus();
+
+  });
+
+  $("searchBtn").addEventListener("click", filterTools);
+
+  $("searchInput").addEventListener("input", filterTools);
+
+  $("discountBtn").addEventListener("click", calculateDiscount);
+
+  $("percentageBtn").addEventListener("click", calculatePercentage);
+
+  $("fuelBtn").addEventListener("click", calculateFuel);
+
+  $("averageBtn").addEventListener("click", calculateAverage);
+
+  $("themeBtn").addEventListener("click", toggleTheme);
+
+  $("languageSelect").addEventListener("change", applyLanguage);
+
+  document.querySelectorAll(".filter-btn").forEach(button => {
+
+    button.addEventListener("click", function() {
+
+      setCategory(button.dataset.filter);
+
+    });
+
+  });
+
+  document.querySelectorAll(".category").forEach(card => {
+
+    card.addEventListener("click", function() {
+
+      setCategory(card.dataset.filter);
+
+    });
+
+  });
+
+  applyLanguage();
+
+});
 
 </script>
 
 </body>
-    <!-- KAAMKAAJ HUB WELCOME INTRO -->
-
-<style>
-#welcomeScreen {
-    position: fixed;
-    inset: 0;
-    z-index: 999999;
-    background:
-        linear-gradient(rgba(0,0,0,0.65), rgba(0,0,0,0.85)),
-        url('harsh.jpg') center/cover no-repeat;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    font-family: Arial, sans-serif;
-    transition: opacity 0.8s ease, visibility 0.8s ease;
-}
-
-.welcome-box {
-    width: 90%;
-    max-width: 430px;
-    padding: 35px 25px;
-    text-align: center;
-    color: white;
-    background: rgba(10,10,20,0.75);
-    border: 1px solid #00eaff;
-    border-radius: 22px;
-    box-shadow: 0 0 35px rgba(0,234,255,0.25);
-    backdrop-filter: blur(12px);
-}
-
-.welcome-box h1 {
-    font-size: 30px;
-    color: #00eaff;
-    margin-bottom: 12px;
-}
-
-.welcome-box p {
-    color: #ddd;
-    margin-bottom: 25px;
-}
-
-.welcome-box input {
-    width: 90%;
-    padding: 14px;
-    border-radius: 10px;
-    border: 1px solid #00eaff;
-    background: #151525;
-    color: white;
-    font-size: 16px;
-    outline: none;
-}
-
-.welcome-box button {
-    margin-top: 20px;
-    padding: 13px 30px;
-    border: none;
-    border-radius: 10px;
-    background: #00eaff;
-    color: black;
-    font-weight: bold;
-    font-size: 16px;
-    cursor: pointer;
-}
-
-.welcome-box button:hover {
-    background: white;
-    box-shadow: 0 0 20px #00eaff;
-}
-
-#welcomePopup {
-    display: none;
-    position: fixed;
-    inset: 0;
-    z-index: 1000000;
-    background: rgba(0,0,0,0.8);
-    justify-content: center;
-    align-items: center;
-}
-
-.popup-content {
-    background: #111827;
-    border: 1px solid #00eaff;
-    border-radius: 18px;
-    padding: 35px;
-    text-align: center;
-    color: white;
-    width: 80%;
-    max-width: 350px;
-    animation: popupAnimation 0.5s ease;
-}
-
-.popup-content h2 {
-    color: #00eaff;
-}
-
-@keyframes popupAnimation {
-    from {
-        transform: scale(0.5);
-        opacity: 0;
-    }
-    to {
-        transform: scale(1);
-        opacity: 1;
-    }
-}
-
-.hideWelcome {
-    opacity: 0;
-    visibility: hidden;
-    pointer-events: none;
-}
-</style>
-
-<div id="welcomeScreen">
-    <div class="welcome-box">
-
-        <h1>KAAMKAAJ HUB</h1>
-
-        <p>Welcome to Your Digital World</p>
-
-        <input
-            type="text"
-            id="visitorName"
-            placeholder="Enter Your Name"
-            maxlength="30"
-        >
-
-        <br>
-
-        <button onclick="enterWebsite()">
-            LET'S EXPLORE →
-        </button>
-
-    </div>
-</div>
-
-<div id="welcomePopup">
-    <div class="popup-content">
-        <h2>WELCOME!</h2>
-        <h3 id="popupName"></h3>
-        <p>Glad to have you here.</p>
-    </div>
-</div>
-
-<script>
-<script>
-const savedVisitorName = localStorage.getItem("kahVisitorName");
-
-if (savedVisitorName) {
-    document.getElementById("welcomeScreen").classList.add("hideWelcome");
-
-    document.getElementById("popupName").textContent =
-        "Welcome Back, " + savedVisitorName + "!";
-
-    document.getElementById("welcomePopup").style.display = "flex";
-
-    setTimeout(function() {
-        document.getElementById("welcomePopup").style.display = "none";
-    }, 2500);
-}
-
-function enterWebsite() {
-    const name = document.getElementById("visitorName").value.trim();
-
-    if (!name) {
-        alert("Please enter your name!");
-        return;
-    }
-
-    localStorage.setItem("kahVisitorName", name);
-
-    document.getElementById("popupName").textContent = "Hello, " + name + "!";
-
-    document.getElementById("welcomePopup").style.display = "flex";
-
-    setTimeout(function() {
-        document.getElementById("welcomePopup").style.display = "none";
-        document.getElementById("welcomeScreen").classList.add("hideWelcome");
-    }, 2000);
-}
-</script>
-</script>
-
-<!-- END KAAMKAAJ HUB WELCOME INTRO -->
 </html>
