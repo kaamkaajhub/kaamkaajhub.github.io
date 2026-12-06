@@ -1080,7 +1080,7 @@ const tools = [
  name:"Character Counter",
  fields:[["text","Enter Your Text","textarea"]],
  calc:v=>`Characters: ${v.text.length}<br>Without Spaces: ${v.text.replace(/\s/g,"").length}`
- }
+}
 ,
 {
  id:"case",
@@ -1440,12 +1440,15 @@ function showToast(message){
 
 function enterWebsite(name){
  name=name.trim();
+
  if(!name){
  $("welcomeError").textContent="Please enter your name.";
  return;
  }
 
- localStorage.setItem("kahVisitorName",name);
+ // Name is used only for the current visit.
+ // It is NOT saved in Local Storage.
+
  $("welcomeOverlay").classList.add("hidden");
 
  $("changeNameBtn").textContent="👤 "+name+" · Change";
@@ -1478,14 +1481,13 @@ document.addEventListener("DOMContentLoaded",()=>{
  $("themeBtn").textContent="🌙";
  }
 
- let savedName=localStorage.getItem("kahVisitorName");
+ // Always ask for the visitor's name on every page load.
+ // No visitor name is restored from Local Storage.
 
- if(savedName){
- $("welcomeOverlay").classList.add("hidden");
- $("changeNameBtn").textContent="👤 "+savedName+" · Change";
- }else{
+ localStorage.removeItem("kahVisitorName");
+
  $("welcomeOverlay").classList.remove("hidden");
- }
+ $("changeNameBtn").textContent="👤 Guest";
 
  $("welcomeForm").addEventListener("submit",e=>{
  e.preventDefault();
@@ -1494,7 +1496,8 @@ document.addEventListener("DOMContentLoaded",()=>{
 
  $("changeNameBtn").onclick=()=>{
  $("welcomeOverlay").classList.remove("hidden");
- $("visitorName").value=localStorage.getItem("kahVisitorName")||"";
+ $("visitorName").value="";
+ $("welcomeError").textContent="";
  $("visitorName").focus();
  };
 
