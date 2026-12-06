@@ -1220,4 +1220,178 @@ showWelcome();
 </script>
 
 </body>
+    <!-- KAAMKAAJ HUB WELCOME INTRO -->
+
+<style>
+#welcomeScreen {
+    position: fixed;
+    inset: 0;
+    z-index: 999999;
+    background:
+        linear-gradient(rgba(0,0,0,0.65), rgba(0,0,0,0.85)),
+        url('harsh.jpg') center/cover no-repeat;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: Arial, sans-serif;
+    transition: opacity 0.8s ease, visibility 0.8s ease;
+}
+
+.welcome-box {
+    width: 90%;
+    max-width: 430px;
+    padding: 35px 25px;
+    text-align: center;
+    color: white;
+    background: rgba(10,10,20,0.75);
+    border: 1px solid #00eaff;
+    border-radius: 22px;
+    box-shadow: 0 0 35px rgba(0,234,255,0.25);
+    backdrop-filter: blur(12px);
+}
+
+.welcome-box h1 {
+    font-size: 30px;
+    color: #00eaff;
+    margin-bottom: 12px;
+}
+
+.welcome-box p {
+    color: #ddd;
+    margin-bottom: 25px;
+}
+
+.welcome-box input {
+    width: 90%;
+    padding: 14px;
+    border-radius: 10px;
+    border: 1px solid #00eaff;
+    background: #151525;
+    color: white;
+    font-size: 16px;
+    outline: none;
+}
+
+.welcome-box button {
+    margin-top: 20px;
+    padding: 13px 30px;
+    border: none;
+    border-radius: 10px;
+    background: #00eaff;
+    color: black;
+    font-weight: bold;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.welcome-box button:hover {
+    background: white;
+    box-shadow: 0 0 20px #00eaff;
+}
+
+#welcomePopup {
+    display: none;
+    position: fixed;
+    inset: 0;
+    z-index: 1000000;
+    background: rgba(0,0,0,0.8);
+    justify-content: center;
+    align-items: center;
+}
+
+.popup-content {
+    background: #111827;
+    border: 1px solid #00eaff;
+    border-radius: 18px;
+    padding: 35px;
+    text-align: center;
+    color: white;
+    width: 80%;
+    max-width: 350px;
+    animation: popupAnimation 0.5s ease;
+}
+
+.popup-content h2 {
+    color: #00eaff;
+}
+
+@keyframes popupAnimation {
+    from {
+        transform: scale(0.5);
+        opacity: 0;
+    }
+    to {
+        transform: scale(1);
+        opacity: 1;
+    }
+}
+
+.hideWelcome {
+    opacity: 0;
+    visibility: hidden;
+    pointer-events: none;
+}
+</style>
+
+<div id="welcomeScreen">
+    <div class="welcome-box">
+
+        <h1>KAAMKAAJ HUB</h1>
+
+        <p>Welcome to Your Digital World</p>
+
+        <input
+            type="text"
+            id="visitorName"
+            placeholder="Enter Your Name"
+            maxlength="30"
+        >
+
+        <br>
+
+        <button onclick="enterWebsite()">
+            LET'S EXPLORE →
+        </button>
+
+    </div>
+</div>
+
+<div id="welcomePopup">
+    <div class="popup-content">
+        <h2>WELCOME!</h2>
+        <h3 id="popupName"></h3>
+        <p>Glad to have you here.</p>
+    </div>
+</div>
+
+<script>
+function enterWebsite() {
+
+    const name = document.getElementById("visitorName")
+        .value.trim();
+
+    if (!name) {
+        alert("Please enter your name!");
+        return;
+    }
+
+    document.getElementById("popupName").textContent =
+        "Hello, " + name + "!";
+
+    document.getElementById("welcomePopup").style.display =
+        "flex";
+
+    setTimeout(function() {
+
+        document.getElementById("welcomePopup").style.display =
+            "none";
+
+        document.getElementById("welcomeScreen")
+            .classList.add("hideWelcome");
+
+    }, 2000);
+}
+</script>
+
+<!-- END KAAMKAAJ HUB WELCOME INTRO -->
 </html>
