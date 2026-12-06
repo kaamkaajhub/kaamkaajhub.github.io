@@ -1,44 +1,33 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
- <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-TPJ8V3QJ"></script>
+<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-TPJ8V3QJ"></script>
+
 <script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());
 </script>
- <title>KAAMKAAJ - Free Online Tools</title>
 
-<meta name="description" content="KAAMKAAJ offers free online tools for everyday calculations and conversions. Simple, fast and easy to use.">
+<title>KAAMKAAJ HUB | All-in-One Tools</title>
 
-<meta name="robots" content="index, follow">
-
-<meta name="author" content="KAAMKAAJ">
-
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-<meta property="og:title" content="KAAMKAAJ - Free Online Tools">
-
-<meta property="og:description" content="Use free online tools with KAAMKAAJ. Simple, fast and easy.">
-
-<meta property="og:type" content="website">
-
-<meta property="og:url" content="https://kaamkaaj.github.io/">
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="theme-color" content="#080d19">
+
 <meta name="description" content="KAAMKAAJ HUB - Free online calculators, student tools, vehicle tools, converters and daily utilities.">
 <meta name="keywords" content="online tools, calculator, GST calculator, fuel calculator, student tools, QR generator">
 <meta name="author" content="Harsh Singh">
 <meta name="robots" content="index, follow">
+
 <meta property="og:title" content="KAAMKAAJ HUB">
 <meta property="og:description" content="Your everyday digital tools, all in one place.">
+<meta property="og:type" content="website">
 <meta property="og:url" content="https://kaamkaajhub.github.io/">
+<meta property="og:image" content="https://kaamkaajhub.github.io/Futuristic%20KH%20Crown%20Tech%20Emblem.png">
 
-<title>KAAMKAAJ HUB | All-in-One Tools</title>
-
-<link rel="icon" type="image/png" href="favicon.png">
+<link rel="icon" type="image/png" href="Futuristic%20KH%20Crown%20Tech%20Emblem.png">
+<link rel="apple-touch-icon" href="Futuristic%20KH%20Crown%20Tech%20Emblem.png">
 
 <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
 
@@ -99,10 +88,19 @@ header {
 }
 
 .logo {
+ display:flex;
+ align-items:center;
  font-size:24px;
  font-weight:900;
  letter-spacing:1px;
  white-space:nowrap;
+}
+
+.logo img {
+ width:38px;
+ height:38px;
+ object-fit:contain;
+ margin-right:8px;
 }
 
 .logo span {color:var(--accent);}
@@ -488,6 +486,10 @@ footer {
   align-items:flex-start;
  }
  .logo {font-size:19px;}
+ .logo img {
+  width:32px;
+  height:32px;
+ }
  .header-right {gap:5px;}
  .header-right button,
  .header-right select {padding:8px;font-size:12px;}
@@ -506,7 +508,11 @@ footer {
 <body>
 
 <header>
- <div class="logo">KAAM<span>KAAJ</span> HUB</div>
+ <div class="logo">
+  <img src="Futuristic%20KH%20Crown%20Tech%20Emblem.png"
+       alt="KAAMKAAJ Logo">
+  KAAM<span>KAAJ</span> HUB
+ </div>
 
  <div class="header-right">
   <button id="changeNameBtn">👤 Guest</button>
@@ -618,9 +624,8 @@ footer {
  <form class="welcome-card" id="welcomeForm">
 
   <img class="profile-photo"
-   src="harsh.png"
-   alt="Harsh Singh"
-   onerror="this.style.display='none'">
+   src="harsh.jpg"
+   alt="Harsh Singh">
 
   <h2>Welcome to KAAMKAAJ HUB 👋</h2>
 
@@ -1075,8 +1080,8 @@ const tools = [
  name:"Character Counter",
  fields:[["text","Enter Your Text","textarea"]],
  calc:v=>`Characters: ${v.text.length}<br>Without Spaces: ${v.text.replace(/\s/g,"").length}`
-},
-
+ }
+,
 {
  id:"case",
  cat:"text",
