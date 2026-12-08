@@ -502,7 +502,6 @@ footer {
  .section-title {font-size:24px;}
 }
 
-
 .upgrade-actions{display:flex;gap:9px;flex-wrap:wrap;margin:0 0 18px}
 .saved-panel{margin:0 0 22px;padding:18px;border:1px solid var(--border);border-radius:16px;background:var(--card)}
 .saved-panel h3{margin-bottom:14px}
@@ -510,31 +509,11 @@ footer {
 .copy-result-btn{margin-top:8px}
 .tool .result:empty+.copy-result-btn{display:none}
 
+.creative-tool .result{white-space:pre-wrap}
+.creative-tool textarea{display:block;width:100%;min-height:75px;padding:12px;margin-bottom:11px;background:var(--input);color:var(--text);border:1px solid var(--border);border-radius:9px}
+.creative-tool .creative-actions{display:flex;gap:8px;flex-wrap:wrap}
+.creative-tool .creative-actions button{flex:1;min-width:110px}
 
-/* KAAMKAAJ HUB premium refresh */
-:root{--accent:#7c8cff;--accent2:#a56bff}
-body{background:radial-gradient(ellipse at 12% 0%,rgba(86,105,220,.12),transparent 38%),var(--bg)}
-header{background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(16px)}
-.hero{padding-top:62px;padding-bottom:58px;background:radial-gradient(ellipse at 50% 0%,rgba(91,115,255,.25),transparent 68%)}
-.hero h1{letter-spacing:-1.8px}
-.category,.tool,.zone-card{border-radius:20px;transition:transform .25s,border-color .25s,box-shadow .25s}
-.category:hover,.tool:hover,.zone-card:hover{transform:translateY(-5px);border-color:var(--accent);box-shadow:0 20px 55px rgba(91,115,255,.14)}
-.zone-wrap{padding:12px 7% 28px;max-width:1500px;margin:auto}
-.zone-heading{text-align:center;margin-bottom:22px}
-.zone-heading h2{font-size:clamp(25px,4vw,36px);margin-bottom:8px}
-.zone-heading p{color:var(--muted)}
-.zone-cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
-.zone-card{cursor:pointer;text-align:left;padding:26px;background:linear-gradient(135deg,var(--card),color-mix(in srgb,var(--accent) 12%,var(--card)));border:1px solid var(--border);color:var(--text);box-shadow:var(--shadow)}
-.zone-card .zone-icon{font-size:36px;margin-bottom:12px}.zone-card h3{font-size:21px;margin-bottom:8px}.zone-card p{color:var(--muted);line-height:1.5}.zone-card.active{border-color:var(--accent);outline:2px solid color-mix(in srgb,var(--accent) 35%,transparent)}
-.zone-content{margin-top:24px;animation:zoneIn .35s ease both}@keyframes zoneIn{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:translateY(0)}}
-.creative-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px}
-.creative-card{background:var(--card);border:1px solid var(--border);border-radius:18px;padding:20px;box-shadow:var(--shadow)}
-.creative-card input,.creative-card select{width:100%;padding:12px;margin:8px 0;background:var(--input);color:var(--text);border:1px solid var(--border);border-radius:9px}
-.creative-card button{width:100%;padding:12px;border:0;border-radius:9px;background:var(--accent);color:white;font-weight:700}
-.creative-output{margin-top:12px;color:var(--green);overflow-wrap:anywhere;line-height:1.6;font-weight:700}
-#calculatorSection{padding-top:26px}
-.tool{position:relative}.tool h3{padding-right:5px}.tool input,.tool select,.tool textarea{transition:border-color .2s,box-shadow .2s}.tool input:focus,.tool select:focus,.tool textarea:focus{box-shadow:0 0 0 3px rgba(124,140,255,.13)}
-@media(max-width:650px){.zone-wrap{padding:8px 5% 22px}.zone-cards{grid-template-columns:1fr}.zone-card{padding:21px}.hero{padding-top:48px}}
 </style>
 </head>
 
@@ -587,24 +566,13 @@ header{background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:b
 
 </section>
 
-<section class="zone-wrap" id="zoneChooser">
- <div class="zone-heading"><h2>Choose Your Zone</h2><p>Apne kaam ke hisaab se zone select karein.</p></div>
- <div class="zone-cards">
-  <button class="zone-card" id="creativeZoneBtn" type="button"><div class="zone-icon">🎨</div><h3>NAME &amp; CREATIVITY ZONE</h3><p>Stylish names, nicknames, Instagram bio aur captions create karein.</p></button>
-  <button class="zone-card" id="calculatorZoneBtn" type="button"><div class="zone-icon">🧮</div><h3>CALCULATOR ZONE</h3><p>Daily calculations, student, vehicle, converter aur land tools.</p></button>
- </div>
- <div id="creativeZoneContent" class="zone-content hidden">
-  <h2 class="section-title">🎨 Name &amp; Creativity Zone</h2><p class="section-subtitle">Apne naam aur social profile ke liye creative ideas banayein.</p>
-  <div class="creative-grid">
-   <article class="creative-card"><h3>✨ Stylish Name Generator</h3><input id="styleName" placeholder="Enter your name"><button onclick="makeCreative('style')">Generate Styles</button><div id="styleOutput" class="creative-output"></div></article>
-   <article class="creative-card"><h3>😎 Nickname Generator</h3><input id="nickName" placeholder="Enter your name"><button onclick="makeCreative('nick')">Generate Nicknames</button><div id="nickOutput" class="creative-output"></div></article>
-   <article class="creative-card"><h3>📸 Instagram Bio Generator</h3><input id="bioName" placeholder="Your name / identity"><input id="bioInterest" placeholder="Your interests"><button onclick="makeCreative('bio')">Generate Bio</button><div id="bioOutput" class="creative-output"></div></article>
-   <article class="creative-card"><h3>💬 Caption Generator</h3><select id="captionMood"><option value="attitude">Attitude</option><option value="simple">Simple</option><option value="motivational">Motivational</option><option value="friendship">Friendship</option></select><button onclick="makeCreative('caption')">Generate Captions</button><div id="captionOutput" class="creative-output"></div></article>
-  </div>
- </div>
+<section class="container" id="creativitySection">
+ <h2 class="section-title">🎨 NAME &amp; CREATIVITY ZONE</h2>
+ <p class="section-subtitle">Create stylish names, bios, captions and creative text in seconds.</p>
+ <div class="tools" id="creativeToolsGrid"></div>
 </section>
 
-<section class="container hidden" id="categoriesSection">
+<section class="container" id="categoriesSection">
 
  <h2 class="section-title">Explore Categories</h2>
 
@@ -616,12 +584,12 @@ header{background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:b
 
 </section>
 
-<section class="container hidden" id="calculatorSection">
+<section class="container" id="calculatorSection">
 
- <h2 class="section-title">All Useful Tools</h2>
+ <h2 class="section-title">🧮 CALCULATOR ZONE</h2>
 
  <p class="section-subtitle">
-  51 useful tools designed to make everyday work easier.
+  Everyday calculators and practical utility tools in one place.
  </p>
 
  <div class="upgrade-actions">
@@ -631,10 +599,14 @@ header{background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:b
   <button class="filter-btn" id="showPopularBtn" type="button">🔥 Popular Tools</button>
   <button class="filter-btn" id="showAllBtn" type="button">🧰 All Tools</button>
  </div>
+
  <div id="savedToolsPanel" class="saved-panel hidden">
-  <h3 id="savedToolsTitle"></h3><div class="tools" id="savedToolsGrid"></div>
+  <h3 id="savedToolsTitle"></h3>
+  <div class="tools" id="savedToolsGrid"></div>
  </div>
+
  <div class="filter-row" id="filterRow"></div>
+
  <div class="tools" id="toolsGrid"></div>
 
  <p id="noResults" class="hidden">
@@ -729,6 +701,19 @@ const categories = [
  ["converter","🔄","Converters","Convert everyday units."],
  ["text","✍️","Text Tools","Manage and edit text."],
  ["daily","⚙️","Daily & Land Tools","Useful everyday and land measurement tools."]
+];
+
+const creativeTools = [
+ {id:"stylish-name",icon:"✨",name:"Stylish Name Generator",fields:["Enter Your Name"],run:v=>[`꧁༺ ${v[0]} ༻꧂`,`『 ${v[0]} 』`,`★彡 ${v[0]} 彡★`,`亗 ${v[0]} 亗`,`✦ ${v[0]} ✦`,`♛ ${v[0]} ♛`,`ツ ${v[0]} ツ`].join("\n")},
+ {id:"nickname",icon:"😎",name:"Nickname Generator",fields:["Enter Your Name"],run:v=>{let n=v[0].trim();return [`${n} King`,`${n} Boss`,`${n} Legend`,`Mr. ${n}`,`${n} Star`,`${n} Pro`,`Official ${n}`,`${n} Rockstar`].join("\n");}},
+ {id:"instagram-bio",icon:"📸",name:"Instagram Bio Generator",fields:["Your Name","Your Interest"],run:v=>[`✨ ${v[0]}`,`🎯 ${v[1]}`,"🚀 Dream Big | Work Hard","📍 Creating My Own Story"].join("\n")},
+ {id:"caption",icon:"✍️",name:"Caption Generator",fields:["Enter Topic"],run:v=>[`Making memories with ${v[0]} ✨`,`Different mindset. Different journey. 🚀`,`Creating moments, not excuses. 🔥`,`Every story has its own style. ✨`,`Let your work speak. 💯`].join("\n")},
+ {id:"username",icon:"👤",name:"Username Generator",fields:["Enter Your Name"],run:v=>{let n=v[0].toLowerCase().replace(/[^a-z0-9]/g,"");return [`its_${n}`,`real_${n}`,`the_${n}`,`${n}_official`,`mr_${n}`,`legend_${n}`,`${n}_x`].join("\n");}},
+ {id:"hashtag",icon:"#️⃣",name:"Hashtag Generator",fields:["Enter Topic"],run:v=>{let n=v[0].trim().replace(/\s+/g,"");return [`#${n}`,`#${n}Lover`,`#${n}Life`,"#Trending","#ExplorePage","#India","#Creative"].join(" ");}},
+ {id:"fancy-text",icon:"🔤",name:"Fancy Text Generator",fields:["Enter Text"],run:v=>[`『${v[0]}』`,`【${v[0]}】`,`✧ ${v[0]} ✧`,`★ ${v[0]} ★`,`꧁${v[0]}꧂`].join("\n")},
+ {id:"birthday-wish",icon:"🎂",name:"Birthday Wish Generator",fields:["Person's Name"],run:v=>`🎂 Happy Birthday ${v[0]}! 🎉\nMay your day be full of happiness, success and unforgettable memories. ✨`},
+ {id:"attitude-bio",icon:"🔥",name:"Attitude Bio Generator",fields:["Your Name"],run:v=>[`👑 ${v[0]}`,"🔥 Born to be different","💯 Confidence is my identity","🚀 Building my own legacy"].join("\n")},
+ {id:"short-quote",icon:"💡",name:"Short Quote Generator",fields:["Enter Topic"],run:v=>`Your journey with ${v[0]} begins with one small step. Keep learning, keep creating and keep moving forward. 🚀`}
 ];
 
 const tools = [
@@ -1076,9 +1061,9 @@ const tools = [
  id:"kg",
  cat:"converter",
  icon:"⚖️",
- name:"KG to Gram Converter",
+ name:"KG to Grams Converter",
  fields:[["value","Weight (KG)"]],
- calc:v=>`Pounds: ${(v.value*2.20462).toFixed(3)}`
+ calc:v=>`Grams: ${(v.value*1000).toFixed(2)} g`
 },
 
 {
@@ -1130,8 +1115,8 @@ const tools = [
  let words=v.text.trim()?v.text.trim().split(/\s+/).length:0;
  return `Words: ${words}`;
  }
-},
-
+}
+,
 {
  id:"characters",
  cat:"text",
@@ -1250,7 +1235,7 @@ const tools = [
 },
 {
  id:"khet",cat:"daily",icon:"🌾",name:"Khet Area Calculator",
- fields:[["north","North / उत्तर side (feet)"],["east","East / पूर्व side (feet)"],["south","South / दक्षिण side (feet)"],["west","West / पश्चिम side (feet)"],["bighaSqft","1 Bigha = कितने Square Feet?"],["bissa","1 Bigha = कितने Bissa?"]],
+ fields:[],
  custom:"khet"
 },
 {
@@ -1311,6 +1296,69 @@ const catNames={
  daily:"Daily Utilities"
 };
 
+function renderKhetCoordinateFields(){
+ const count=Number($("khet_sides").value);
+ $("khet_coordinate_fields").innerHTML=Array.from({length:count},(_,i)=>`<div style="display:grid;grid-template-columns:1fr 1fr;gap:8px"><input id="khet_x${i+1}" type="number" step="any" placeholder="Corner ${i+1} X (ft)"><input id="khet_y${i+1}" type="number" step="any" placeholder="Corner ${i+1} Y (ft)"></div>`).join("");
+}
+
+function changeKhetMode(){
+ const polygon=$("khet_mode").value==="polygon";
+ $("khet_rectangle").classList.toggle("hidden",polygon);
+ $("khet_polygon").classList.toggle("hidden",!polygon);
+}
+
+function renderCreativeTools(){
+ const grid=$("creativeToolsGrid");
+ if(!grid)return;
+
+ grid.innerHTML=creativeTools.map(t=>`<article class="tool creative-tool" data-tool="${t.id}" data-category="creative">
+ <button class="fav-toggle" onclick="toggleFavourite('${t.id}')">${getStoredList("kahFavourites").includes(t.id)?"★ Saved":"☆ Favourite"}</button>
+ <h3>${t.icon} ${t.name}</h3>
+ ${t.fields.map((f,i)=>`<input id="creative_${t.id}_${i}" type="text" maxlength="160" placeholder="${f.replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;")}">`).join("")}
+ <div class="creative-actions">
+ <button onclick="runCreative('${t.id}')">Generate</button>
+ <button class="secondary" onclick="copyCreativeResult('${t.id}')">📋 Copy Result</button>
+ </div>
+ <div class="result" id="creative_${t.id}_result"></div>
+ </article>`).join("");
+}
+
+function runCreative(id){
+ const t=creativeTools.find(x=>x.id===id);
+ if(!t)return;
+
+ const values=[];
+
+ for(let i=0;i<t.fields.length;i++){
+  const el=$("creative_"+id+"_"+i);
+  if(!el||!el.value.trim()){
+   showToast("Please fill all fields first.");
+   return;
+  }
+  values.push(el.value.trim());
+ }
+
+ $("creative_"+id+"_result").textContent=t.run(values);
+ recordRecent(id);
+}
+
+function copyCreativeResult(id){
+ const el=$("creative_"+id+"_result");
+
+ if(!el||!el.textContent.trim()){
+  showToast("Generate a result first.");
+  return;
+ }
+
+ navigator.clipboard.writeText(el.textContent)
+ .then(()=>showToast("Result copied!"))
+ .catch(()=>showToast("Copy not supported in this browser."));
+}
+
+function findAnyTool(id){
+ return tools.find(t=>t.id===id)||creativeTools.find(t=>t.id===id);
+}
+
 function renderCategories(){
  $("categoriesGrid").innerHTML=categories.map(c=>`
  <article class="category" data-cat="${c[0]}" tabindex="0">
@@ -1321,6 +1369,7 @@ function renderCategories(){
 
  document.querySelectorAll(".category").forEach(el=>{
  el.onclick=()=>setCategory(el.dataset.cat);
+
  el.onkeydown=e=>{
  if(e.key==="Enter" || e.key===" "){
  e.preventDefault();
@@ -1342,212 +1391,493 @@ function renderFilters(){
 }
 
 function renderTools(){
+
  $("toolsGrid").innerHTML=tools.map(t=>{
+
  let fields=(t.fields||[]).map(f=>{
+
  if(f[2]==="textarea"){
  return `<textarea id="${t.id}_${f[0]}" placeholder="${f[1]}"
  style="width:100%;min-height:100px;padding:12px;margin-bottom:11px;background:var(--input);color:var(--text);border:1px solid var(--border);border-radius:9px"></textarea>`;
  }
+
  return `<input id="${t.id}_${f[0]}" type="${f[2]||"number"}"
  ${f[2]==="number"?"step='any'":""}
  placeholder="${f[1]}" aria-label="${f[1]}">`;
+
  }).join("");
 
  let extra="";
 
- if(t.custom==="stopwatch"){
- extra=`<div class="result" id="${t.id}_result">00:00:00</div>
- <button onclick="startStopwatch('${t.id}')">Start</button>
- <button class="secondary" onclick="stopStopwatch()">Stop</button>
- <button class="secondary" onclick="resetStopwatch('${t.id}')">Reset</button>`;
- }
- else if(t.custom==="timer"){
- extra=`<div class="result" id="${t.id}_result">00:00</div>
- <button onclick="startTimer('${t.id}')">Start Timer</button>
- <button class="secondary" onclick="stopTimer()">Stop</button>`;
- }
- else if(t.custom==="calendar"){
- extra=`<input type="month" id="calendar_month">
- <div class="result" id="calendar_result"></div>`;
- }
- else{
- extra=`<button onclick="runTool('${t.id}')">Calculate / Generate</button>
- <div class="result" id="${t.id}_result"></div>
- <button class="secondary copy-result-btn" onclick="copyResult('${t.id}')">📋 Copy Result</button>`;
+ if(t.custom==="khet"){
+
+ extra=`
+ <p>Square Feet khud calculate hoga. Sirf khet ki naap bharein.</p>
+
+ <select id="khet_mode" onchange="changeKhetMode()">
+  <option value="rectangle">Seedha khet (Length × Width)</option>
+  <option value="polygon">Tedha / Irregular khet (4 ya 5 corners)</option>
+ </select>
+
+ <div id="khet_rectangle">
+  <input id="khet_length" type="number" min="0" step="any" placeholder="Length (feet)">
+  <input id="khet_width" type="number" min="0" step="any" placeholder="Width (feet)">
+ </div>
+
+ <div id="khet_polygon" class="hidden">
+  <select id="khet_sides" onchange="renderKhetCoordinateFields()">
+   <option value="4">4 Corners</option>
+   <option value="5">5 Corners</option>
+  </select>
+
+  <div id="khet_coordinate_fields"></div>
+
+  <p>Har corner ka X,Y coordinate feet mein likhein. Boundary ke order mein points bharein.</p>
+ </div>
+
+ <details style="margin:10px 0;color:var(--muted)">
+  <summary>Local Bigha-Bissa conversion (default values)</summary>
+
+  <input id="khet_bissa_per_bigha"
+   type="number" min="1" value="20"
+   placeholder="1 Bigha mein kitne Bissa?">
+
+  <input id="khet_sqft_per_bissa"
+   type="number" min="1" value="1361.25"
+   placeholder="1 Bissa mein kitne Square Feet?">
+
+  <small>
+  Default estimate: 1 Bigha = 20 Bissa;
+  1 Bissa = 1,361.25 sq ft.
+  Apne area ka local maan set kar sakte hain.
+  </small>
+ </details>
+
+ <button onclick="runTool('khet')">Calculate Khet Area</button>
+
+ <div class="result" id="khet_result"></div>
+
+ <button class="secondary copy-result-btn"
+ onclick="copyResult('khet')">📋 Copy Result</button>
+ `;
+
  }
 
- return `<article class="tool" data-tool="${t.id}" data-category="${t.cat}">
- <button class="fav-toggle" onclick="toggleFavourite('${t.id}')">${getStoredList("kahFavourites").includes(t.id)?"★ Saved":"☆ Favourite"}</button>
+ else if(t.custom==="stopwatch"){
+
+ extra=`
+ <div class="result" id="${t.id}_result">00:00:00</div>
+ <button onclick="startStopwatch('${t.id}')">Start</button>
+ <button class="secondary" onclick="stopStopwatch()">Stop</button>
+ <button class="secondary" onclick="resetStopwatch('${t.id}')">Reset</button>
+ `;
+
+ }
+
+ else if(t.custom==="timer"){
+
+ extra=`
+ <div class="result" id="${t.id}_result">00:00</div>
+ <button onclick="startTimer('${t.id}')">Start Timer</button>
+ <button class="secondary" onclick="stopTimer()">Stop</button>
+ `;
+
+ }
+
+ else if(t.custom==="calendar"){
+
+ extra=`
+ <input type="month" id="calendar_month">
+ <div class="result" id="calendar_result"></div>
+ `;
+
+ }
+
+ else{
+
+ extra=`
+ <button onclick="runTool('${t.id}')">Calculate / Generate</button>
+ <div class="result" id="${t.id}_result"></div>
+ <button class="secondary copy-result-btn"
+ onclick="copyResult('${t.id}')">📋 Copy Result</button>
+ `;
+
+ }
+
+ return `
+ <article class="tool" data-tool="${t.id}" data-category="${t.cat}">
+
+ <button class="fav-toggle"
+ onclick="toggleFavourite('${t.id}')">
+ ${getStoredList("kahFavourites").includes(t.id)?"★ Saved":"☆ Favourite"}
+ </button>
+
  <h3>${t.icon} ${t.name}</h3>
+
  ${fields}
+
  ${extra}
- </article>`;
+
+ </article>
+ `;
+
  }).join("");
 
  const month=$("calendar_month");
+
  if(month){
  month.value=new Date().toISOString().slice(0,7);
  month.addEventListener("change",renderCalendar);
  renderCalendar();
  }
+
 }
 
 function setCategory(cat){
+
  activeCategory=cat;
+
  document.querySelectorAll(".filter-btn").forEach(b=>{
  b.classList.toggle("active",b.dataset.cat===cat);
  });
+
  filterTools();
+
  $("calculatorSection").scrollIntoView({behavior:"smooth"});
 }
 
 function filterTools(){
+
  let q=$("searchInput").value.toLowerCase().trim();
  let count=0;
 
- document.querySelectorAll(".tool").forEach(el=>{
- let cat=activeCategory==="all" || el.dataset.category===activeCategory;
- let search=el.innerText.toLowerCase().includes(q) || el.dataset.tool.includes(q);
- let show=cat && search;
- el.classList.toggle("hidden",!show);
- if(show) count++;
+ document.querySelectorAll("#toolsGrid .tool").forEach(el=>{
+
+  let cat=activeCategory==="all"||el.dataset.category===activeCategory;
+
+  let search=el.innerText.toLowerCase().includes(q)||
+  el.dataset.tool.toLowerCase().includes(q);
+
+  let show=cat&&search;
+
+  el.classList.toggle("hidden",!show);
+
+  if(show)count++;
+
+ });
+
+ document.querySelectorAll("#creativeToolsGrid .creative-tool").forEach(el=>{
+
+  let search=el.innerText.toLowerCase().includes(q)||
+  el.dataset.tool.toLowerCase().includes(q);
+
+  let show=search&&(activeCategory==="all"||activeCategory==="creative");
+
+  el.classList.toggle("hidden",!show);
+
+  if(show)count++;
+
  });
 
  $("noResults").classList.toggle("hidden",count!==0);
+
 }
 
 function runTool(id){
+
  let t=tools.find(x=>x.id===id);
  let result=$(id+"_result");
 
  try{
+
  if(t.custom){
+
  let val=$(id+"_text")?.value||"";
 
  if(t.custom==="case"){
+
  result.innerHTML=`Uppercase:<br>${escapeHTML(val.toUpperCase())}<br><br>Lowercase:<br>${escapeHTML(val.toLowerCase())}`;
+
  }
+
  else if(t.custom==="spaces"){
+
  result.textContent=val.replace(/\s+/g," ").trim();
+
  }
+
  else if(t.custom==="reverse"){
+
  result.textContent=[...val].reverse().join("");
+
  }
+
  else if(t.custom==="qr"){
+
  if(!val.trim()) throw 1;
+
  result.innerHTML="";
- if(typeof QRCode==="undefined") throw new Error("QR library could not load. Check your internet connection.");
+
+ if(typeof QRCode==="undefined")
+ throw new Error("QR library could not load. Check your internet connection.");
+
  new QRCode(result,{text:val,width:180,height:180});
+
  }
+
  else if(t.custom==="khet"){
- const north=Number($(id+"_north").value),east=Number($(id+"_east").value),south=Number($(id+"_south").value),west=Number($(id+"_west").value);
- const bighaSqft=Number($(id+"_bighaSqft").value),bissa=Number($(id+"_bissa").value);
- if([north,east,south,west].some(x=>!Number.isFinite(x)||x<=0)||bighaSqft<=0||bissa<=0)throw new Error("चारों दिशाओं की सही माप और Bigha/Bissa conversion भरें.");
- const sqft=((north+south)/2)*((east+west)/2);
- const bigha=sqft/bighaSqft,whole=Math.floor(bigha),remainingBissa=(bigha-whole)*bissa;
- result.innerHTML=`<b>अनुमानित क्षेत्रफल: ${sqft.toLocaleString("en-IN",{maximumFractionDigits:2})} sq ft</b><br>Square Metres: ${(sqft*0.092903).toFixed(2)} m²<br>Land: ${whole} Bigha ${remainingBissa.toFixed(2)} Bissa<br><small>Note: चारों भुजाओं से हर अनियमित खेत का exact area तय नहीं होता। यह औसत विपरीत भुजाओं पर आधारित अनुमान है। स्थानीय Bigha conversion अलग हो सकता है।</small>`;
+
+ let sqft=0;
+
+ const mode=$("khet_mode").value;
+
+ if(mode==="rectangle"){
+
+  const length=Number($("khet_length").value);
+  const width=Number($("khet_width").value);
+
+  if(!$("khet_length").value||
+     !$("khet_width").value||
+     length<=0||width<=0)
+     throw new Error("Length aur Width feet mein bharein.");
+
+  sqft=length*width;
+
+ }else{
+
+  const count=Number($("khet_sides").value);
+  const pts=[];
+
+  for(let i=1;i<=count;i++){
+
+   const x=$("khet_x"+i).value;
+   const y=$("khet_y"+i).value;
+
+   if(x===""||y==="")
+   throw new Error("Har corner ke X aur Y coordinates bharein.");
+
+   pts.push([Number(x),Number(y)]);
+
+  }
+
+  let twice=0;
+
+  for(let i=0;i<pts.length;i++){
+
+   const j=(i+1)%pts.length;
+
+   twice+=pts[i][0]*pts[j][1]-pts[j][0]*pts[i][1];
+
+  }
+
+  sqft=Math.abs(twice)/2;
+
+  if(!Number.isFinite(sqft)||sqft<=0)
+  throw new Error("Coordinates check karein; area calculate nahi hua.");
+
  }
+
+ const bissaPerBigha=Number($("khet_bissa_per_bigha").value);
+ const sqftPerBissa=Number($("khet_sqft_per_bissa").value);
+
+ if(bissaPerBigha<=0||sqftPerBissa<=0)
+ throw new Error("Bigha-Bissa conversion valid rakhein.");
+
+ const totalBissa=sqft/sqftPerBissa;
+ const totalBigha=totalBissa/bissaPerBigha;
+
+ const wholeBigha=Math.floor(totalBigha);
+ const remainingBissa=totalBissa-wholeBigha*bissaPerBigha;
+
+ result.innerHTML=`
+ Area: ${sqft.toFixed(2)} Square Feet<br>
+ Area: ${(sqft/9).toFixed(2)} Square Yards<br>
+ Area: ${(sqft*0.092903).toFixed(2)} m²<br>
+ Total: ${totalBissa.toFixed(3)} Bissa<br>
+ Total: ${totalBigha.toFixed(4)} Bigha<br>
+ ${wholeBigha} Bigha ${remainingBissa.toFixed(3)} Bissa<br>
+ <small>
+ Square Feet automatically calculate hua.
+ Conversion: 1 Bigha = ${bissaPerBigha} Bissa;
+ 1 Bissa = ${sqftPerBissa} sq ft.
+ Local conversion jagah ke hisaab se badal sakta hai.
+ </small>
+ `;
+
+ }
+
  else if(t.custom==="password"){
+
  let length=Number($(id+"_length").value);
- if(!Number.isInteger(length)||length<8||length>64) throw 1;
+
+ if(!Number.isInteger(length)||length<8||length>64)
+ throw 1;
+
  let chars="ABCDEFGHJKLMNPQRSTUVWXYZabcdefghijkmnopqrstuvwxyz23456789!@#$%&*";
+
  let bytes=new Uint32Array(length);
+
  crypto.getRandomValues(bytes);
+
  let password=Array.from(bytes,x=>chars[x%chars.length]).join("");
+
  result.textContent=password;
+
  }
+
  recordRecent(id);
+
  return;
+
  }
 
  let v={};
+
  t.fields.forEach(f=>{
+
  let el=$(id+"_"+f[0]);
+
  if(!el || el.value==="") throw 1;
- v[f[0]]=f[2]==="text" || f[2]==="textarea" || f[2]==="date" || f[2]==="time"
+
+ v[f[0]]=f[2]==="text" ||
+ f[2]==="textarea" ||
+ f[2]==="date" ||
+ f[2]==="time"
  ?el.value:Number(el.value);
- if(typeof v[f[0]]==="number" && !Number.isFinite(v[f[0]])) throw 1;
+
+ if(typeof v[f[0]]==="number" &&
+ !Number.isFinite(v[f[0]])) throw 1;
+
  });
 
  result.innerHTML=t.calc(v);
+
  recordRecent(id);
 
  }catch(e){
- result.textContent=e instanceof Error?e.message:"Please enter valid values.";
+
+ result.textContent=e instanceof Error?
+ e.message:"Please enter valid values.";
+
  }
+
 }
 
 function escapeHTML(s){
+
  return s.replace(/[&<>"']/g,c=>({
- "&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"
+ "&":"&amp;",
+ "<":"&lt;",
+ ">":"&gt;",
+ '"':"&quot;",
+ "'":"&#39;"
  }[c]));
+
 }
 
 function startStopwatch(id){
+
  if(stopwatchInterval) return;
+
  stopwatchInterval=setInterval(()=>{
+
  stopwatchSeconds++;
+
  updateStopwatch(id);
+
  },1000);
+
 }
 
 function stopStopwatch(){
+
  clearInterval(stopwatchInterval);
  stopwatchInterval=null;
+
 }
 
 function resetStopwatch(id){
+
  stopStopwatch();
+
  stopwatchSeconds=0;
+
  updateStopwatch(id);
+
 }
 
 function updateStopwatch(id){
+
  let h=Math.floor(stopwatchSeconds/3600);
  let m=Math.floor(stopwatchSeconds%3600/60);
  let s=stopwatchSeconds%60;
- $(id+"_result").textContent=[h,m,s].map(x=>String(x).padStart(2,"0")).join(":");
+
+ $(id+"_result").textContent=
+ [h,m,s].map(x=>String(x).padStart(2,"0")).join(":");
+
 }
 
 function startTimer(id){
+
  let input=$(id+"_minutes").value;
  let mins=Number(input);
+
  if(!input || mins<=0 || mins>1440 || !Number.isFinite(mins)){
+
  $(id+"_result").textContent="Enter valid minutes (1-1440).";
  return;
+
  }
 
  stopTimer();
+
  timerSeconds=Math.floor(mins*60);
+
  updateTimer(id);
 
  timerInterval=setInterval(()=>{
+
  timerSeconds--;
+
  updateTimer(id);
 
  if(timerSeconds<=0){
+
  stopTimer();
+
  alert("Time is up!");
+
  }
+
  },1000);
+
 }
 
 function stopTimer(){
+
  clearInterval(timerInterval);
  timerInterval=null;
+
 }
 
 function updateTimer(id){
+
  let m=Math.floor(timerSeconds/60);
  let s=timerSeconds%60;
- $(id+"_result").textContent=`${String(m).padStart(2,"0")}:${String(s).padStart(2,"0")}`;
+
+ $(id+"_result").textContent=
+ `${String(m).padStart(2,"0")}:${String(s).padStart(2,"0")}`;
+
 }
 
 function renderCalendar(){
+
  let val=$("calendar_month").value;
+
  if(!val)return;
 
  let [y,m]=val.split("-").map(Number);
+
  let first=new Date(y,m-1,1).getDay();
  let days=new Date(y,m,0).getDate();
 
@@ -1560,168 +1890,319 @@ function renderCalendar(){
  for(let i=0;i<first;i++)html+="<span></span>";
 
  for(let d=1;d<=days;d++){
+
  html+=`<span style="padding:8px;background:var(--input);border-radius:6px">${d}</span>`;
+
  }
 
  html+="</div>";
+
  $("calendar_result").innerHTML=html;
+
 }
 
+const getStoredList=(key)=>{
 
-const getStoredList=(key)=>{try{return JSON.parse(localStorage.getItem(key)||"[]")}catch(e){return []}};
+ try{
+ return JSON.parse(localStorage.getItem(key)||"[]");
+ }catch(e){
+ return [];
+ }
+
+};
+
 function toggleFavourite(id){
+
  let list=getStoredList("kahFavourites");
- list=list.includes(id)?list.filter(x=>x!==id):[...list,id];
+
+ list=list.includes(id)?
+ list.filter(x=>x!==id):
+ [...list,id];
+
  localStorage.setItem("kahFavourites",JSON.stringify(list));
- renderTools();renderSavedPanel("favourites");
+
+ renderTools();
+ renderCreativeTools();
+ renderSavedPanel("favourites");
+
 }
+
 function recordRecent(id){
+
  let list=getStoredList("kahRecentlyUsed").filter(x=>x!==id);
- list.unshift(id);localStorage.setItem("kahRecentlyUsed",JSON.stringify(list.slice(0,8)));
+
+ list.unshift(id);
+
+ localStorage.setItem("kahRecentlyUsed",JSON.stringify(list.slice(0,8)));
+
  renderSavedPanel("recent");
+
 }
+
 function renderSavedPanel(mode){
- const panel=$("savedToolsPanel"),grid=$("savedToolsGrid"),title=$("savedToolsTitle");
+
+ const panel=$("savedToolsPanel");
+ const grid=$("savedToolsGrid");
+ const title=$("savedToolsTitle");
+
  if(!panel||!grid)return;
- let ids=mode==="favourites"?getStoredList("kahFavourites"):getStoredList("kahRecentlyUsed");
- title.textContent=mode==="favourites"?"⭐ Favourite Tools":"🕘 Recently Used";
- let chosen=ids.map(id=>tools.find(t=>t.id===id)).filter(Boolean);
+
+ let ids=mode==="favourites"?
+ getStoredList("kahFavourites"):
+ getStoredList("kahRecentlyUsed");
+
+ title.textContent=mode==="favourites"?
+ "⭐ Favourite Tools":
+ "🕘 Recently Used";
+
+ let chosen=ids.map(findAnyTool).filter(Boolean);
+
  panel.classList.remove("hidden");
- grid.innerHTML=chosen.length?chosen.map(t=>`<article class="tool"><h3>${t.icon} ${t.name}</h3><button onclick="jumpToTool('${t.id}')">Open Tool</button></article>`).join(""):"<p>No tools here yet. Use the ☆ Favourite button on any tool.";
+
+ grid.innerHTML=chosen.length?
+ chosen.map(t=>`
+ <article class="tool">
+ <h3>${t.icon} ${t.name}</h3>
+ <button onclick="jumpToTool('${t.id}')">Open Tool</button>
+ </article>
+ `).join(""):
+
+ "<p>No tools here yet. Use the ☆ Favourite button on any tool.";
+
 }
+
 function jumpToTool(id){
- $("savedToolsPanel").classList.add("hidden");activeCategory="all";
- document.querySelectorAll(".filter-btn").forEach(b=>b.classList.remove("active"));
- filterTools();let el=document.querySelector(`[data-tool="${id}"]`);
- if(el){el.classList.remove("hidden");el.scrollIntoView({behavior:"smooth",block:"center"});}
+
+ $("savedToolsPanel").classList.add("hidden");
+
+ activeCategory="all";
+
+ document.querySelectorAll(".filter-btn").forEach(b=>
+ b.classList.remove("active")
+ );
+
+ filterTools();
+
+ let el=document.querySelector(`[data-tool="${id}"]`);
+
+ if(el){
+
+ el.classList.remove("hidden");
+
+ el.scrollIntoView({
+ behavior:"smooth",
+ block:"center"
+ });
+
+ }
+
 }
+
 async function copyResult(id){
- const el=$(id+"_result");if(!el||!el.innerText.trim()){showToast("पहले result calculate करें.");return;}
- try{await navigator.clipboard.writeText(el.innerText);showToast("Result copied!");}
- catch(e){showToast("Copy not supported in this browser.");}
+
+ const el=$(id+"_result");
+
+ if(!el||!el.innerText.trim()){
+
+ showToast("पहले result calculate करें.");
+
+ return;
+
+ }
+
+ try{
+
+ await navigator.clipboard.writeText(el.innerText);
+
+ showToast("Result copied!");
+
+ }catch(e){
+
+ showToast("Copy not supported in this browser.");
+
+ }
+
 }
+
 let installPromptEvent=null;
-window.addEventListener("beforeinstallprompt",e=>{e.preventDefault();installPromptEvent=e;});
+
+window.addEventListener("beforeinstallprompt",e=>{
+
+ e.preventDefault();
+
+ installPromptEvent=e;
+
+});
+
 async function installWebsite(){
- if(installPromptEvent){installPromptEvent.prompt();await installPromptEvent.userChoice;installPromptEvent=null;}
- else{showToast("Browser menu खोलें और 'Install app' या 'Add to Home Screen' चुनें.");}
+
+ if(installPromptEvent){
+
+ installPromptEvent.prompt();
+
+ await installPromptEvent.userChoice;
+
+ installPromptEvent=null;
+
+ }else{
+
+ showToast("Browser menu खोलें और 'Install app' या 'Add to Home Screen' चुनें.");
+
+ }
+
 }
 
 function showToast(message){
+
  let t=$("toast");
+
  t.textContent=message;
+
  t.classList.remove("show");
+
  void t.offsetWidth;
+
  t.classList.add("show");
 
  clearTimeout(window.toastTimer);
+
  window.toastTimer=setTimeout(()=>{
+
  t.classList.remove("show");
+
  },3500);
+
 }
 
 function enterWebsite(name){
+
  name=name.trim();
 
  if(!name){
- $("welcomeError").textContent="Please enter your name.";
- return;
- }
 
- // Name is used only for the current visit.
- // It is NOT saved in Local Storage.
+ $("welcomeError").textContent="Please enter your name.";
+
+ return;
+
+ }
 
  $("welcomeOverlay").classList.add("hidden");
 
  $("changeNameBtn").textContent="👤 "+name+" · Change";
 
  showToast("🙏 Namaste, "+name+"! Welcome to KAAMKAAJ HUB 🚀");
- setTimeout(()=>$("zoneChooser").scrollIntoView({behavior:"smooth",block:"start"}),700);
+
 }
 
 function toggleTheme(){
+
  document.body.classList.toggle("light");
+
  let light=document.body.classList.contains("light");
+
  localStorage.setItem("kahTheme",light?"light":"dark");
+
  $("themeBtn").textContent=light?"🌙":"☀️";
+
 }
 
 function applyLanguage(){
- currentLanguage=$("languageSelect").value;
- localStorage.setItem("kahLanguage",currentLanguage);
-}
 
-function selectZone(zone){
- const creative=zone==="creative";
- $("creativeZoneContent").classList.toggle("hidden",!creative);
- $("categoriesSection").classList.toggle("hidden",creative);
- $("calculatorSection").classList.toggle("hidden",creative);
- $("creativeZoneBtn").classList.toggle("active",creative);
- $("calculatorZoneBtn").classList.toggle("active",!creative);
- if(creative)$("creativeZoneContent").scrollIntoView({behavior:"smooth",block:"start"});
- else{$("categoriesSection").classList.remove("hidden");$("calculatorSection").classList.remove("hidden");$("categoriesSection").scrollIntoView({behavior:"smooth",block:"start"});}
+ currentLanguage=$("languageSelect").value;
+
+ localStorage.setItem("kahLanguage",currentLanguage);
+
 }
-function makeCreative(type){
- const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
- let output="",target="";
- if(type==="style") {let n=$("styleName").value.trim();if(!n){showToast("Enter your name first.");return;}target="styleOutput";output=[`★ ${n} ★`,`『 ${n} 』`,`꧁༺ ${n} ༻꧂`,`✦ ${n} ✦`,`亗 ${n} 亗`,`♡ ${n} ♡`].join("<br>");}
- if(type==="nick"){let n=$("nickName").value.trim();if(!n){showToast("Enter your name first.");return;}target="nickOutput";output=[`${n} Boss`,`Mr. ${n}`,`${n} Star`,`Its ${n}`,`${n} X`,`The ${n}`].join("<br>");}
- if(type==="bio"){let n=$("bioName").value.trim(),i=$("bioInterest").value.trim();if(!n){showToast("Enter your name first.");return;}target="bioOutput";output=[`✨ ${esc(n)} | ${esc(i||"Dream • Learn • Create")}`,`🚀 Building my own story`,`📍 India | Stay positive`].join("<br>");}
- if(type==="caption"){target="captionOutput";let m=$("captionMood").value;let a={attitude:["Silent moves, loud results. 😎","My vibe, my rules. ⚡","Not perfect, just original. 🔥"],simple:["Little moments, big memories. ✨","Just enjoying the journey. 🌿","A simple day, a happy heart. 😊"],motivational:["Keep going. Your time will come. 🚀","Dream big, work quietly. 💫","Progress over perfection. 💪"],friendship:["Good friends, golden memories. 🤝","Life is better with true ones. ❤️","Together is a beautiful place. ✨"]};output=a[m].join("<br>");}
- $(target).innerHTML=output+`<button style="margin-top:10px" onclick="copyCreative('${target}')">📋 Copy</button>`;
-}
-async function copyCreative(id){try{await navigator.clipboard.writeText($(id).innerText);showToast("Copied!");}catch(e){showToast("Copy not available.");}}
 
 document.addEventListener("DOMContentLoaded",()=>{
 
- $("creativeZoneBtn").onclick=()=>selectZone("creative");
- $("calculatorZoneBtn").onclick=()=>selectZone("calculator");
  renderCategories();
+
  renderFilters();
+
+ renderCreativeTools();
+
  renderTools();
+
+ renderKhetCoordinateFields();
 
  $("languageSelect").value=currentLanguage;
 
  if(localStorage.getItem("kahTheme")==="light"){
- document.body.classList.add("light");
- $("themeBtn").textContent="🌙";
- }
 
- // Always ask for the visitor's name on every page load.
- // No visitor name is restored from Local Storage.
+ document.body.classList.add("light");
+
+ $("themeBtn").textContent="🌙";
+
+ }
 
  localStorage.removeItem("kahVisitorName");
 
  $("welcomeOverlay").classList.remove("hidden");
+
  $("changeNameBtn").textContent="👤 Guest";
 
  $("welcomeForm").addEventListener("submit",e=>{
+
  e.preventDefault();
+
  enterWebsite($("visitorName").value);
+
  });
 
  $("changeNameBtn").onclick=()=>{
+
  $("welcomeOverlay").classList.remove("hidden");
+
  $("visitorName").value="";
+
  $("welcomeError").textContent="";
+
  $("visitorName").focus();
+
  };
 
  $("themeBtn").onclick=toggleTheme;
+
  $("languageSelect").onchange=applyLanguage;
 
  $("searchInput").oninput=filterTools;
+
  $("searchBtn").onclick=filterTools;
+
  $("installBtn").onclick=installWebsite;
+
  $("showFavBtn").onclick=()=>renderSavedPanel("favourites");
+
  $("showRecentBtn").onclick=()=>renderSavedPanel("recent");
+
  $("showPopularBtn").onclick=()=>{
-  $("savedToolsTitle").textContent="🔥 Popular Tools";
-  const ids=["percentage","age","discount","fuel","marks","gst"];
-  $("savedToolsPanel").classList.remove("hidden");
-  $("savedToolsGrid").innerHTML=ids.map(id=>tools.find(t=>t.id===id)).filter(Boolean).map(t=>`<article class="tool"><h3>${t.icon} ${t.name}</h3><button onclick="jumpToTool('${t.id}')">Open Tool</button></article>`).join("");
+
+ $("savedToolsTitle").textContent="🔥 Popular Tools";
+
+ const ids=["percentage","age","discount","fuel","marks","gst"];
+
+ $("savedToolsPanel").classList.remove("hidden");
+
+ $("savedToolsGrid").innerHTML=ids
+ .map(id=>tools.find(t=>t.id===id))
+ .filter(Boolean)
+ .map(t=>`
+ <article class="tool">
+ <h3>${t.icon} ${t.name}</h3>
+ <button onclick="jumpToTool('${t.id}')">Open Tool</button>
+ </article>
+ `).join("");
+
  };
- $("showAllBtn").onclick=()=>{$("savedToolsPanel").classList.add("hidden");setCategory("all");};
+
+ $("showAllBtn").onclick=()=>{
+
+ $("savedToolsPanel").classList.add("hidden");
+
+ setCategory("all");
+
+ };
 
 });
 
