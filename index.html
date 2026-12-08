@@ -2,16 +2,19 @@
 <html lang="en">
 <head>
 <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-TPJ8V3QJ"></script>
+
 <script>
-window.dataLayer=window.dataLayer||[];
+window.dataLayer = window.dataLayer || [];
 function gtag(){dataLayer.push(arguments);}
-gtag('js',new Date());
+gtag('js', new Date());
 </script>
 
 <title>KAAMKAAJ HUB | All-in-One Tools</title>
+
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="theme-color" content="#080d19">
+
 <meta name="description" content="KAAMKAAJ HUB - Free online calculators, student tools, vehicle tools, converters and daily utilities.">
 <meta name="keywords" content="online tools, calculator, GST calculator, fuel calculator, student tools, QR generator">
 <meta name="author" content="Harsh Singh">
@@ -29,2080 +32,2181 @@ gtag('js',new Date());
 <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
 
 <style>
-:root{
---bg:#080d19;
---card:#111a2b;
---text:#f7f9ff;
---muted:#a3aec2;
---accent:#6c8cff;
---border:#25324a;
---input:#0b1220;
---green:#62d9a0;
---shadow:0 18px 45px rgba(0,0,0,.22);
+:root {
+ --bg:#080d19;
+ --card:#111a2b;
+ --text:#f7f9ff;
+ --muted:#a3aec2;
+ --accent:#6c8cff;
+ --border:#25324a;
+ --input:#0b1220;
+ --green:#62d9a0;
+ --shadow:0 18px 45px rgba(0,0,0,.22);
 }
 
-body.light{
---bg:#f3f6fc;
---card:#fff;
---text:#172033;
---muted:#667085;
---accent:#456cf5;
---border:#dce3ef;
---input:#f8faff;
---shadow:0 18px 45px rgba(35,55,90,.09);
+body.light {
+ --bg:#f3f6fc;
+ --card:#ffffff;
+ --text:#172033;
+ --muted:#667085;
+ --accent:#456cf5;
+ --border:#dce3ef;
+ --input:#f8faff;
+ --shadow:0 18px 45px rgba(35,55,90,.09);
 }
 
-*{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth}
-
-body{
-font-family:Segoe UI,Arial,sans-serif;
-background:var(--bg);
-color:var(--text);
-min-height:100vh;
-transition:.25s;
+* {
+ box-sizing:border-box;
+ margin:0;
+ padding:0;
 }
 
-button,input,select{font:inherit}
-button{cursor:pointer}
+html {scroll-behavior:smooth;}
 
-header{
-position:sticky;
-top:0;
-z-index:20;
-display:flex;
-justify-content:space-between;
-align-items:center;
-gap:15px;
-padding:15px 7%;
-background:var(--bg);
-border-bottom:1px solid var(--border);
+body {
+ font-family:Segoe UI,Arial,sans-serif;
+ background:var(--bg);
+ color:var(--text);
+ min-height:100vh;
+ transition:.25s;
 }
 
-.logo{
-display:flex;
-align-items:center;
-font-size:24px;
-font-weight:900;
-letter-spacing:1px;
-white-space:nowrap;
+button,input,select {font:inherit;}
+button {cursor:pointer;}
+
+header {
+ position:sticky;
+ top:0;
+ z-index:20;
+ display:flex;
+ justify-content:space-between;
+ align-items:center;
+ gap:15px;
+ padding:15px 7%;
+ background:var(--bg);
+ border-bottom:1px solid var(--border);
 }
 
-.logo img{
-width:38px;
-height:38px;
-object-fit:contain;
-margin-right:8px;
+.logo {
+ display:flex;
+ align-items:center;
+ font-size:24px;
+ font-weight:900;
+ letter-spacing:1px;
+ white-space:nowrap;
 }
 
-.logo span{color:var(--accent)}
+.logo img {
+ width:38px;
+ height:38px;
+ object-fit:contain;
+ margin-right:8px;
+}
 
-.header-right{
-display:flex;
-align-items:center;
-gap:9px;
-flex-wrap:wrap;
-justify-content:flex-end;
+.logo span {color:var(--accent);}
+
+.header-right {
+ display:flex;
+ align-items:center;
+ gap:9px;
+ flex-wrap:wrap;
+ justify-content:flex-end;
 }
 
 .header-right button,
-.header-right select{
-background:var(--card);
-color:var(--text);
-border:1px solid var(--border);
-border-radius:10px;
-padding:10px;
+.header-right select {
+ background:var(--card);
+ color:var(--text);
+ border:1px solid var(--border);
+ border-radius:10px;
+ padding:10px;
 }
 
-.hero{
-text-align:center;
-padding:75px 7% 60px;
-background:radial-gradient(ellipse at top,#243b78 0%,transparent 67%);
+.hero {
+ text-align:center;
+ padding:75px 7% 60px;
+ background:radial-gradient(ellipse at top,#243b78 0%,transparent 67%);
 }
 
-.badge{
-display:inline-block;
-padding:8px 16px;
-border-radius:30px;
-background:rgba(108,140,255,.15);
-color:#9db2ff;
-font-size:12px;
-letter-spacing:1px;
-margin-bottom:20px;
+.badge {
+ display:inline-block;
+ padding:8px 16px;
+ border-radius:30px;
+ background:rgba(108,140,255,.15);
+ color:#9db2ff;
+ font-size:12px;
+ letter-spacing:1px;
+ margin-bottom:20px;
 }
 
-.hero h1{
-font-size:clamp(38px,7vw,68px);
-font-weight:900;
-line-height:1.15;
+.hero h1 {
+ font-size:clamp(38px,7vw,68px);
+ font-weight:900;
+ line-height:1.15;
 }
 
-.hero h1 span{color:var(--accent)}
+.hero h1 span {color:var(--accent);}
 
-.hero p{
-max-width:650px;
-margin:18px auto;
-color:var(--muted);
-font-size:17px;
-line-height:1.7;
+.hero p {
+ max-width:650px;
+ margin:18px auto;
+ color:var(--muted);
+ font-size:17px;
+ line-height:1.7;
 }
 
-.search-box{
-max-width:650px;
-margin:28px auto 0;
-display:flex;
-background:var(--card);
-border:1px solid var(--border);
-border-radius:13px;
-overflow:hidden;
+.search-box {
+ max-width:650px;
+ margin:28px auto 0;
+ display:flex;
+ background:var(--card);
+ border:1px solid var(--border);
+ border-radius:13px;
+ overflow:hidden;
 }
 
-.search-box input{
-flex:1;
-min-width:0;
-padding:16px;
-background:transparent;
-border:0;
-outline:0;
-color:var(--text);
+.search-box input {
+ flex:1;
+ min-width:0;
+ padding:16px;
+ background:transparent;
+ border:0;
+ outline:0;
+ color:var(--text);
 }
 
 .search-box button,
 .primary-btn,
-.tool button{
-border:0;
-background:var(--accent);
-color:white;
-font-weight:700;
-border-radius:9px;
-padding:12px 17px;
+.tool button {
+ border:0;
+ background:var(--accent);
+ color:white;
+ font-weight:700;
+ border-radius:9px;
+ padding:12px 17px;
 }
 
-.container{padding:45px 7%}
+.container {padding:45px 7%;}
 
-.section-title{
-font-size:28px;
-margin-bottom:9px;
+.section-title {
+ font-size:28px;
+ margin-bottom:9px;
 }
 
-.section-subtitle{
-color:var(--muted);
-margin-bottom:25px;
-line-height:1.6;
+.section-subtitle {
+ color:var(--muted);
+ margin-bottom:25px;
+ line-height:1.6;
 }
 
-.categories,.tools{
-display:grid;
-grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
-gap:17px;
+.categories,
+.tools {
+ display:grid;
+ grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+ gap:17px;
 }
 
-.category,.tool{
-background:var(--card);
-border:1px solid var(--border);
-border-radius:16px;
-padding:22px;
-box-shadow:var(--shadow);
+.category,
+.tool {
+ background:var(--card);
+ border:1px solid var(--border);
+ border-radius:16px;
+ padding:22px;
+ box-shadow:var(--shadow);
 }
 
-.category{
-cursor:pointer;
-transition:.2s;
+.category {
+ cursor:pointer;
+ transition:.2s;
 }
 
-.category:hover{
-transform:translateY(-5px);
-border-color:var(--accent);
+.category:hover {
+ transform:translateY(-5px);
+ border-color:var(--accent);
 }
 
-.category .icon{
-font-size:34px;
-margin-bottom:12px;
+.category .icon {
+ font-size:34px;
+ margin-bottom:12px;
 }
 
-.category h3{margin-bottom:8px}
+.category h3 {margin-bottom:8px;}
 
-.category p{
-color:var(--muted);
-font-size:14px;
-line-height:1.5;
+.category p {
+ color:var(--muted);
+ font-size:14px;
+ line-height:1.5;
 }
 
-.filter-row{
-display:flex;
-gap:9px;
-flex-wrap:wrap;
-margin-bottom:22px;
+.filter-row {
+ display:flex;
+ gap:9px;
+ flex-wrap:wrap;
+ margin-bottom:22px;
 }
 
-.filter-btn{
-background:var(--card);
-color:var(--text);
-border:1px solid var(--border);
-border-radius:30px;
-padding:9px 15px;
+.filter-btn {
+ background:var(--card);
+ color:var(--text);
+ border:1px solid var(--border);
+ border-radius:30px;
+ padding:9px 15px;
 }
 
-.filter-btn.active{
-background:var(--accent);
-color:white;
+.filter-btn.active {
+ background:var(--accent);
+ color:white;
 }
 
-.tool h3{
-font-size:18px;
-margin-bottom:15px;
+.tool h3 {
+ font-size:18px;
+ margin-bottom:15px;
 }
 
-.tool p{
-color:var(--muted);
-font-size:13px;
-margin-bottom:12px;
-line-height:1.5;
+.tool p {
+ color:var(--muted);
+ font-size:13px;
+ margin-bottom:12px;
+ line-height:1.5;
 }
 
-.tool input,.tool select{
-display:block;
-width:100%;
-padding:12px;
-margin-bottom:11px;
-background:var(--input);
-border:1px solid var(--border);
-border-radius:9px;
-color:var(--text);
-outline:none;
+.tool input,
+.tool select {
+ display:block;
+ width:100%;
+ padding:12px;
+ margin-bottom:11px;
+ background:var(--input);
+ border:1px solid var(--border);
+ border-radius:9px;
+ color:var(--text);
+ outline:none;
 }
 
-.tool input:focus,.tool select:focus{
-border-color:var(--accent);
+.tool input:focus,
+.tool select:focus {
+ border-color:var(--accent);
 }
 
-.tool button{width:100%}
+.tool button {width:100%;}
 
-.tool button.secondary{
-margin-top:8px;
-background:#34435f;
+.tool button.secondary {
+ margin-top:8px;
+ background:#34435f;
 }
 
-.result{
-min-height:20px;
-margin-top:13px;
-color:var(--green);
-font-weight:700;
-line-height:1.7;
-overflow-wrap:anywhere;
-font-size:14px;
+.result {
+ min-height:20px;
+ margin-top:13px;
+ color:var(--green);
+ font-weight:700;
+ line-height:1.7;
+ overflow-wrap:anywhere;
+ font-size:14px;
 }
 
-.result canvas,.result img{
-display:block;
-max-width:100%;
-margin:12px auto;
-background:white;
-padding:8px;
-border-radius:8px;
+.result canvas,
+.result img {
+ display:block;
+ max-width:100%;
+ margin:12px auto;
+ background:white;
+ padding:8px;
+ border-radius:8px;
 }
 
-.hidden{display:none!important}
+.hidden {display:none!important;}
 
-.social{
-text-align:center;
-padding:48px 7%;
-background:var(--card);
-border-top:1px solid var(--border);
+.social {
+ text-align:center;
+ padding:48px 7%;
+ background:var(--card);
+ border-top:1px solid var(--border);
 }
 
-.social p{
-color:var(--muted);
-margin:12px 0 22px;
+.social p {
+ color:var(--muted);
+ margin:12px 0 22px;
 }
 
-.social-links{
-display:flex;
-justify-content:center;
-gap:12px;
-flex-wrap:wrap;
+.social-links {
+ display:flex;
+ justify-content:center;
+ gap:12px;
+ flex-wrap:wrap;
 }
 
-.social-links a{
-text-decoration:none;
-color:var(--text);
-border:1px solid var(--border);
-padding:11px 18px;
-border-radius:10px;
+.social-links a {
+ text-decoration:none;
+ color:var(--text);
+ border:1px solid var(--border);
+ padding:11px 18px;
+ border-radius:10px;
 }
 
-.social-links a:hover{
-background:var(--accent);
-color:white;
+.social-links a:hover {
+ background:var(--accent);
+ color:white;
 }
 
-footer{
-text-align:center;
-padding:25px;
-color:var(--muted);
-font-size:13px;
+footer {
+ text-align:center;
+ padding:25px;
+ color:var(--muted);
+ font-size:13px;
 }
 
-.overlay{
-position:fixed;
-inset:0;
-z-index:1000;
-display:flex;
-align-items:center;
-justify-content:center;
-padding:20px;
-background:rgba(3,7,18,.90);
-backdrop-filter:blur(10px);
+.overlay {
+ position:fixed;
+ inset:0;
+ z-index:1000;
+ display:flex;
+ align-items:center;
+ justify-content:center;
+ padding:20px;
+ background:rgba(3,7,18,.90);
+ backdrop-filter:blur(10px);
 }
 
-.welcome-card{
-width:min(100%,420px);
-padding:32px 26px;
-text-align:center;
-background:#111a2b;
-color:white;
-border:1px solid #34415a;
-border-radius:22px;
-box-shadow:0 20px 70px rgba(0,0,0,.45);
-animation:welcomePop .65s cubic-bezier(.16,1,.3,1);
+.welcome-card {
+ width:min(100%,420px);
+ padding:32px 26px;
+ text-align:center;
+ background:#111a2b;
+ color:white;
+ border:1px solid #34415a;
+ border-radius:22px;
+ box-shadow:0 20px 70px rgba(0,0,0,.45);
+ animation:welcomePop .65s cubic-bezier(.16,1,.3,1);
 }
 
-@keyframes welcomePop{
-0%{opacity:0;transform:translateY(35px) scale(.75)}
-70%{transform:translateY(-5px) scale(1.03)}
-100%{opacity:1;transform:translateY(0) scale(1)}
+@keyframes welcomePop {
+ 0% {
+  opacity:0;
+  transform:translateY(35px) scale(.75);
+ }
+ 70% {
+  transform:translateY(-5px) scale(1.03);
+ }
+ 100% {
+  opacity:1;
+  transform:translateY(0) scale(1);
+ }
 }
 
-.profile-photo{
-width:112px;
-height:112px;
-border-radius:50%;
-object-fit:cover;
-object-position:center 28%;
-border:3px solid #6c8cff;
-margin:0 auto 17px;
-display:block;
-background:#25324a;
+.profile-photo {
+ width:112px;
+ height:112px;
+ border-radius:50%;
+ object-fit:cover;
+ object-position:center 28%;
+ border:3px solid #6c8cff;
+ margin:0 auto 17px;
+ display:block;
+ background:#25324a;
 }
 
-.welcome-card h2{
-font-size:25px;
-margin-bottom:10px;
+.welcome-card h2 {
+ font-size:25px;
+ margin-bottom:10px;
 }
 
-.welcome-card p{
-color:#b7c1d4;
-line-height:1.6;
-margin-bottom:19px;
+.welcome-card p {
+ color:#b7c1d4;
+ line-height:1.6;
+ margin-bottom:19px;
 }
 
-.welcome-card input{
-width:100%;
-padding:14px;
-border-radius:10px;
-border:1px solid #42516d;
-background:#080d19;
-color:white;
-margin-bottom:13px;
+.welcome-card input {
+ width:100%;
+ padding:14px;
+ border-radius:10px;
+ border:1px solid #42516d;
+ background:#080d19;
+ color:white;
+ margin-bottom:13px;
 }
 
-.welcome-card button{
-width:100%;
-padding:14px;
-border:0;
-border-radius:10px;
-background:#6c8cff;
-color:white;
-font-weight:800;
+.welcome-card button {
+ width:100%;
+ padding:14px;
+ border:0;
+ border-radius:10px;
+ background:#6c8cff;
+ color:white;
+ font-weight:800;
 }
 
-.welcome-error{
-color:#ff9b9b;
-font-size:13px;
+.welcome-error {
+ color:#ff9b9b;
+ font-size:13px;
 }
 
-.toast{
-position:fixed;
-left:50%;
-top:22px;
-z-index:1200;
-display:none;
-transform:translateX(-50%);
-background:linear-gradient(120deg,#526ff0,#8057db);
-color:white;
-padding:16px 24px;
-border-radius:14px;
-box-shadow:0 12px 40px rgba(0,0,0,.35);
-font-weight:800;
-text-align:center;
-width:max-content;
-max-width:90%;
+.toast {
+ position:fixed;
+ left:50%;
+ top:22px;
+ z-index:1200;
+ display:none;
+ transform:translateX(-50%);
+ background:linear-gradient(120deg,#526ff0,#8057db);
+ color:white;
+ padding:16px 24px;
+ border-radius:14px;
+ box-shadow:0 12px 40px rgba(0,0,0,.35);
+ font-weight:800;
+ text-align:center;
+ width:max-content;
+ max-width:90%;
 }
 
-.toast.show{
-display:block;
-animation:namasteAnimation .75s cubic-bezier(.16,1,.3,1);
+.toast.show {
+ display:block;
+ animation:namasteAnimation .75s cubic-bezier(.16,1,.3,1);
 }
 
-@keyframes namasteAnimation{
-0%{opacity:0;transform:translate(-50%,-45px) scale(.7)}
-65%{opacity:1;transform:translate(-50%,7px) scale(1.06)}
-100%{opacity:1;transform:translate(-50%,0) scale(1)}
+@keyframes namasteAnimation {
+ 0% {
+  opacity:0;
+  transform:translate(-50%,-45px) scale(.7);
+ }
+ 65% {
+  opacity:1;
+  transform:translate(-50%,7px) scale(1.06);
+ }
+ 100% {
+  opacity:1;
+  transform:translate(-50%,0) scale(1);
+ }
 }
 
-/* HUB 2.0 */
-
-.feature-strip{
-display:grid;
-grid-template-columns:repeat(auto-fit,minmax(170px,1fr));
-gap:12px;
-margin:22px 0;
+@media(max-width:650px) {
+ header {
+  padding:13px 5%;
+  align-items:flex-start;
+ }
+ .logo {font-size:19px;}
+ .logo img {
+  width:32px;
+  height:32px;
+ }
+ .header-right {gap:5px;}
+ .header-right button,
+ .header-right select {padding:8px;font-size:12px;}
+ .hero {padding:55px 5% 42px;}
+ .container {padding:35px 5%;}
+ .categories,.tools {
+  grid-template-columns:1fr;
+ }
+ .search-box button {padding:0 12px;}
+ .section-title {font-size:24px;}
 }
 
-.feature-chip{
-background:var(--card);
-border:1px solid var(--border);
-border-radius:12px;
-padding:13px;
-color:var(--text);
-font-size:14px;
-}
+.upgrade-actions{display:flex;gap:9px;flex-wrap:wrap;margin:0 0 18px}
+.saved-panel{margin:0 0 22px;padding:18px;border:1px solid var(--border);border-radius:16px;background:var(--card)}
+.saved-panel h3{margin-bottom:14px}
+.fav-toggle{width:auto!important;padding:7px 10px!important;margin-bottom:12px;background:#34435f!important;font-size:12px}
+.copy-result-btn{margin-top:8px}
+.tool .result:empty+.copy-result-btn{display:none}
 
-.tool-top{
-display:flex;
-align-items:flex-start;
-justify-content:space-between;
-gap:10px;
-}
+.creative-tool .result{white-space:pre-wrap}
+.creative-tool textarea{display:block;width:100%;min-height:75px;padding:12px;margin-bottom:11px;background:var(--input);color:var(--text);border:1px solid var(--border);border-radius:9px}
+.creative-tool .creative-actions{display:flex;gap:8px;flex-wrap:wrap}
+.creative-tool .creative-actions button{flex:1;min-width:110px}
 
-.tool-top h3{flex:1}
-
-.fav-btn{
-width:auto!important;
-min-width:40px;
-padding:7px 10px!important;
-background:transparent!important;
-border:1px solid var(--border)!important;
-color:var(--text)!important;
-}
-
-.fav-btn.active{
-color:#f5b82e!important;
-border-color:#f5b82e!important;
-}
-
-.tool-actions{
-display:flex;
-gap:8px;
-margin-top:8px;
-}
-
-.tool-actions button{flex:1}
-
-.tool textarea,.tool select{
-display:block;
-width:100%;
-padding:12px;
-margin-bottom:11px;
-background:var(--input);
-color:var(--text);
-border:1px solid var(--border);
-border-radius:9px;
-}
-
-.subsection-title{
-font-size:21px;
-margin:24px 0 13px;
-}
-
-.small-note{
-font-size:12px;
-color:var(--muted);
-line-height:1.5;
-margin:0 0 10px;
-}
-
-.install-btn{
-background:var(--accent)!important;
-color:white!important;
-}
-
-@media(max-width:650px){
-header{
-padding:13px 5%;
-align-items:flex-start;
-}
-.logo{font-size:19px}
-.logo img{
-width:32px;
-height:32px;
-}
-.header-right{gap:5px}
-.header-right button,.header-right select{
-padding:8px;
-font-size:12px;
-}
-.hero{padding:55px 5% 42px}
-.container{padding:35px 5%}
-.categories,.tools{grid-template-columns:1fr}
-.search-box button{padding:0 12px}
-.section-title{font-size:24px}
-.feature-strip{grid-template-columns:repeat(2,minmax(0,1fr))}
-.tool-actions{flex-direction:column}
-}
 </style>
 </head>
 
 <body>
 
 <header>
-<div class="logo">
-<img src="Futuristic%20KH%20Crown%20Tech%20Emblem.png" alt="KAAMKAAJ Logo">
-KAAM<span>KAAJ</span> HUB
-</div>
+ <div class="logo">
+  <img src="Futuristic%20KH%20Crown%20Tech%20Emblem.png"
+       alt="KAAMKAAJ Logo">
+  KAAM<span>KAAJ</span> HUB
+ </div>
 
-<div class="header-right">
-<button id="changeNameBtn">👤 Guest</button>
+ <div class="header-right">
+  <button id="changeNameBtn">👤 Guest</button>
 
-<select id="languageSelect">
-<option value="en">English</option>
-<option value="hi">Hinglish</option>
-<option value="hn">हिंदी</option>
-</select>
+  <select id="languageSelect">
+   <option value="en">English</option>
+   <option value="hi">Hinglish</option>
+   <option value="hn">हिंदी</option>
+  </select>
 
-<button id="installBtn" class="install-btn" hidden>📲 Install</button>
-<button id="themeBtn">☀️</button>
-</div>
+  <button id="themeBtn">☀️</button>
+ </div>
 </header>
 
 <main>
 
 <section class="hero">
-<div class="badge">YOUR EVERYDAY DIGITAL ASSISTANT</div>
 
-<h1>
-Smart Solutions
-<br>
-<span>For Everyday Life.</span>
-</h1>
+ <div class="badge">YOUR EVERYDAY DIGITAL ASSISTANT</div>
 
-<p>
-Calculate, convert, plan and simplify your everyday tasks.
-All your useful digital tools in one place.
-</p>
+ <h1>
+  Smart Solutions
+  <br>
+  <span>For Everyday Life.</span>
+ </h1>
 
-<div class="search-box">
-<input id="searchInput" type="search" placeholder="Search any tool...">
-<button id="searchBtn">Search</button>
-</div>
+ <p>
+  Calculate, convert, plan and simplify your everyday tasks.
+  All your useful digital tools in one place.
+ </p>
+
+ <div class="search-box">
+  <input id="searchInput"
+   type="search"
+   placeholder="Search any tool...">
+
+  <button id="searchBtn">Search</button>
+ </div>
+
+</section>
+
+<section class="container" id="creativitySection">
+ <h2 class="section-title">🎨 NAME &amp; CREATIVITY ZONE</h2>
+ <p class="section-subtitle">Create stylish names, bios, captions and creative text in seconds.</p>
+ <div class="tools" id="creativeToolsGrid"></div>
 </section>
 
 <section class="container" id="categoriesSection">
-<h2 class="section-title">Explore Categories</h2>
-<p class="section-subtitle">Choose your category and find useful tools.</p>
-<div class="categories" id="categoriesGrid"></div>
-</section>
 
-<section class="container" id="upgradeSection">
+ <h2 class="section-title">Explore Categories</h2>
 
-<h2 class="section-title">✨ KAAMKAAJ HUB 2.0</h2>
-<p class="section-subtitle">Your useful tools, now smarter and easier to access.</p>
+ <p class="section-subtitle">
+  Choose your category and find useful tools.
+ </p>
 
-<div class="feature-strip">
-<div class="feature-chip">⭐ <b>Favourite Tools</b><br><span class="small-note">Save tools you use often.</span></div>
-<div class="feature-chip">🕘 <b>Recently Used</b><br><span class="small-note">Quickly reopen recent tools.</span></div>
-<div class="feature-chip">🔎 <b>Smart Search</b><br><span class="small-note">Search by tool name or purpose.</span></div>
-<div class="feature-chip">📋 <b>Copy Result</b><br><span class="small-note">Copy calculator results easily.</span></div>
-<div class="feature-chip">📲 <b>Install Website</b><br><span class="small-note">Add KAAMKAAJ HUB to your device.</span></div>
-<div class="feature-chip">🔥 <b>Popular Tools</b><br><span class="small-note">Quick access to commonly used tools.</span></div>
-</div>
-
-<h3 class="subsection-title">⭐ Favourite Tools</h3>
-<div class="tools" id="favouritesGrid"></div>
-
-<h3 class="subsection-title">🕘 Recently Used</h3>
-<div class="tools" id="recentGrid"></div>
-
-<h3 class="subsection-title">🔥 Popular Tools</h3>
-<div class="tools" id="popularGrid"></div>
+ <div class="categories" id="categoriesGrid"></div>
 
 </section>
 
 <section class="container" id="calculatorSection">
 
-<h2 class="section-title">All Useful Tools</h2>
-<p class="section-subtitle">51 tools designed to make everyday work easier.</p>
+ <h2 class="section-title">🧮 CALCULATOR ZONE</h2>
 
-<div class="filter-row" id="filterRow"></div>
-<div class="tools" id="toolsGrid"></div>
+ <p class="section-subtitle">
+  Everyday calculators and practical utility tools in one place.
+ </p>
 
-<p id="noResults" class="hidden">No matching tools found.</p>
+ <div class="upgrade-actions">
+  <button class="filter-btn" id="installBtn" type="button">📲 Install Website</button>
+  <button class="filter-btn" id="showFavBtn" type="button">⭐ Favourite Tools</button>
+  <button class="filter-btn" id="showRecentBtn" type="button">🕘 Recently Used</button>
+  <button class="filter-btn" id="showPopularBtn" type="button">🔥 Popular Tools</button>
+  <button class="filter-btn" id="showAllBtn" type="button">🧰 All Tools</button>
+ </div>
+
+ <div id="savedToolsPanel" class="saved-panel hidden">
+  <h3 id="savedToolsTitle"></h3>
+  <div class="tools" id="savedToolsGrid"></div>
+ </div>
+
+ <div class="filter-row" id="filterRow"></div>
+
+ <div class="tools" id="toolsGrid"></div>
+
+ <p id="noResults" class="hidden">
+  No matching tools found.
+ </p>
 
 </section>
+
 </main>
 
 <section class="social">
 
-<h2>Connect With Harsh Singh</h2>
-<p>Explore my work and follow my journey.</p>
+ <h2>Connect With Harsh Singh</h2>
 
-<div class="social-links">
+ <p>Explore my work and follow my journey.</p>
 
-<a href="https://www.instagram.com/harshu_singh72/" target="_blank" rel="noopener noreferrer">
-📸 Instagram
-</a>
+ <div class="social-links">
 
-<a href="https://x.com/legacyholderboy" target="_blank" rel="noopener noreferrer">
-𝕏 Twitter / X
-</a>
+  <a href="https://www.instagram.com/harshu_singh72/"
+   target="_blank" rel="noopener noreferrer">
+   📸 Instagram
+  </a>
 
-<a href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer">
-💼 LinkedIn
-</a>
+  <a href="https://x.com/legacyholderboy"
+   target="_blank" rel="noopener noreferrer">
+   𝕏 Twitter / X
+  </a>
 
-</div>
+  <a href="https://www.linkedin.com/"
+   target="_blank" rel="noopener noreferrer">
+   💼 LinkedIn
+  </a>
+
+ </div>
+
 </section>
 
 <footer>
-© 2026 KAAMKAAJ HUB. All Rights Reserved.
-<br><br>
-Made with ❤️ by Harsh Singh
+ © 2026 KAAMKAAJ HUB. All Rights Reserved.
+ <br><br>
+ Made with ❤️ by Harsh Singh
 </footer>
 
 <div class="overlay" id="welcomeOverlay">
 
-<form class="welcome-card" id="welcomeForm">
+ <form class="welcome-card" id="welcomeForm">
 
-<img class="profile-photo" src="harsh.jpg" alt="Harsh Singh">
+  <img class="profile-photo"
+   src="harsh.jpg"
+   alt="Harsh Singh">
 
-<h2>Welcome to KAAMKAAJ HUB 👋</h2>
-<p>Enter your name and explore your everyday digital tools.</p>
+  <h2>Welcome to KAAMKAAJ HUB 👋</h2>
 
-<input id="visitorName" type="text" maxlength="30" placeholder="Enter your name" required>
+  <p>Enter your name and explore your everyday digital tools.</p>
 
-<button type="submit">LET'S EXPLORE →</button>
+  <input id="visitorName"
+   type="text"
+   maxlength="30"
+   placeholder="Enter your name"
+   required>
 
-<p id="welcomeError" class="welcome-error"></p>
+  <button type="submit">
+   LET'S EXPLORE →
+  </button>
 
-</form>
+  <p id="welcomeError" class="welcome-error"></p>
+
+ </form>
+
 </div>
 
 <div class="toast" id="toast"></div>
 
 <script>
+
 "use strict";
 
-const $=id=>document.getElementById(id);
+const $ = id => document.getElementById(id);
 
-let activeCategory="all";
-let currentLanguage=localStorage.getItem("kahLanguage")||"en";
-let stopwatchInterval=null;
-let timerInterval=null;
-let stopwatchSeconds=0;
-let timerSeconds=0;
+let activeCategory = "all";
+let currentLanguage = localStorage.getItem("kahLanguage") || "en";
+let stopwatchInterval = null;
+let timerInterval = null;
+let stopwatchSeconds = 0;
+let timerSeconds = 0;
 
-const categories=[
-["all","🧰","All Tools","Explore all 51 tools."],
-["calculator","🧮","Calculators","Everyday calculations."],
-["vehicle","🚗","Vehicle Tools","Mileage and travel calculations."],
-["student","📚","Student Tools","Academic calculations."],
-["converter","🔄","Converters","Convert everyday units."],
-["text","✍️","Text Tools","Manage and edit text."],
-["daily","⚙️","Daily Utilities","Useful everyday utilities."]
+const categories = [
+ ["all","🧰","All Tools","Explore all 51 tools."],
+ ["calculator","🧮","Calculators","Everyday calculations."],
+ ["vehicle","🚗","Vehicle Tools","Mileage and travel calculations."],
+ ["student","📚","Student Tools","Academic calculations."],
+ ["converter","🔄","Converters","Convert everyday units."],
+ ["text","✍️","Text Tools","Manage and edit text."],
+ ["daily","⚙️","Daily & Land Tools","Useful everyday and land measurement tools."]
 ];
 
-const tools=[
+const creativeTools = [
+ {id:"stylish-name",icon:"✨",name:"Stylish Name Generator",fields:["Enter Your Name"],run:v=>[`꧁༺ ${v[0]} ༻꧂`,`『 ${v[0]} 』`,`★彡 ${v[0]} 彡★`,`亗 ${v[0]} 亗`,`✦ ${v[0]} ✦`,`♛ ${v[0]} ♛`,`ツ ${v[0]} ツ`].join("\n")},
+ {id:"nickname",icon:"😎",name:"Nickname Generator",fields:["Enter Your Name"],run:v=>{let n=v[0].trim();return [`${n} King`,`${n} Boss`,`${n} Legend`,`Mr. ${n}`,`${n} Star`,`${n} Pro`,`Official ${n}`,`${n} Rockstar`].join("\n");}},
+ {id:"instagram-bio",icon:"📸",name:"Instagram Bio Generator",fields:["Your Name","Your Interest"],run:v=>[`✨ ${v[0]}`,`🎯 ${v[1]}`,"🚀 Dream Big | Work Hard","📍 Creating My Own Story"].join("\n")},
+ {id:"caption",icon:"✍️",name:"Caption Generator",fields:["Enter Topic"],run:v=>[`Making memories with ${v[0]} ✨`,`Different mindset. Different journey. 🚀`,`Creating moments, not excuses. 🔥`,`Every story has its own style. ✨`,`Let your work speak. 💯`].join("\n")},
+ {id:"username",icon:"👤",name:"Username Generator",fields:["Enter Your Name"],run:v=>{let n=v[0].toLowerCase().replace(/[^a-z0-9]/g,"");return [`its_${n}`,`real_${n}`,`the_${n}`,`${n}_official`,`mr_${n}`,`legend_${n}`,`${n}_x`].join("\n");}},
+ {id:"hashtag",icon:"#️⃣",name:"Hashtag Generator",fields:["Enter Topic"],run:v=>{let n=v[0].trim().replace(/\s+/g,"");return [`#${n}`,`#${n}Lover`,`#${n}Life`,"#Trending","#ExplorePage","#India","#Creative"].join(" ");}},
+ {id:"fancy-text",icon:"🔤",name:"Fancy Text Generator",fields:["Enter Text"],run:v=>[`『${v[0]}』`,`【${v[0]}】`,`✧ ${v[0]} ✧`,`★ ${v[0]} ★`,`꧁${v[0]}꧂`].join("\n")},
+ {id:"birthday-wish",icon:"🎂",name:"Birthday Wish Generator",fields:["Person's Name"],run:v=>`🎂 Happy Birthday ${v[0]}! 🎉\nMay your day be full of happiness, success and unforgettable memories. ✨`},
+ {id:"attitude-bio",icon:"🔥",name:"Attitude Bio Generator",fields:["Your Name"],run:v=>[`👑 ${v[0]}`,"🔥 Born to be different","💯 Confidence is my identity","🚀 Building my own legacy"].join("\n")},
+ {id:"short-quote",icon:"💡",name:"Short Quote Generator",fields:["Enter Topic"],run:v=>`Your journey with ${v[0]} begins with one small step. Keep learning, keep creating and keep moving forward. 🚀`}
+];
+
+const tools = [
 
 {
-id:"discount",
-cat:"calculator",
-icon:"🛒",
-name:"Discount Calculator",
-fields:[["price","Original Price (₹)"],["discount","Discount (%)"]],
-calc:v=>{
-if(v.price<0||v.discount<0||v.discount>100)throw 1;
-let save=v.price*v.discount/100;
-return `You Save: ₹${save.toFixed(2)}<br>Final Price: ₹${(v.price-save).toFixed(2)}`;
+ id:"discount",
+ cat:"calculator",
+ icon:"🛒",
+ name:"Discount Calculator",
+ fields:[
+ ["price","Original Price (₹)"],
+ ["discount","Discount (%)"]
+ ],
+ calc:v=>{
+ if(v.price<0 || v.discount<0 || v.discount>100) throw 1;
+ let save=v.price*v.discount/100;
+ return `You Save: ₹${save.toFixed(2)}<br>Final Price: ₹${(v.price-save).toFixed(2)}`;
+ }
+},
+
+{
+ id:"percentage",
+ cat:"calculator",
+ icon:"📊",
+ name:"Percentage Calculator",
+ fields:[
+ ["obtained","Obtained Marks"],
+ ["total","Total Marks"]
+ ],
+ calc:v=>{
+ if(v.obtained<0 || v.total<=0) throw 1;
+ return `Percentage: ${(v.obtained/v.total*100).toFixed(2)}%`;
+ }
+},
+
+{
+ id:"average",
+ cat:"calculator",
+ icon:"📈",
+ name:"Average Calculator",
+ fields:[["numbers","Numbers (10,20,30)","text"]],
+ calc:v=>{
+ let a=v.numbers.split(",").map(Number);
+ if(!a.length || a.some(x=>!Number.isFinite(x))) throw 1;
+ return `Average: ${(a.reduce((x,y)=>x+y,0)/a.length).toFixed(2)}`;
+ }
+},
+
+{
+ id:"age",
+ cat:"calculator",
+ icon:"🎂",
+ name:"Age Calculator",
+ fields:[["birth","Date of Birth","date"]],
+ calc:v=>{
+ let d=new Date(v.birth);
+ if(!v.birth || d>new Date()) throw 1;
+ let n=new Date();
+ let y=n.getFullYear()-d.getFullYear();
+ let m=n.getMonth()-d.getMonth();
+ let days=n.getDate()-d.getDate();
+ if(days<0)m--;
+ if(m<0){y--;m+=12;}
+ return `Your Age: ${y} Years, ${m} Months and ${Math.max(0,days)} Days`;
+ }
+},
+
+{
+ id:"gst",
+ cat:"calculator",
+ icon:"🧾",
+ name:"GST Calculator",
+ fields:[
+ ["amount","Amount (₹)"],
+ ["rate","GST Rate (%)"]
+ ],
+ calc:v=>{
+ if(v.amount<0 || v.rate<0) throw 1;
+ let g=v.amount*v.rate/100;
+ return `GST: ₹${g.toFixed(2)}<br>Total Amount: ₹${(v.amount+g).toFixed(2)}`;
+ }
+},
+
+{
+ id:"profit",
+ cat:"calculator",
+ icon:"💰",
+ name:"Profit & Loss Calculator",
+ fields:[
+ ["cost","Cost Price (₹)"],
+ ["selling","Selling Price (₹)"]
+ ],
+ calc:v=>{
+ if(v.cost<=0 || v.selling<0) throw 1;
+ let diff=v.selling-v.cost;
+ return diff>=0
+ ? `Profit: ₹${diff.toFixed(2)}<br>Profit Percentage: ${(diff/v.cost*100).toFixed(2)}%`
+ : `Loss: ₹${Math.abs(diff).toFixed(2)}<br>Loss Percentage: ${(Math.abs(diff)/v.cost*100).toFixed(2)}%`;
+ }
+},
+
+{
+ id:"emi",
+ cat:"calculator",
+ icon:"🏦",
+ name:"EMI Calculator",
+ fields:[
+ ["loan","Loan Amount (₹)"],
+ ["rate","Annual Interest (%)"],
+ ["months","Duration (Months)"]
+ ],
+ calc:v=>{
+ if(v.loan<=0 || v.rate<0 || v.months<=0) throw 1;
+ let r=v.rate/1200;
+ let emi=r===0?v.loan/v.months:v.loan*r*Math.pow(1+r,v.months)/(Math.pow(1+r,v.months)-1);
+ return `Monthly EMI: ₹${emi.toFixed(2)}<br>Total Payment: ₹${(emi*v.months).toFixed(2)}`;
+ }
+},
+
+{
+ id:"simple",
+ cat:"calculator",
+ icon:"📉",
+ name:"Simple Interest Calculator",
+ fields:[
+ ["principal","Principal (₹)"],
+ ["rate","Annual Rate (%)"],
+ ["years","Time (Years)"]
+ ],
+ calc:v=>{
+ if(v.principal<0 || v.rate<0 || v.years<0) throw 1;
+ let si=v.principal*v.rate*v.years/100;
+ return `Interest: ₹${si.toFixed(2)}<br>Total: ₹${(v.principal+si).toFixed(2)}`;
+ }
+},
+
+{
+ id:"compound",
+ cat:"calculator",
+ icon:"📈",
+ name:"Compound Interest Calculator",
+ fields:[
+ ["principal","Principal (₹)"],
+ ["rate","Annual Rate (%)"],
+ ["years","Time (Years)"]
+ ],
+ calc:v=>{
+ if(v.principal<0 || v.rate<0 || v.years<0) throw 1;
+ let total=v.principal*Math.pow(1+v.rate/100,v.years);
+ return `Final Amount: ₹${total.toFixed(2)}<br>Interest: ₹${(total-v.principal).toFixed(2)}`;
+ }
+},
+
+{
+ id:"fuel",
+ cat:"vehicle",
+ icon:"⛽",
+ name:"Fuel Cost Calculator",
+ fields:[
+ ["distance","Distance (KM)"],
+ ["mileage","Mileage (KM/L)"],
+ ["fuelPrice","Fuel Price (₹/L)"]
+ ],
+ calc:v=>{
+ if(v.distance<0 || v.mileage<=0 || v.fuelPrice<0) throw 1;
+ let fuel=v.distance/v.mileage;
+ return `Fuel Required: ${fuel.toFixed(2)} L<br>Estimated Cost: ₹${(fuel*v.fuelPrice).toFixed(2)}`;
+ }
+},
+
+{
+ id:"mileage",
+ cat:"vehicle",
+ icon:"🚘",
+ name:"Mileage Calculator",
+ fields:[
+ ["distance","Distance Travelled (KM)"],
+ ["fuel","Fuel Used (Litres)"]
+ ],
+ calc:v=>{
+ if(v.distance<0 || v.fuel<=0) throw 1;
+ return `Your Mileage: ${(v.distance/v.fuel).toFixed(2)} KM/L`;
+ }
+},
+
+{
+ id:"trip",
+ cat:"vehicle",
+ icon:"🛣️",
+ name:"Trip Cost Calculator",
+ fields:[
+ ["distance","One-Way Distance (KM)"],
+ ["mileage","Vehicle Mileage (KM/L)"],
+ ["price","Fuel Price (₹/L)"],
+ ["people","Number of People"]
+ ],
+ calc:v=>{
+ if(v.distance<0 || v.mileage<=0 || v.price<0 || v.people<=0) throw 1;
+ let cost=(v.distance*2/v.mileage)*v.price;
+ return `Round Trip Cost: ₹${cost.toFixed(2)}<br>Per Person: ₹${(cost/v.people).toFixed(2)}`;
+ }
+},
+
+{
+ id:"estimator",
+ cat:"vehicle",
+ icon:"📍",
+ name:"Distance & Fuel Estimator",
+ fields:[
+ ["distance","Distance (KM)"],
+ ["mileage","Mileage (KM/L)"]
+ ],
+ calc:v=>{
+ if(v.distance<0 || v.mileage<=0) throw 1;
+ return `Estimated Fuel: ${(v.distance/v.mileage).toFixed(2)} Litres`;
+ }
+},
+
+{
+ id:"carloan",
+ cat:"vehicle",
+ icon:"🚙",
+ name:"Car Loan Calculator",
+ fields:[
+ ["loan","Loan Amount (₹)"],
+ ["rate","Interest Rate (%)"],
+ ["months","Loan Tenure (Months)"]
+ ],
+ calc:v=>{
+ if(v.loan<=0 || v.rate<0 || v.months<=0) throw 1;
+ let r=v.rate/1200;
+ let emi=r===0?v.loan/v.months:v.loan*r*Math.pow(1+r,v.months)/(Math.pow(1+r,v.months)-1);
+ return `Monthly EMI: ₹${emi.toFixed(2)}<br>Total Interest: ₹${(emi*v.months-v.loan).toFixed(2)}`;
+ }
+},
+
+{
+ id:"marks",
+ cat:"student",
+ icon:"🎓",
+ name:"Marks Percentage Calculator",
+ fields:[
+ ["obtained","Obtained Marks"],
+ ["total","Maximum Marks"]
+ ],
+ calc:v=>{
+ if(v.obtained<0 || v.total<=0) throw 1;
+ return `Percentage: ${(v.obtained/v.total*100).toFixed(2)}%`;
+ }
+},
+
+{
+ id:"cgpa",
+ cat:"student",
+ icon:"📚",
+ name:"CGPA Calculator",
+ fields:[["cgpa","CGPA (0-10)"]],
+ calc:v=>{
+ if(v.cgpa<0 || v.cgpa>10) throw 1;
+ return `Approximate Percentage: ${(v.cgpa*9.5).toFixed(2)}%`;
+ }
+},
+
+{
+ id:"attendance",
+ cat:"student",
+ icon:"🏫",
+ name:"Attendance Calculator",
+ fields:[
+ ["present","Classes Attended"],
+ ["total","Total Classes"]
+ ],
+ calc:v=>{
+ if(v.present<0 || v.total<=0 || v.present>v.total) throw 1;
+ let p=v.present/v.total*100;
+ let needed=p>=75?0:Math.ceil((.75*v.total-v.present)/.25);
+ return `Attendance: ${p.toFixed(2)}%<br>Extra Classes Needed for 75%: ${needed}`;
+ }
+},
+
+{
+ id:"study",
+ cat:"student",
+ icon:"⏰",
+ name:"Study Time Calculator",
+ fields:[
+ ["start","Study Start Time","time"],
+ ["end","Study End Time","time"]
+ ],
+ calc:v=>{
+ if(!v.start || !v.end) throw 1;
+ let a=v.start.split(":").map(Number);
+ let b=v.end.split(":").map(Number);
+ let mins=b[0]*60+b[1]-a[0]*60-a[1];
+ if(mins<0) mins+=1440;
+ return `Study Duration: ${Math.floor(mins/60)} Hours ${mins%60} Minutes`;
+ }
+},
+
+{
+ id:"exam",
+ cat:"student",
+ icon:"📝",
+ name:"Exam Countdown",
+ fields:[["date","Exam Date","date"]],
+ calc:v=>{
+ if(!v.date) throw 1;
+ let d=new Date(v.date+"T00:00:00");
+ let now=new Date();
+ now.setHours(0,0,0,0);
+ let days=Math.ceil((d-now)/86400000);
+ return days<0?"This date has already passed.":days===0?"Your exam is today!":`${days} Days Remaining`;
+ }
+},
+
+{
+ id:"eligibility",
+ cat:"student",
+ icon:"🎯",
+ name:"Age Eligibility Calculator",
+ fields:[
+ ["birth","Date of Birth","date"],
+ ["required","Required Age (Years)"]
+ ],
+ calc:v=>{
+ let d=new Date(v.birth);
+ if(!v.birth || d>new Date() || v.required<0) throw 1;
+ let age=new Date().getFullYear()-d.getFullYear();
+ let b=new Date();
+ if(b.getMonth()<d.getMonth() || (b.getMonth()===d.getMonth() && b.getDate()<d.getDate())) age--;
+ return age>=v.required?"You meet the age requirement.":`You need ${v.required-age} more years.`;
+ }
+},
+
+{
+ id:"km",
+ cat:"converter",
+ icon:"🛣️",
+ name:"KM to Miles Converter",
+ fields:[["value","Distance (KM)"]],
+ calc:v=>`Miles: ${(v.value*0.621371).toFixed(3)}`
+},
+
+{
+ id:"kg",
+ cat:"converter",
+ icon:"⚖️",
+ name:"KG to Grams Converter",
+ fields:[["value","Weight (KG)"]],
+ calc:v=>`Grams: ${(v.value*1000).toFixed(2)} g`
+},
+
+{
+ id:"temp",
+ cat:"converter",
+ icon:"🌡️",
+ name:"Celsius to Fahrenheit",
+ fields:[["value","Temperature (°C)"]],
+ calc:v=>`Fahrenheit: ${(v.value*9/5+32).toFixed(2)} °F`
+},
+
+{
+ id:"cm",
+ cat:"converter",
+ icon:"📏",
+ name:"CM to Feet Converter",
+ fields:[["value","Length (CM)"]],
+ calc:v=>{
+ let inches=v.value/2.54;
+ return `Feet: ${Math.floor(inches/12)} ft ${Math.round(inches%12)} inches`;
+ }
+},
+
+{
+ id:"mb",
+ cat:"converter",
+ icon:"💾",
+ name:"MB to GB Converter",
+ fields:[["value","Size (MB)"]],
+ calc:v=>`GB: ${(v.value/1024).toFixed(4)} GB`
+},
+
+{
+ id:"hours",
+ cat:"converter",
+ icon:"⌚",
+ name:"Hours to Minutes Converter",
+ fields:[["value","Hours"]],
+ calc:v=>`Minutes: ${(v.value*60).toFixed(2)}`
+},
+
+{
+ id:"words",
+ cat:"text",
+ icon:"📝",
+ name:"Word Counter",
+ fields:[["text","Enter Your Text","textarea"]],
+ calc:v=>{
+ let words=v.text.trim()?v.text.trim().split(/\s+/).length:0;
+ return `Words: ${words}`;
+ }
 }
-},
-
+,
 {
-id:"percentage",
-cat:"calculator",
-icon:"📊",
-name:"Percentage Calculator",
-fields:[["obtained","Obtained Marks"],["total","Total Marks"]],
-calc:v=>{
-if(v.obtained<0||v.total<=0)throw 1;
-return `Percentage: ${(v.obtained/v.total*100).toFixed(2)}%`;
+ id:"characters",
+ cat:"text",
+ icon:"🔠",
+ name:"Character Counter",
+ fields:[["text","Enter Your Text","textarea"]],
+ calc:v=>`Characters: ${v.text.length}<br>Without Spaces: ${v.text.replace(/\s/g,"").length}`
 }
+,
+{
+ id:"case",
+ cat:"text",
+ icon:"🔡",
+ name:"Case Converter",
+ fields:[["text","Enter Text","textarea"]],
+ custom:"case"
 },
 
 {
-id:"average",
-cat:"calculator",
-icon:"📈",
-name:"Average Calculator",
-fields:[["numbers","Numbers (10,20,30)","text"]],
-calc:v=>{
-let a=v.numbers.split(",").map(Number);
-if(!a.length||a.some(x=>!Number.isFinite(x)))throw 1;
-return `Average: ${(a.reduce((x,y)=>x+y,0)/a.length).toFixed(2)}`;
-}
+ id:"spaces",
+ cat:"text",
+ icon:"🧹",
+ name:"Remove Extra Spaces",
+ fields:[["text","Enter Text","textarea"]],
+ custom:"spaces"
 },
 
 {
-id:"age",
-cat:"calculator",
-icon:"🎂",
-name:"Age Calculator",
-fields:[["birth","Date of Birth","date"]],
-calc:v=>{
-let d=new Date(v.birth);
-if(!v.birth||d>new Date())throw 1;
-let n=new Date();
-let y=n.getFullYear()-d.getFullYear();
-let m=n.getMonth()-d.getMonth();
-let days=n.getDate()-d.getDate();
-if(days<0)m--;
-if(m<0){y--;m+=12;}
-return `Your Age: ${y} Years, ${m} Months and ${Math.max(0,days)} Days`;
-}
+ id:"reverse",
+ cat:"text",
+ icon:"🔄",
+ name:"Text Reverser",
+ fields:[["text","Enter Text","textarea"]],
+ custom:"reverse"
 },
 
 {
-id:"gst",
-cat:"calculator",
-icon:"🧾",
-name:"GST Calculator",
-fields:[["amount","Amount (₹)"],["rate","GST Rate (%)"]],
-calc:v=>{
-if(v.amount<0||v.rate<0)throw 1;
-let g=v.amount*v.rate/100;
-return `GST: ₹${g.toFixed(2)}<br>Total Amount: ₹${(v.amount+g).toFixed(2)}`;
-}
+ id:"qr",
+ cat:"daily",
+ icon:"📱",
+ name:"QR Code Generator",
+ fields:[["text","Enter Text or Website Link","text"]],
+ custom:"qr"
 },
 
 {
-id:"profit",
-cat:"calculator",
-icon:"💰",
-name:"Profit & Loss Calculator",
-fields:[["cost","Cost Price (₹)"],["selling","Selling Price (₹)"]],
-calc:v=>{
-if(v.cost<=0||v.selling<0)throw 1;
-let diff=v.selling-v.cost;
-return diff>=0
-?`Profit: ₹${diff.toFixed(2)}<br>Profit Percentage: ${(diff/v.cost*100).toFixed(2)}%`
-:`Loss: ₹${Math.abs(diff).toFixed(2)}<br>Loss Percentage: ${(Math.abs(diff)/v.cost*100).toFixed(2)}%`;
-}
+ id:"password",
+ cat:"daily",
+ icon:"🔐",
+ name:"Password Generator",
+ fields:[["length","Password Length (8-64)"]],
+ custom:"password"
 },
 
 {
-id:"emi",
-cat:"calculator",
-icon:"🏦",
-name:"EMI Calculator",
-fields:[["loan","Loan Amount (₹)"],["rate","Annual Interest (%)"],["months","Duration (Months)"]],
-calc:v=>{
-if(v.loan<=0||v.rate<0||v.months<=0)throw 1;
-let r=v.rate/1200;
-let emi=r===0?v.loan/v.months:v.loan*r*Math.pow(1+r,v.months)/(Math.pow(1+r,v.months)-1);
-return `Monthly EMI: ₹${emi.toFixed(2)}<br>Total Payment: ₹${(emi*v.months).toFixed(2)}`;
-}
+ id:"stopwatch",
+ cat:"daily",
+ icon:"⏱️",
+ name:"Stopwatch",
+ custom:"stopwatch"
 },
 
 {
-id:"simple",
-cat:"calculator",
-icon:"📉",
-name:"Simple Interest Calculator",
-fields:[["principal","Principal (₹)"],["rate","Annual Rate (%)"],["years","Time (Years)"]],
-calc:v=>{
-if(v.principal<0||v.rate<0||v.years<0)throw 1;
-let si=v.principal*v.rate*v.years/100;
-return `Interest: ₹${si.toFixed(2)}<br>Total: ₹${(v.principal+si).toFixed(2)}`;
-}
+ id:"timer",
+ cat:"daily",
+ icon:"⏳",
+ name:"Countdown Timer",
+ fields:[["minutes","Minutes"]],
+ custom:"timer"
 },
 
 {
-id:"compound",
-cat:"calculator",
-icon:"📈",
-name:"Compound Interest Calculator",
-fields:[["principal","Principal (₹)"],["rate","Annual Rate (%)"],["years","Time (Years)"]],
-calc:v=>{
-if(v.principal<0||v.rate<0||v.years<0)throw 1;
-let total=v.principal*Math.pow(1+v.rate/100,v.years);
-return `Final Amount: ₹${total.toFixed(2)}<br>Interest: ₹${(total-v.principal).toFixed(2)}`;
-}
+ id:"date",
+ cat:"daily",
+ icon:"📅",
+ name:"Date Difference Calculator",
+ fields:[
+ ["start","Start Date","date"],
+ ["end","End Date","date"]
+ ],
+ calc:v=>{
+ if(!v.start || !v.end) throw 1;
+ let a=new Date(v.start);
+ let b=new Date(v.end);
+ return `Difference: ${Math.abs(Math.round((b-a)/86400000))} Days`;
+ }
 },
 
 {
-id:"fuel",
-cat:"vehicle",
-icon:"⛽",
-name:"Fuel Cost Calculator",
-fields:[["distance","Distance (KM)"],["mileage","Mileage (KM/L)"],["fuelPrice","Fuel Price (₹/L)"]],
-calc:v=>{
-if(v.distance<0||v.mileage<=0||v.fuelPrice<0)throw 1;
-let fuel=v.distance/v.mileage;
-return `Fuel Required: ${fuel.toFixed(2)} L<br>Estimated Cost: ₹${(fuel*v.fuelPrice).toFixed(2)}`;
-}
+ id:"calendar",
+ cat:"daily",
+ icon:"🗓️",
+ name:"Calendar",
+ custom:"calendar"
 },
 
 {
-id:"mileage",
-cat:"vehicle",
-icon:"🚘",
-name:"Mileage Calculator",
-fields:[["distance","Distance Travelled (KM)"],["fuel","Fuel Used (Litres)"]],
-calc:v=>{
-if(v.distance<0||v.fuel<=0)throw 1;
-return `Your Mileage: ${(v.distance/v.fuel).toFixed(2)} KM/L`;
-}
+ id:"ratio",cat:"calculator",icon:"⚖️",name:"Ratio Calculator",
+ fields:[["a","First Value"],["b","Second Value"]],
+ calc:v=>{if(v.a<0||v.b<0||(v.a===0&&v.b===0))throw 1;let g=(a,b)=>b?g(b,a%b):a;let d=g(v.a,v.b);return `Ratio: ${v.a/d} : ${v.b/d}`;}
 },
-
 {
-id:"trip",
-cat:"vehicle",
-icon:"🛣️",
-name:"Trip Cost Calculator",
-fields:[["distance","One-Way Distance (KM)"],["mileage","Vehicle Mileage (KM/L)"],["price","Fuel Price (₹/L)"],["people","Number of People"]],
-calc:v=>{
-if(v.distance<0||v.mileage<=0||v.price<0||v.people<=0)throw 1;
-let cost=(v.distance*2/v.mileage)*v.price;
-return `Round Trip Cost: ₹${cost.toFixed(2)}<br>Per Person: ₹${(cost/v.people).toFixed(2)}`;
-}
+ id:"fraction",cat:"calculator",icon:"🍕",name:"Fraction Calculator",
+ fields:[["n1","First Numerator"],["d1","First Denominator"],["n2","Second Numerator"],["d2","Second Denominator"],["op","Operation (+, -, *, /)","text"]],
+ calc:v=>{if(v.d1===0||v.d2===0||!["+","-","*","/"].includes(v.op))throw 1;let a=v.n1/v.d1,b=v.n2/v.d2;if(v.op==="/"&&b===0)throw 1;let x=v.op==="+"?a+b:v.op==="-"?a-b:v.op==="*"?a*b:a/b;return `Result: ${Number(x.toFixed(6))}`;}
 },
-
 {
-id:"estimator",
-cat:"vehicle",
-icon:"📍",
-name:"Distance & Fuel Estimator",
-fields:[["distance","Distance (KM)"],["mileage","Mileage (KM/L)"]],
-calc:v=>{
-if(v.distance<0||v.mileage<=0)throw 1;
-return `Estimated Fuel: ${(v.distance/v.mileage).toFixed(2)} Litres`;
-}
+ id:"sqrt",cat:"calculator",icon:"√",name:"Square Root Calculator",
+ fields:[["value","Enter Number"]],
+ calc:v=>{if(v.value<0)throw 1;return `Square Root: ${Math.sqrt(v.value).toFixed(6)}`;}
 },
-
 {
-id:"carloan",
-cat:"vehicle",
-icon:"🚙",
-name:"Car Loan Calculator",
-fields:[["loan","Loan Amount (₹)"],["rate","Interest Rate (%)"],["months","Loan Tenure (Months)"]],
-calc:v=>{
-if(v.loan<=0||v.rate<0||v.months<=0)throw 1;
-let r=v.rate/1200;
-let emi=r===0?v.loan/v.months:v.loan*r*Math.pow(1+r,v.months)/(Math.pow(1+r,v.months)-1);
-return `Monthly EMI: ₹${emi.toFixed(2)}<br>Total Interest: ₹${(emi*v.months-v.loan).toFixed(2)}`;
-}
+ id:"power",cat:"calculator",icon:"🔢",name:"Power Calculator",
+ fields:[["base","Base"],["exponent","Power / Exponent"]],
+ calc:v=>{let x=Math.pow(v.base,v.exponent);if(!Number.isFinite(x))throw 1;return `Result: ${x.toLocaleString("en-IN",{maximumFractionDigits:8})}`;}
 },
-
 {
-id:"marks",
-cat:"student",
-icon:"🎓",
-name:"Marks Percentage Calculator",
-fields:[["obtained","Obtained Marks"],["total","Maximum Marks"]],
-calc:v=>{
-if(v.obtained<0||v.total<=0)throw 1;
-return `Percentage: ${(v.obtained/v.total*100).toFixed(2)}%`;
-}
+ id:"khet",cat:"daily",icon:"🌾",name:"Khet Area Calculator",
+ fields:[],
+ custom:"khet"
 },
-
 {
-id:"cgpa",
-cat:"student",
-icon:"📚",
-name:"CGPA Calculator",
-fields:[["cgpa","CGPA (0-10)"]],
-calc:v=>{
-if(v.cgpa<0||v.cgpa>10)throw 1;
-return `Approximate Percentage: ${(v.cgpa*9.5).toFixed(2)}%`;
-}
+ id:"electricity",cat:"daily",icon:"💡",name:"Electricity Bill Calculator",
+ fields:[["units","Units Consumed (kWh)"],["rate","Rate per Unit (₹)"],["fixed","Fixed Charge (₹)"]],
+ calc:v=>{if(v.units<0||v.rate<0||v.fixed<0)throw 1;let energy=v.units*v.rate;return `Energy Charge: ₹${energy.toFixed(2)}<br>Estimated Bill: ₹${(energy+v.fixed).toFixed(2)}<br><small>Taxes/other charges may vary.</small>`;}
 },
-
 {
-id:"attendance",
-cat:"student",
-icon:"🏫",
-name:"Attendance Calculator",
-fields:[["present","Classes Attended"],["total","Total Classes"]],
-calc:v=>{
-if(v.present<0||v.total<=0||v.present>v.total)throw 1;
-let p=v.present/v.total*100;
-let needed=p>=75?0:Math.ceil((.75*v.total-v.present)/.25);
-return `Attendance: ${p.toFixed(2)}%<br>Extra Classes Needed for 75%: ${needed}`;
-}
+ id:"salary",cat:"calculator",icon:"💼",name:"Salary Calculator",
+ fields:[["basic","Basic Salary (₹)"],["allowance","Allowances (₹)"],["deduction","Deductions (₹)"]],
+ calc:v=>{if(v.basic<0||v.allowance<0||v.deduction<0||v.deduction>v.basic+v.allowance)throw 1;return `Gross Salary: ₹${(v.basic+v.allowance).toFixed(2)}<br>Net Salary: ₹${(v.basic+v.allowance-v.deduction).toFixed(2)}`;}
 },
-
 {
-id:"study",
-cat:"student",
-icon:"⏰",
-name:"Study Time Calculator",
-fields:[["start","Study Start Time","time"],["end","Study End Time","time"]],
-calc:v=>{
-if(!v.start||!v.end)throw 1;
-let a=v.start.split(":").map(Number);
-let b=v.end.split(":").map(Number);
-let mins=b[0]*60+b[1]-a[0]*60-a[1];
-if(mins<0)mins+=1440;
-return `Study Duration: ${Math.floor(mins/60)} Hours ${mins%60} Minutes`;
-}
+ id:"tax",cat:"calculator",icon:"🧮",name:"Tax Calculator",
+ fields:[["amount","Taxable Amount (₹)"],["rate","Tax Rate (%)"]],
+ calc:v=>{if(v.amount<0||v.rate<0||v.rate>100)throw 1;let t=v.amount*v.rate/100;return `Estimated Tax: ₹${t.toFixed(2)}<br>Amount After Tax: ₹${(v.amount-t).toFixed(2)}`;}
 },
-
 {
-id:"exam",
-cat:"student",
-icon:"📝",
-name:"Exam Countdown",
-fields:[["date","Exam Date","date"]],
-calc:v=>{
-if(!v.date)throw 1;
-let d=new Date(v.date+"T00:00:00");
-let now=new Date();
-now.setHours(0,0,0,0);
-let days=Math.ceil((d-now)/86400000);
-return days<0?"This date has already passed.":days===0?"Your exam is today!":`${days} Days Remaining`;
-}
+ id:"tip",cat:"calculator",icon:"🧾",name:"Tip Calculator",
+ fields:[["bill","Bill Amount (₹)"],["rate","Tip (%)"],["people","Number of People"]],
+ calc:v=>{if(v.bill<0||v.rate<0||v.people<=0)throw 1;let tip=v.bill*v.rate/100,total=v.bill+tip;return `Tip: ₹${tip.toFixed(2)}<br>Total Bill: ₹${total.toFixed(2)}<br>Per Person: ₹${(total/v.people).toFixed(2)}`;}
 },
-
 {
-id:"eligibility",
-cat:"student",
-icon:"🎯",
-name:"Age Eligibility Calculator",
-fields:[["birth","Date of Birth","date"],["required","Required Age (Years)"]],
-calc:v=>{
-let d=new Date(v.birth);
-if(!v.birth||d>new Date()||v.required<0)throw 1;
-let age=new Date().getFullYear()-d.getFullYear();
-let b=new Date();
-if(b.getMonth()<d.getMonth()||(b.getMonth()===d.getMonth()&&b.getDate()<d.getDate()))age--;
-return age>=v.required?"You meet the age requirement.":`You need ${v.required-age} more years.`;
-}
+ id:"billsplit",cat:"calculator",icon:"👥",name:"Bill Split Calculator",
+ fields:[["bill","Total Bill (₹)"],["people","Number of People"]],
+ calc:v=>{if(v.bill<0||v.people<=0)throw 1;return `Each Person Pays: ₹${(v.bill/v.people).toFixed(2)}`;}
 },
-
 {
-id:"km",
-cat:"converter",
-icon:"🛣️",
-name:"KM to Miles Converter",
-fields:[["value","Distance (KM)"]],
-calc:v=>`Miles: ${(v.value*0.621371).toFixed(3)}`
+ id:"fuelsplit",cat:"vehicle",icon:"⛽",name:"Fuel Expense Splitter",
+ fields:[["distance","Total Distance (KM)"],["mileage","Vehicle Mileage (KM/L)"],["price","Fuel Price (₹/L)"],["people","Number of People"]],
+ calc:v=>{if(v.distance<0||v.mileage<=0||v.price<0||v.people<=0)throw 1;let cost=v.distance/v.mileage*v.price;return `Total Fuel Cost: ₹${cost.toFixed(2)}<br>Per Person: ₹${(cost/v.people).toFixed(2)}`;}
 },
-
 {
-id:"kg",
-cat:"converter",
-icon:"⚖️",
-name:"KG to Grams Converter",
-fields:[["value","Weight (KG)"]],
-calc:v=>`Grams: ${(v.value*1000).toFixed(2)} g`
+ id:"gstreverse",cat:"calculator",icon:"🧾",name:"GST Reverse Calculator",
+ fields:[["total","Price Including GST (₹)"],["rate","GST Rate (%)"]],
+ calc:v=>{if(v.total<0||v.rate<0)throw 1;let base=v.total/(1+v.rate/100);return `Original Price: ₹${base.toFixed(2)}<br>GST Amount: ₹${(v.total-base).toFixed(2)}`;}
 },
-
 {
-id:"temp",
-cat:"converter",
-icon:"🌡️",
-name:"Celsius to Fahrenheit",
-fields:[["value","Temperature (°C)"]],
-calc:v=>`Fahrenheit: ${(v.value*9/5+32).toFixed(2)} °F`
+ id:"percentchange",cat:"calculator",icon:"📈",name:"Percentage Increase / Decrease",
+ fields:[["old","Original Value"],["now","New Value"]],
+ calc:v=>{if(v.old===0)throw 1;let p=(v.now-v.old)/Math.abs(v.old)*100;return `${p>=0?"Increase":"Decrease"}: ${Math.abs(p).toFixed(2)}%`;}
 },
-
 {
-id:"cm",
-cat:"converter",
-icon:"📏",
-name:"CM to Feet Converter",
-fields:[["value","Length (CM)"]],
-calc:v=>{
-let inches=v.value/2.54;
-return `Feet: ${Math.floor(inches/12)} ft ${Math.round(inches%12)} inches`;
-}
-},
-
-{
-id:"mb",
-cat:"converter",
-icon:"💾",
-name:"MB to GB Converter",
-fields:[["value","Size (MB)"]],
-calc:v=>`GB: ${(v.value/1024).toFixed(4)} GB`
-},
-
-{
-id:"hours",
-cat:"converter",
-icon:"⌚",
-name:"Hours to Minutes Converter",
-fields:[["value","Hours"]],
-calc:v=>`Minutes: ${(v.value*60).toFixed(2)}`
-},
-
-{
-id:"words",
-cat:"text",
-icon:"📝",
-name:"Word Counter",
-fields:[["text","Enter Your Text","textarea"]],
-calc:v=>{
-let words=v.text.trim()?v.text.trim().split(/\s+/).length:0;
-return `Words: ${words}`;
-}
-},
-
-{
-id:"characters",
-cat:"text",
-icon:"🔠",
-name:"Character Counter",
-fields:[["text","Enter Your Text","textarea"]],
-calc:v=>`Characters: ${v.text.length}<br>Without Spaces: ${v.text.replace(/\s/g,"").length}`
-},
-
-{
-id:"case",
-cat:"text",
-icon:"🔡",
-name:"Case Converter",
-fields:[["text","Enter Text","textarea"]],
-custom:"case"
-},
-
-{
-id:"spaces",
-cat:"text",
-icon:"🧹",
-name:"Remove Extra Spaces",
-fields:[["text","Enter Text","textarea"]],
-custom:"spaces"
-},
-
-{
-id:"reverse",
-cat:"text",
-icon:"🔄",
-name:"Text Reverser",
-fields:[["text","Enter Text","textarea"]],
-custom:"reverse"
-},
-
-{
-id:"qr",
-cat:"daily",
-icon:"📱",
-name:"QR Code Generator",
-fields:[["text","Enter Text or Website Link","text"]],
-custom:"qr"
-},
-
-{
-id:"password",
-cat:"daily",
-icon:"🔐",
-name:"Password Generator",
-fields:[["length","Password Length (8-64)"]],
-custom:"password"
-},
-
-{
-id:"stopwatch",
-cat:"daily",
-icon:"⏱️",
-name:"Stopwatch",
-custom:"stopwatch"
-},
-
-{
-id:"timer",
-cat:"daily",
-icon:"⏳",
-name:"Countdown Timer",
-fields:[["minutes","Minutes"]],
-custom:"timer"
-},
-
-{
-id:"date",
-cat:"daily",
-icon:"📅",
-name:"Date Difference Calculator",
-fields:[["start","Start Date","date"],["end","End Date","date"]],
-calc:v=>{
-if(!v.start||!v.end)throw 1;
-let a=new Date(v.start);
-let b=new Date(v.end);
-return `Difference: ${Math.abs(Math.round((b-a)/86400000))} Days`;
-}
-},
-
-{
-id:"calendar",
-cat:"daily",
-icon:"🗓️",
-name:"Calendar",
-custom:"calendar"
-},
-
-/* NEW TOOLS 38-51 */
-
-{
-id:"ratio",
-cat:"calculator",
-icon:"⚖️",
-name:"Ratio Calculator",
-fields:[["a","First Number"],["b","Second Number"]],
-calc:v=>{
-if(v.a<=0||v.b<=0)throw 1;
-let g=(x,y)=>y?g(y,x%y):x;
-let d=g(Math.round(v.a*1000000),Math.round(v.b*1000000));
-return `Simplified Ratio: ${Math.round(v.a*1000000/d)} : ${Math.round(v.b*1000000/d)}<br>Decimal Ratio: ${(v.a/v.b).toFixed(4)} : 1`;
-}
-},
-
-{
-id:"fraction",
-cat:"calculator",
-icon:"➗",
-name:"Fraction Calculator",
-fields:[["n1","First Numerator"],["d1","First Denominator"],["n2","Second Numerator"],["d2","Second Denominator"]],
-calc:v=>{
-if(v.d1===0||v.d2===0)throw 1;
-let n=v.n1*v.d2+v.n2*v.d1;
-let d=v.d1*v.d2;
-let g=(a,b)=>b?g(b,a%b):Math.abs(a);
-let z=g(n,d)||1;
-return `Addition: ${n/z}/${d/z}<br>Decimal: ${(n/d).toFixed(4)}`;
-}
-},
-
-{
-id:"sqrt",
-cat:"calculator",
-icon:"√",
-name:"Square Root Calculator",
-fields:[["number","Enter Number"]],
-calc:v=>{
-if(v.number<0)throw 1;
-return `Square Root: ${Math.sqrt(v.number).toFixed(6)}`;
-}
-},
-
-{
-id:"power",
-cat:"calculator",
-icon:"🔢",
-name:"Power Calculator",
-fields:[["base","Base Number"],["exponent","Power / Exponent"]],
-calc:v=>{
-let r=Math.pow(v.base,v.exponent);
-if(!Number.isFinite(r))throw 1;
-return `Answer: ${r}`;
-}
-},
-
-{
-id:"khet",
-cat:"daily",
-icon:"🌾",
-name:"Khet Area Calculator",
-custom:"khet"
-},
-
-{
-id:"electricity",
-cat:"calculator",
-icon:"💡",
-name:"Electricity Bill Calculator",
-fields:[["units","Electricity Units (kWh)"],["rate","Rate per Unit (₹)"],["fixed","Fixed Charge (₹)"]],
-calc:v=>{
-if(v.units<0||v.rate<0||v.fixed<0)throw 1;
-return `Energy Charge: ₹${(v.units*v.rate).toFixed(2)}<br>Estimated Bill: ₹${(v.units*v.rate+v.fixed).toFixed(2)}<br><small>Actual bill may include slabs, taxes and other charges.</small>`;
-}
-},
-
-{
-id:"salary",
-cat:"calculator",
-icon:"💼",
-name:"Salary Calculator",
-fields:[["monthly","Monthly Salary (₹)"],["deduction","Monthly Deductions (₹)"]],
-calc:v=>{
-if(v.monthly<0||v.deduction<0||v.deduction>v.monthly)throw 1;
-return `Net Monthly Salary: ₹${(v.monthly-v.deduction).toFixed(2)}<br>Estimated Annual Net: ₹${((v.monthly-v.deduction)*12).toFixed(2)}`;
-}
-},
-
-{
-id:"tax",
-cat:"calculator",
-icon:"🧾",
-name:"Tax Calculator",
-fields:[["income","Taxable Income (₹)"],["rate","Tax Rate (%)"]],
-calc:v=>{
-if(v.income<0||v.rate<0||v.rate>100)throw 1;
-let tax=v.income*v.rate/100;
-return `Estimated Tax: ₹${tax.toFixed(2)}<br>Amount After Tax: ₹${(v.income-tax).toFixed(2)}<br><small>Simple estimate only; actual tax depends on applicable rules and deductions.</small>`;
-}
-},
-
-{
-id:"tip",
-cat:"calculator",
-icon:"🍽️",
-name:"Tip Calculator",
-fields:[["bill","Bill Amount (₹)"],["tiprate","Tip (%)"]],
-calc:v=>{
-if(v.bill<0||v.tiprate<0)throw 1;
-let t=v.bill*v.tiprate/100;
-return `Tip: ₹${t.toFixed(2)}<br>Total Bill: ₹${(v.bill+t).toFixed(2)}`;
-}
-},
-
-{
-id:"billsplit",
-cat:"calculator",
-icon:"🧑‍🤝‍🧑",
-name:"Bill Split Calculator",
-fields:[["bill","Total Bill (₹)"],["people","Number of People"]],
-calc:v=>{
-if(v.bill<0||v.people<=0||!Number.isInteger(v.people))throw 1;
-return `Each Person Pays: ₹${(v.bill/v.people).toFixed(2)}`;
-}
-},
-
-{
-id:"fuelsplit",
-cat:"vehicle",
-icon:"⛽",
-name:"Fuel Expense Splitter",
-fields:[["distance","Total Distance (KM)"],["mileage","Vehicle Mileage (KM/L)"],["price","Fuel Price (₹/L)"],["people","Number of People"]],
-calc:v=>{
-if(v.distance<0||v.mileage<=0||v.price<0||v.people<=0)throw 1;
-let total=v.distance/v.mileage*v.price;
-return `Total Fuel Expense: ₹${total.toFixed(2)}<br>Per Person: ₹${(total/v.people).toFixed(2)}`;
-}
-},
-
-{
-id:"gstreverse",
-cat:"calculator",
-icon:"↩️",
-name:"GST Reverse Calculator",
-fields:[["total","Price Including GST (₹)"],["rate","GST Rate (%)"]],
-calc:v=>{
-if(v.total<0||v.rate<0)throw 1;
-let base=v.total/(1+v.rate/100);
-return `Original Price: ₹${base.toFixed(2)}<br>GST Amount: ₹${(v.total-base).toFixed(2)}`;
-}
-},
-
-{
-id:"changepercent",
-cat:"calculator",
-icon:"📈",
-name:"Percentage Increase/Decrease",
-fields:[["old","Old Value"],["fresh","New Value"]],
-calc:v=>{
-if(v.old===0)throw 1;
-let p=(v.fresh-v.old)/Math.abs(v.old)*100;
-return `${p>=0?"Increase":"Decrease"}: ${Math.abs(p).toFixed(2)}%`;
-}
-},
-
-{
-id:"house",
-cat:"daily",
-icon:"🏠",
-name:"House Construction Cost Calculator",
-custom:"house"
+ id:"housecost",cat:"daily",icon:"🏠",name:"House Construction Cost Calculator",
+ fields:[["area","Built-up Area (Square Feet)"],["floors","Number of Floors"],["rate","Construction Rate (₹ per sq ft)"]],
+ calc:v=>{if(v.area<=0||v.floors<=0||v.rate<=0)throw 1;let total=v.area*v.floors*v.rate;return `Total Construction Area: ${(v.area*v.floors).toLocaleString("en-IN")} sq ft<br>Estimated Construction Cost: ₹${total.toLocaleString("en-IN",{maximumFractionDigits:2})}<br><small>Approximate estimate; actual cost depends on materials, design and location.</small>`;}
 }
 
 ];
 
-const FAVORITES_KEY="kahFavoritesV2";
-const RECENT_KEY="kahRecentV2";
+const catNames={
+ all:"All Tools",
+ calculator:"Calculators",
+ vehicle:"Vehicle Tools",
+ student:"Student Tools",
+ converter:"Converters",
+ text:"Text Tools",
+ daily:"Daily Utilities"
+};
 
-function renderKhetFields(){
-const box=$("khet_fields");
-if(!box)return;
-
-const n=Number($("khet_sides").value);
-
-box.innerHTML=Array.from({length:n},(_,i)=>`
-<div style="display:grid;grid-template-columns:1fr 1fr;gap:8px">
-<input type="number" step="any" id="khet_x${i+1}" placeholder="Corner ${i+1} X (ft)">
-<input type="number" step="any" id="khet_y${i+1}" placeholder="Corner ${i+1} Y (ft)">
-</div>
-`).join("");
+function renderKhetCoordinateFields(){
+ const count=Number($("khet_sides").value);
+ $("khet_coordinate_fields").innerHTML=Array.from({length:count},(_,i)=>`<div style="display:grid;grid-template-columns:1fr 1fr;gap:8px"><input id="khet_x${i+1}" type="number" step="any" placeholder="Corner ${i+1} X (ft)"><input id="khet_y${i+1}" type="number" step="any" placeholder="Corner ${i+1} Y (ft)"></div>`).join("");
 }
 
-function getFavorites(){
-try{return JSON.parse(localStorage.getItem(FAVORITES_KEY)||"[]")}
-catch(e){return[]}
+function changeKhetMode(){
+ const polygon=$("khet_mode").value==="polygon";
+ $("khet_rectangle").classList.toggle("hidden",polygon);
+ $("khet_polygon").classList.toggle("hidden",!polygon);
 }
 
-function toggleFavourite(id){
-let a=getFavorites();
-a=a.includes(id)?a.filter(x=>x!==id):[...a,id];
-localStorage.setItem(FAVORITES_KEY,JSON.stringify(a));
-renderFeatureGrids();
-renderTools();
-filterTools();
+function renderCreativeTools(){
+ const grid=$("creativeToolsGrid");
+ if(!grid)return;
+
+ grid.innerHTML=creativeTools.map(t=>`<article class="tool creative-tool" data-tool="${t.id}" data-category="creative">
+ <button class="fav-toggle" onclick="toggleFavourite('${t.id}')">${getStoredList("kahFavourites").includes(t.id)?"★ Saved":"☆ Favourite"}</button>
+ <h3>${t.icon} ${t.name}</h3>
+ ${t.fields.map((f,i)=>`<input id="creative_${t.id}_${i}" type="text" maxlength="160" placeholder="${f.replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;")}">`).join("")}
+ <div class="creative-actions">
+ <button onclick="runCreative('${t.id}')">Generate</button>
+ <button class="secondary" onclick="copyCreativeResult('${t.id}')">📋 Copy Result</button>
+ </div>
+ <div class="result" id="creative_${t.id}_result"></div>
+ </article>`).join("");
 }
 
-function renderFeatureGrids(){
+function runCreative(id){
+ const t=creativeTools.find(x=>x.id===id);
+ if(!t)return;
 
-const make=(ids)=>ids
-.map(id=>tools.find(t=>t.id===id))
-.filter(Boolean)
-.map(t=>`
-<article class="tool">
-<h3>${t.icon} ${t.name}</h3>
-<button onclick="jumpToTool('${t.id}')">Open Tool</button>
-</article>
-`).join("")||`<p class="small-note">No tools here yet.</p>`;
+ const values=[];
 
-$("favouritesGrid").innerHTML=make(getFavorites());
+ for(let i=0;i<t.fields.length;i++){
+  const el=$("creative_"+id+"_"+i);
+  if(!el||!el.value.trim()){
+   showToast("Please fill all fields first.");
+   return;
+  }
+  values.push(el.value.trim());
+ }
 
-$("recentGrid").innerHTML=make(
-JSON.parse(localStorage.getItem(RECENT_KEY)||"[]")
-);
-
-$("popularGrid").innerHTML=make([
-"percentage","discount","age","fuel","gst","khet"
-]);
-
-document.querySelectorAll(".fav-btn").forEach(b=>{
-let id=b.closest(".tool")?.dataset.tool;
-b.classList.toggle("active",getFavorites().includes(id));
-b.textContent=getFavorites().includes(id)?"★":"☆";
-});
+ $("creative_"+id+"_result").textContent=t.run(values);
+ recordRecent(id);
 }
 
-function jumpToTool(id){
-const el=document.querySelector(`[data-tool="${id}"]`);
+function copyCreativeResult(id){
+ const el=$("creative_"+id+"_result");
 
-if(el){
-activeCategory="all";
+ if(!el||!el.textContent.trim()){
+  showToast("Generate a result first.");
+  return;
+ }
 
-document.querySelectorAll(".filter-btn").forEach(b=>{
-b.classList.toggle("active",b.dataset.cat==="all");
-});
-
-filterTools();
-
-el.scrollIntoView({behavior:"smooth",block:"center"});
-el.style.outline="2px solid var(--accent)";
-
-setTimeout(()=>el.style.outline="",1500);
-}
+ navigator.clipboard.writeText(el.textContent)
+ .then(()=>showToast("Result copied!"))
+ .catch(()=>showToast("Copy not supported in this browser."));
 }
 
-function copyResult(id){
-const el=$(id+"_result");
-
-if(!el||!el.innerText.trim()){
-showToast("Pehle calculation karein.");
-return;
-}
-
-navigator.clipboard.writeText(el.innerText)
-.then(()=>showToast("Result copied!"))
-.catch(()=>showToast("Copy not available in this browser."));
-}
-
-function recordRecent(id){
-let a=JSON.parse(localStorage.getItem(RECENT_KEY)||"[]");
-a=[id,...a.filter(x=>x!==id)].slice(0,6);
-localStorage.setItem(RECENT_KEY,JSON.stringify(a));
-renderFeatureGrids();
+function findAnyTool(id){
+ return tools.find(t=>t.id===id)||creativeTools.find(t=>t.id===id);
 }
 
 function renderCategories(){
+ $("categoriesGrid").innerHTML=categories.map(c=>`
+ <article class="category" data-cat="${c[0]}" tabindex="0">
+ <div class="icon">${c[1]}</div>
+ <h3>${c[2]}</h3>
+ <p>${c[3]}</p>
+ </article>`).join("");
 
-$("categoriesGrid").innerHTML=categories.map(c=>`
-<article class="category" data-cat="${c[0]}" tabindex="0">
-<div class="icon">${c[1]}</div>
-<h3>${c[2]}</h3>
-<p>${c[3]}</p>
-</article>
-`).join("");
+ document.querySelectorAll(".category").forEach(el=>{
+ el.onclick=()=>setCategory(el.dataset.cat);
 
-document.querySelectorAll(".category").forEach(el=>{
-
-el.onclick=()=>setCategory(el.dataset.cat);
-
-el.onkeydown=e=>{
-if(e.key==="Enter"||e.key===" "){
-e.preventDefault();
-setCategory(el.dataset.cat);
-}
-};
-
-});
+ el.onkeydown=e=>{
+ if(e.key==="Enter" || e.key===" "){
+ e.preventDefault();
+ setCategory(el.dataset.cat);
+ }
+ };
+ });
 }
 
 function renderFilters(){
+ $("filterRow").innerHTML=categories.map(c=>`
+ <button class="filter-btn ${c[0]==="all"?"active":""}"
+ data-cat="${c[0]}">${c[2]}</button>
+ `).join("");
 
-$("filterRow").innerHTML=categories.map(c=>`
-<button class="filter-btn ${c[0]==="all"?"active":""}"
-data-cat="${c[0]}">${c[2]}</button>
-`).join("");
-
-document.querySelectorAll(".filter-btn").forEach(b=>{
-b.onclick=()=>setCategory(b.dataset.cat);
-});
+ document.querySelectorAll(".filter-btn").forEach(b=>{
+ b.onclick=()=>setCategory(b.dataset.cat);
+ });
 }
 
 function renderTools(){
 
-$("toolsGrid").innerHTML=tools.map(t=>{
+ $("toolsGrid").innerHTML=tools.map(t=>{
 
-let fields=(t.fields||[]).map(f=>{
+ let fields=(t.fields||[]).map(f=>{
 
-if(f[2]==="textarea"){
-return `
-<textarea id="${t.id}_${f[0]}" placeholder="${f[1]}"
-style="width:100%;min-height:100px;padding:12px;margin-bottom:11px;background:var(--input);color:var(--text);border:1px solid var(--border);border-radius:9px"></textarea>
-`;
-}
+ if(f[2]==="textarea"){
+ return `<textarea id="${t.id}_${f[0]}" placeholder="${f[1]}"
+ style="width:100%;min-height:100px;padding:12px;margin-bottom:11px;background:var(--input);color:var(--text);border:1px solid var(--border);border-radius:9px"></textarea>`;
+ }
 
-return `
-<input id="${t.id}_${f[0]}" type="${f[2]||"number"}"
-${f[2]==="number"?"step='any'":""}
-placeholder="${f[1]}" aria-label="${f[1]}">
-`;
+ return `<input id="${t.id}_${f[0]}" type="${f[2]||"number"}"
+ ${f[2]==="number"?"step='any'":""}
+ placeholder="${f[1]}" aria-label="${f[1]}">`;
 
-}).join("");
+ }).join("");
 
-let extra="";
+ let extra="";
 
-if(t.custom==="khet"){
+ if(t.custom==="khet"){
 
-extra=`
-<p class="small-note">
-Plot ke 4 ya 5 corners ke X-Y measurements feet mein enter karein.
-Har corner ka X aur Y coordinate chahiye.
-1 Bigha mein kitne Bissa hote hain, woh bhi set karein.
-</p>
+ extra=`
+ <p>Square Feet khud calculate hoga. Sirf khet ki naap bharein.</p>
 
-<select id="khet_sides">
-<option value="4">4 corners</option>
-<option value="5">5 corners</option>
-</select>
+ <select id="khet_mode" onchange="changeKhetMode()">
+  <option value="rectangle">Seedha khet (Length × Width)</option>
+  <option value="polygon">Tedha / Irregular khet (4 ya 5 corners)</option>
+ </select>
 
-<div id="khet_fields"></div>
+ <div id="khet_rectangle">
+  <input id="khet_length" type="number" min="0" step="any" placeholder="Length (feet)">
+  <input id="khet_width" type="number" min="0" step="any" placeholder="Width (feet)">
+ </div>
 
-<input type="number" step="any" id="khet_bissa"
-placeholder="1 Bigha = kitne Bissa?">
+ <div id="khet_polygon" class="hidden">
+  <select id="khet_sides" onchange="renderKhetCoordinateFields()">
+   <option value="4">4 Corners</option>
+   <option value="5">5 Corners</option>
+  </select>
 
-<input type="number" step="any" id="khet_sqftbissa"
-placeholder="1 Bissa = kitne sq ft? (local value)">
+  <div id="khet_coordinate_fields"></div>
 
-<button onclick="runTool('khet')">Calculate Khet Area</button>
-<div class="result" id="khet_result"></div>
-`;
+  <p>Har corner ka X,Y coordinate feet mein likhein. Boundary ke order mein points bharein.</p>
+ </div>
 
-}
+ <details style="margin:10px 0;color:var(--muted)">
+  <summary>Local Bigha-Bissa conversion (default values)</summary>
 
-else if(t.custom==="house"){
+  <input id="khet_bissa_per_bigha"
+   type="number" min="1" value="20"
+   placeholder="1 Bigha mein kitne Bissa?">
 
-extra=`
-<p class="small-note">
-Built-up area, floors aur approximate construction rate enter karein.
-</p>
+  <input id="khet_sqft_per_bissa"
+   type="number" min="1" value="1361.25"
+   placeholder="1 Bissa mein kitne Square Feet?">
 
-<input type="number" step="any" id="house_area"
-placeholder="Built-up Area (sq ft)">
+  <small>
+  Default estimate: 1 Bigha = 20 Bissa;
+  1 Bissa = 1,361.25 sq ft.
+  Apne area ka local maan set kar sakte hain.
+  </small>
+ </details>
 
-<input type="number" step="1" id="house_floors"
-placeholder="Number of Floors">
+ <button onclick="runTool('khet')">Calculate Khet Area</button>
 
-<input type="number" step="any" id="house_rate"
-placeholder="Construction Rate (₹ per sq ft)">
+ <div class="result" id="khet_result"></div>
 
-<button onclick="runTool('house')">Estimate Cost</button>
-<div class="result" id="house_result"></div>
-`;
+ <button class="secondary copy-result-btn"
+ onclick="copyResult('khet')">📋 Copy Result</button>
+ `;
 
-}
+ }
 
-else if(t.custom==="stopwatch"){
+ else if(t.custom==="stopwatch"){
 
-extra=`
-<div class="result" id="${t.id}_result">00:00:00</div>
-<button onclick="startStopwatch('${t.id}')">Start</button>
-<button class="secondary" onclick="stopStopwatch()">Stop</button>
-<button class="secondary" onclick="resetStopwatch('${t.id}')">Reset</button>
-`;
+ extra=`
+ <div class="result" id="${t.id}_result">00:00:00</div>
+ <button onclick="startStopwatch('${t.id}')">Start</button>
+ <button class="secondary" onclick="stopStopwatch()">Stop</button>
+ <button class="secondary" onclick="resetStopwatch('${t.id}')">Reset</button>
+ `;
 
-}
+ }
 
-else if(t.custom==="timer"){
+ else if(t.custom==="timer"){
 
-extra=`
-<div class="result" id="${t.id}_result">00:00</div>
-<button onclick="startTimer('${t.id}')">Start Timer</button>
-<button class="secondary" onclick="stopTimer()">Stop</button>
-`;
+ extra=`
+ <div class="result" id="${t.id}_result">00:00</div>
+ <button onclick="startTimer('${t.id}')">Start Timer</button>
+ <button class="secondary" onclick="stopTimer()">Stop</button>
+ `;
 
-}
+ }
 
-else if(t.custom==="calendar"){
+ else if(t.custom==="calendar"){
 
-extra=`
-<input type="month" id="calendar_month">
-<div class="result" id="calendar_result"></div>
-`;
+ extra=`
+ <input type="month" id="calendar_month">
+ <div class="result" id="calendar_result"></div>
+ `;
 
-}
+ }
 
-else{
+ else{
 
-extra=`
-<button onclick="runTool('${t.id}')">Calculate / Generate</button>
-<div class="result" id="${t.id}_result"></div>
-`;
+ extra=`
+ <button onclick="runTool('${t.id}')">Calculate / Generate</button>
+ <div class="result" id="${t.id}_result"></div>
+ <button class="secondary copy-result-btn"
+ onclick="copyResult('${t.id}')">📋 Copy Result</button>
+ `;
 
-}
+ }
 
-return `
-<article class="tool" data-tool="${t.id}" data-category="${t.cat}">
+ return `
+ <article class="tool" data-tool="${t.id}" data-category="${t.cat}">
 
-<div class="tool-top">
-<h3>${t.icon} ${t.name}</h3>
+ <button class="fav-toggle"
+ onclick="toggleFavourite('${t.id}')">
+ ${getStoredList("kahFavourites").includes(t.id)?"★ Saved":"☆ Favourite"}
+ </button>
 
-<button class="fav-btn" type="button"
-aria-label="Favourite ${t.name}"
-onclick="toggleFavourite('${t.id}')">☆</button>
-</div>
+ <h3>${t.icon} ${t.name}</h3>
 
-${fields}
-${extra}
+ ${fields}
 
-${["stopwatch","timer","calendar","khet","house"].includes(t.custom)?"":`
-<div class="tool-actions">
-<button class="secondary" type="button"
-onclick="copyResult('${t.id}')">
-📋 Copy Result
-</button>
-</div>
-`}
+ ${extra}
 
-</article>
-`;
+ </article>
+ `;
 
-}).join("");
+ }).join("");
 
-const month=$("calendar_month");
+ const month=$("calendar_month");
 
-if(month){
-month.value=new Date().toISOString().slice(0,7);
-month.addEventListener("change",renderCalendar);
-renderCalendar();
-}
+ if(month){
+ month.value=new Date().toISOString().slice(0,7);
+ month.addEventListener("change",renderCalendar);
+ renderCalendar();
+ }
 
-const sides=$("khet_sides");
-
-if(sides){
-sides.addEventListener("change",renderKhetFields);
-renderKhetFields();
-}
-
-renderFeatureGrids();
 }
 
 function setCategory(cat){
 
-activeCategory=cat;
+ activeCategory=cat;
 
-document.querySelectorAll(".filter-btn").forEach(b=>{
-b.classList.toggle("active",b.dataset.cat===cat);
-});
+ document.querySelectorAll(".filter-btn").forEach(b=>{
+ b.classList.toggle("active",b.dataset.cat===cat);
+ });
 
-filterTools();
+ filterTools();
 
-$("calculatorSection").scrollIntoView({behavior:"smooth"});
+ $("calculatorSection").scrollIntoView({behavior:"smooth"});
 }
 
 function filterTools(){
 
-let q=$("searchInput").value.toLowerCase().trim();
-let count=0;
+ let q=$("searchInput").value.toLowerCase().trim();
+ let count=0;
 
-document.querySelectorAll("#toolsGrid .tool").forEach(el=>{
+ document.querySelectorAll("#toolsGrid .tool").forEach(el=>{
 
-let cat=activeCategory==="all"||el.dataset.category===activeCategory;
+  let cat=activeCategory==="all"||el.dataset.category===activeCategory;
 
-let search=el.innerText.toLowerCase().includes(q)||el.dataset.tool.includes(q);
+  let search=el.innerText.toLowerCase().includes(q)||
+  el.dataset.tool.toLowerCase().includes(q);
 
-let show=cat&&search;
+  let show=cat&&search;
 
-el.classList.toggle("hidden",!show);
+  el.classList.toggle("hidden",!show);
 
-if(show)count++;
+  if(show)count++;
 
-});
+ });
 
-$("noResults").classList.toggle("hidden",count!==0);
+ document.querySelectorAll("#creativeToolsGrid .creative-tool").forEach(el=>{
+
+  let search=el.innerText.toLowerCase().includes(q)||
+  el.dataset.tool.toLowerCase().includes(q);
+
+  let show=search&&(activeCategory==="all"||activeCategory==="creative");
+
+  el.classList.toggle("hidden",!show);
+
+  if(show)count++;
+
+ });
+
+ $("noResults").classList.toggle("hidden",count!==0);
+
 }
 
 function runTool(id){
 
-let t=tools.find(x=>x.id===id);
-let result=$(id+"_result");
+ let t=tools.find(x=>x.id===id);
+ let result=$(id+"_result");
 
-if(!t||!result)return;
+ try{
 
-recordRecent(id);
+ if(t.custom){
 
-try{
+ let val=$(id+"_text")?.value||"";
 
-if(t.custom){
+ if(t.custom==="case"){
 
-let val=$(id+"_text")?.value||"";
+ result.innerHTML=`Uppercase:<br>${escapeHTML(val.toUpperCase())}<br><br>Lowercase:<br>${escapeHTML(val.toLowerCase())}`;
 
-if(t.custom==="khet"){
+ }
 
-const count=Number($("khet_sides").value);
-const bissa=Number($("khet_bissa").value);
-const sqftPerBissa=Number($("khet_sqftbissa").value);
+ else if(t.custom==="spaces"){
 
-if(!bissa||bissa<=0)
-throw new Error("Please enter how many Bissa make 1 Bigha.");
+ result.textContent=val.replace(/\s+/g," ").trim();
 
-if(!sqftPerBissa||sqftPerBissa<=0)
-throw new Error("Please enter the local square feet value of 1 Bissa.");
+ }
 
-let pts=[];
+ else if(t.custom==="reverse"){
 
-for(let i=1;i<=count;i++){
+ result.textContent=[...val].reverse().join("");
 
-let xs=$("khet_x"+i).value;
-let ys=$("khet_y"+i).value;
+ }
 
-if(xs===""||ys==="")
-throw new Error("Please enter X and Y for every corner.");
+ else if(t.custom==="qr"){
 
-pts.push([Number(xs),Number(ys)]);
+ if(!val.trim()) throw 1;
 
-}
+ result.innerHTML="";
 
-let sum=0;
+ if(typeof QRCode==="undefined")
+ throw new Error("QR library could not load. Check your internet connection.");
 
-for(let i=0;i<count;i++){
+ new QRCode(result,{text:val,width:180,height:180});
 
-let a=pts[i];
-let b=pts[(i+1)%count];
+ }
 
-sum+=a[0]*b[1]-b[0]*a[1];
+ else if(t.custom==="khet"){
 
-}
+ let sqft=0;
 
-let sqft=Math.abs(sum)/2;
+ const mode=$("khet_mode").value;
 
-if(sqft<=0)
-throw new Error("These coordinates do not form a valid area.");
+ if(mode==="rectangle"){
 
-let bissaCount=sqft/sqftPerBissa;
-let bigha=bissaCount/bissa;
+  const length=Number($("khet_length").value);
+  const width=Number($("khet_width").value);
 
-result.innerHTML=`
-Area: ${sqft.toFixed(2)} sq ft
-<br>
-${(sqft/9).toFixed(2)} sq yard
-<br>
-Approx. Bissa: ${bissaCount.toFixed(3)}
-<br>
-Approx. Bigha: ${bigha.toFixed(4)}
-<br>
-<small>
-Conversion uses your values:
-1 Bissa = ${sqftPerBissa} sq ft;
-1 Bigha = ${bissa} Bissa.
-</small>
-`;
+  if(!$("khet_length").value||
+     !$("khet_width").value||
+     length<=0||width<=0)
+     throw new Error("Length aur Width feet mein bharein.");
 
-}
+  sqft=length*width;
 
-else if(t.custom==="house"){
+ }else{
 
-let a=Number($("house_area").value);
-let f=Number($("house_floors").value);
-let r=Number($("house_rate").value);
+  const count=Number($("khet_sides").value);
+  const pts=[];
 
-if(!a||!f||!r||a<=0||f<=0||r<=0||!Number.isInteger(f))
-throw new Error("Please enter valid area, whole number of floors and rate.");
+  for(let i=1;i<=count;i++){
 
-result.innerHTML=`
-Total Built-up Area: ${(a*f).toFixed(2)} sq ft
-<br>
-Estimated Construction Cost:
-₹${(a*f*r).toLocaleString("en-IN",{maximumFractionDigits:2})}
-<br>
-<small>
-Estimate only; actual cost depends on materials, labour, design and location.
-</small>
-`;
+   const x=$("khet_x"+i).value;
+   const y=$("khet_y"+i).value;
 
-}
+   if(x===""||y==="")
+   throw new Error("Har corner ke X aur Y coordinates bharein.");
 
-else if(t.custom==="case"){
+   pts.push([Number(x),Number(y)]);
 
-result.innerHTML=`
-Uppercase:<br>${escapeHTML(val.toUpperCase())}
-<br><br>
-Lowercase:<br>${escapeHTML(val.toLowerCase())}
-`;
+  }
 
-}
+  let twice=0;
 
-else if(t.custom==="spaces"){
+  for(let i=0;i<pts.length;i++){
 
-result.textContent=val.replace(/\s+/g," ").trim();
+   const j=(i+1)%pts.length;
 
-}
+   twice+=pts[i][0]*pts[j][1]-pts[j][0]*pts[i][1];
 
-else if(t.custom==="reverse"){
+  }
 
-result.textContent=[...val].reverse().join("");
+  sqft=Math.abs(twice)/2;
 
-}
+  if(!Number.isFinite(sqft)||sqft<=0)
+  throw new Error("Coordinates check karein; area calculate nahi hua.");
 
-else if(t.custom==="qr"){
+ }
 
-if(!val.trim())
-throw new Error("Please enter text or a website link.");
+ const bissaPerBigha=Number($("khet_bissa_per_bigha").value);
+ const sqftPerBissa=Number($("khet_sqft_per_bissa").value);
 
-result.innerHTML="";
+ if(bissaPerBigha<=0||sqftPerBissa<=0)
+ throw new Error("Bigha-Bissa conversion valid rakhein.");
 
-if(typeof QRCode==="undefined")
-throw new Error("QR library could not load. Check your internet connection.");
+ const totalBissa=sqft/sqftPerBissa;
+ const totalBigha=totalBissa/bissaPerBigha;
 
-new QRCode(result,{text:val,width:180,height:180});
+ const wholeBigha=Math.floor(totalBigha);
+ const remainingBissa=totalBissa-wholeBigha*bissaPerBigha;
 
-}
+ result.innerHTML=`
+ Area: ${sqft.toFixed(2)} Square Feet<br>
+ Area: ${(sqft/9).toFixed(2)} Square Yards<br>
+ Area: ${(sqft*0.092903).toFixed(2)} m²<br>
+ Total: ${totalBissa.toFixed(3)} Bissa<br>
+ Total: ${totalBigha.toFixed(4)} Bigha<br>
+ ${wholeBigha} Bigha ${remainingBissa.toFixed(3)} Bissa<br>
+ <small>
+ Square Feet automatically calculate hua.
+ Conversion: 1 Bigha = ${bissaPerBigha} Bissa;
+ 1 Bissa = ${sqftPerBissa} sq ft.
+ Local conversion jagah ke hisaab se badal sakta hai.
+ </small>
+ `;
 
-else if(t.custom==="password"){
+ }
 
-let length=Number($(id+"_length").value);
+ else if(t.custom==="password"){
 
-if(!Number.isInteger(length)||length<8||length>64)
-throw new Error("Enter password length between 8 and 64.");
+ let length=Number($(id+"_length").value);
 
-let chars="ABCDEFGHJKLMNPQRSTUVWXYZabcdefghijkmnopqrstuvwxyz23456789!@#$%&*";
+ if(!Number.isInteger(length)||length<8||length>64)
+ throw 1;
 
-let bytes=new Uint32Array(length);
+ let chars="ABCDEFGHJKLMNPQRSTUVWXYZabcdefghijkmnopqrstuvwxyz23456789!@#$%&*";
 
-crypto.getRandomValues(bytes);
+ let bytes=new Uint32Array(length);
 
-result.textContent=Array.from(bytes,x=>chars[x%chars.length]).join("");
+ crypto.getRandomValues(bytes);
 
-}
+ let password=Array.from(bytes,x=>chars[x%chars.length]).join("");
 
-return;
+ result.textContent=password;
 
-}
+ }
 
-let v={};
+ recordRecent(id);
 
-t.fields.forEach(f=>{
+ return;
 
-let el=$(id+"_"+f[0]);
+ }
 
-if(!el||el.value==="")
-throw new Error("Please fill in all fields.");
+ let v={};
 
-v[f[0]]=f[2]==="text"||
-f[2]==="textarea"||
-f[2]==="date"||
-f[2]==="time"
-?el.value:Number(el.value);
+ t.fields.forEach(f=>{
 
-if(typeof v[f[0]]==="number"&&!Number.isFinite(v[f[0]]))
-throw new Error("Please enter valid numbers.");
+ let el=$(id+"_"+f[0]);
 
-});
+ if(!el || el.value==="") throw 1;
 
-result.innerHTML=t.calc(v);
+ v[f[0]]=f[2]==="text" ||
+ f[2]==="textarea" ||
+ f[2]==="date" ||
+ f[2]==="time"
+ ?el.value:Number(el.value);
 
-}catch(e){
+ if(typeof v[f[0]]==="number" &&
+ !Number.isFinite(v[f[0]])) throw 1;
 
-result.textContent=e instanceof Error?e.message:"Please enter valid values.";
+ });
 
-}
+ result.innerHTML=t.calc(v);
+
+ recordRecent(id);
+
+ }catch(e){
+
+ result.textContent=e instanceof Error?
+ e.message:"Please enter valid values.";
+
+ }
 
 }
 
 function escapeHTML(s){
 
-return s.replace(/[&<>"']/g,c=>({
-"&":"&amp;",
-"<":"&lt;",
-">":"&gt;",
-'"':"&quot;",
-"'":"&#39;"
-}[c]));
+ return s.replace(/[&<>"']/g,c=>({
+ "&":"&amp;",
+ "<":"&lt;",
+ ">":"&gt;",
+ '"':"&quot;",
+ "'":"&#39;"
+ }[c]));
 
 }
 
 function startStopwatch(id){
 
-if(stopwatchInterval)return;
+ if(stopwatchInterval) return;
 
-stopwatchInterval=setInterval(()=>{
-stopwatchSeconds++;
-updateStopwatch(id);
-},1000);
+ stopwatchInterval=setInterval(()=>{
+
+ stopwatchSeconds++;
+
+ updateStopwatch(id);
+
+ },1000);
 
 }
 
 function stopStopwatch(){
 
-clearInterval(stopwatchInterval);
-stopwatchInterval=null;
+ clearInterval(stopwatchInterval);
+ stopwatchInterval=null;
 
 }
 
 function resetStopwatch(id){
 
-stopStopwatch();
-stopwatchSeconds=0;
-updateStopwatch(id);
+ stopStopwatch();
+
+ stopwatchSeconds=0;
+
+ updateStopwatch(id);
 
 }
 
 function updateStopwatch(id){
 
-let h=Math.floor(stopwatchSeconds/3600);
-let m=Math.floor(stopwatchSeconds%3600/60);
-let s=stopwatchSeconds%60;
+ let h=Math.floor(stopwatchSeconds/3600);
+ let m=Math.floor(stopwatchSeconds%3600/60);
+ let s=stopwatchSeconds%60;
 
-$(id+"_result").textContent=
-[h,m,s].map(x=>String(x).padStart(2,"0")).join(":");
+ $(id+"_result").textContent=
+ [h,m,s].map(x=>String(x).padStart(2,"0")).join(":");
 
 }
 
 function startTimer(id){
 
-let input=$(id+"_minutes").value;
-let mins=Number(input);
+ let input=$(id+"_minutes").value;
+ let mins=Number(input);
 
-if(!input||mins<=0||mins>1440||!Number.isFinite(mins)){
-$(id+"_result").textContent="Enter valid minutes (1-1440).";
-return;
-}
+ if(!input || mins<=0 || mins>1440 || !Number.isFinite(mins)){
 
-stopTimer();
+ $(id+"_result").textContent="Enter valid minutes (1-1440).";
+ return;
 
-timerSeconds=Math.floor(mins*60);
-updateTimer(id);
+ }
 
-timerInterval=setInterval(()=>{
+ stopTimer();
 
-timerSeconds--;
-updateTimer(id);
+ timerSeconds=Math.floor(mins*60);
 
-if(timerSeconds<=0){
-stopTimer();
-alert("Time is up!");
-}
+ updateTimer(id);
 
-},1000);
+ timerInterval=setInterval(()=>{
+
+ timerSeconds--;
+
+ updateTimer(id);
+
+ if(timerSeconds<=0){
+
+ stopTimer();
+
+ alert("Time is up!");
+
+ }
+
+ },1000);
 
 }
 
 function stopTimer(){
 
-clearInterval(timerInterval);
-timerInterval=null;
+ clearInterval(timerInterval);
+ timerInterval=null;
 
 }
 
 function updateTimer(id){
 
-let m=Math.floor(timerSeconds/60);
-let s=timerSeconds%60;
+ let m=Math.floor(timerSeconds/60);
+ let s=timerSeconds%60;
 
-$(id+"_result").textContent=
-`${String(m).padStart(2,"0")}:${String(s).padStart(2,"0")}`;
+ $(id+"_result").textContent=
+ `${String(m).padStart(2,"0")}:${String(s).padStart(2,"0")}`;
 
 }
 
 function renderCalendar(){
 
-let val=$("calendar_month").value;
-if(!val)return;
+ let val=$("calendar_month").value;
 
-let [y,m]=val.split("-").map(Number);
+ if(!val)return;
 
-let first=new Date(y,m-1,1).getDay();
-let days=new Date(y,m,0).getDate();
+ let [y,m]=val.split("-").map(Number);
 
-let html="<div style='display:grid;grid-template-columns:repeat(7,1fr);gap:5px;text-align:center'>";
+ let first=new Date(y,m-1,1).getDay();
+ let days=new Date(y,m,0).getDate();
 
-["S","M","T","W","T","F","S"].forEach(x=>{
-html+=`<b>${x}</b>`;
-});
+ let html="<div style='display:grid;grid-template-columns:repeat(7,1fr);gap:5px;text-align:center'>";
 
-for(let i=0;i<first;i++)
-html+="<span></span>";
+ ["S","M","T","W","T","F","S"].forEach(x=>{
+ html+=`<b>${x}</b>`;
+ });
 
-for(let d=1;d<=days;d++){
+ for(let i=0;i<first;i++)html+="<span></span>";
 
-html+=`
-<span style="padding:8px;background:var(--input);border-radius:6px">
-${d}
-</span>
-`;
+ for(let d=1;d<=days;d++){
+
+ html+=`<span style="padding:8px;background:var(--input);border-radius:6px">${d}</span>`;
+
+ }
+
+ html+="</div>";
+
+ $("calendar_result").innerHTML=html;
 
 }
 
-html+="</div>";
+const getStoredList=(key)=>{
 
-$("calendar_result").innerHTML=html;
+ try{
+ return JSON.parse(localStorage.getItem(key)||"[]");
+ }catch(e){
+ return [];
+ }
+
+};
+
+function toggleFavourite(id){
+
+ let list=getStoredList("kahFavourites");
+
+ list=list.includes(id)?
+ list.filter(x=>x!==id):
+ [...list,id];
+
+ localStorage.setItem("kahFavourites",JSON.stringify(list));
+
+ renderTools();
+ renderCreativeTools();
+ renderSavedPanel("favourites");
+
+}
+
+function recordRecent(id){
+
+ let list=getStoredList("kahRecentlyUsed").filter(x=>x!==id);
+
+ list.unshift(id);
+
+ localStorage.setItem("kahRecentlyUsed",JSON.stringify(list.slice(0,8)));
+
+ renderSavedPanel("recent");
+
+}
+
+function renderSavedPanel(mode){
+
+ const panel=$("savedToolsPanel");
+ const grid=$("savedToolsGrid");
+ const title=$("savedToolsTitle");
+
+ if(!panel||!grid)return;
+
+ let ids=mode==="favourites"?
+ getStoredList("kahFavourites"):
+ getStoredList("kahRecentlyUsed");
+
+ title.textContent=mode==="favourites"?
+ "⭐ Favourite Tools":
+ "🕘 Recently Used";
+
+ let chosen=ids.map(findAnyTool).filter(Boolean);
+
+ panel.classList.remove("hidden");
+
+ grid.innerHTML=chosen.length?
+ chosen.map(t=>`
+ <article class="tool">
+ <h3>${t.icon} ${t.name}</h3>
+ <button onclick="jumpToTool('${t.id}')">Open Tool</button>
+ </article>
+ `).join(""):
+
+ "<p>No tools here yet. Use the ☆ Favourite button on any tool.";
+
+}
+
+function jumpToTool(id){
+
+ $("savedToolsPanel").classList.add("hidden");
+
+ activeCategory="all";
+
+ document.querySelectorAll(".filter-btn").forEach(b=>
+ b.classList.remove("active")
+ );
+
+ filterTools();
+
+ let el=document.querySelector(`[data-tool="${id}"]`);
+
+ if(el){
+
+ el.classList.remove("hidden");
+
+ el.scrollIntoView({
+ behavior:"smooth",
+ block:"center"
+ });
+
+ }
+
+}
+
+async function copyResult(id){
+
+ const el=$(id+"_result");
+
+ if(!el||!el.innerText.trim()){
+
+ showToast("पहले result calculate करें.");
+
+ return;
+
+ }
+
+ try{
+
+ await navigator.clipboard.writeText(el.innerText);
+
+ showToast("Result copied!");
+
+ }catch(e){
+
+ showToast("Copy not supported in this browser.");
+
+ }
+
+}
+
+let installPromptEvent=null;
+
+window.addEventListener("beforeinstallprompt",e=>{
+
+ e.preventDefault();
+
+ installPromptEvent=e;
+
+});
+
+async function installWebsite(){
+
+ if(installPromptEvent){
+
+ installPromptEvent.prompt();
+
+ await installPromptEvent.userChoice;
+
+ installPromptEvent=null;
+
+ }else{
+
+ showToast("Browser menu खोलें और 'Install app' या 'Add to Home Screen' चुनें.");
+
+ }
 
 }
 
 function showToast(message){
 
-let t=$("toast");
+ let t=$("toast");
 
-t.textContent=message;
-t.classList.remove("show");
+ t.textContent=message;
 
-void t.offsetWidth;
+ t.classList.remove("show");
 
-t.classList.add("show");
+ void t.offsetWidth;
 
-clearTimeout(window.toastTimer);
+ t.classList.add("show");
 
-window.toastTimer=setTimeout(()=>{
-t.classList.remove("show");
-},3500);
+ clearTimeout(window.toastTimer);
+
+ window.toastTimer=setTimeout(()=>{
+
+ t.classList.remove("show");
+
+ },3500);
 
 }
 
 function enterWebsite(name){
 
-name=name.trim();
+ name=name.trim();
 
-if(!name){
-$("welcomeError").textContent="Please enter your name.";
-return;
-}
+ if(!name){
 
-// Name is used only for the current visit.
-// It is NOT saved in Local Storage.
+ $("welcomeError").textContent="Please enter your name.";
 
-$("welcomeOverlay").classList.add("hidden");
+ return;
 
-$("changeNameBtn").textContent="👤 "+name+" · Change";
+ }
 
-showToast("🙏 Namaste, "+name+"! Welcome to KAAMKAAJ HUB 🚀");
+ $("welcomeOverlay").classList.add("hidden");
+
+ $("changeNameBtn").textContent="👤 "+name+" · Change";
+
+ showToast("🙏 Namaste, "+name+"! Welcome to KAAMKAAJ HUB 🚀");
 
 }
 
 function toggleTheme(){
 
-document.body.classList.toggle("light");
+ document.body.classList.toggle("light");
 
-let light=document.body.classList.contains("light");
+ let light=document.body.classList.contains("light");
 
-localStorage.setItem("kahTheme",light?"light":"dark");
+ localStorage.setItem("kahTheme",light?"light":"dark");
 
-$("themeBtn").textContent=light?"🌙":"☀️";
+ $("themeBtn").textContent=light?"🌙":"☀️";
 
 }
 
 function applyLanguage(){
 
-currentLanguage=$("languageSelect").value;
+ currentLanguage=$("languageSelect").value;
 
-localStorage.setItem("kahLanguage",currentLanguage);
+ localStorage.setItem("kahLanguage",currentLanguage);
 
 }
 
 document.addEventListener("DOMContentLoaded",()=>{
 
-renderCategories();
-renderFilters();
-renderTools();
-renderFeatureGrids();
+ renderCategories();
 
-$("languageSelect").value=currentLanguage;
+ renderFilters();
 
-if(localStorage.getItem("kahTheme")==="light"){
+ renderCreativeTools();
 
-document.body.classList.add("light");
-$("themeBtn").textContent="🌙";
+ renderTools();
 
-}
+ renderKhetCoordinateFields();
 
-// Always ask for the visitor's name on every page load.
+ $("languageSelect").value=currentLanguage;
 
-localStorage.removeItem("kahVisitorName");
+ if(localStorage.getItem("kahTheme")==="light"){
 
-$("welcomeOverlay").classList.remove("hidden");
-$("changeNameBtn").textContent="👤 Guest";
+ document.body.classList.add("light");
 
-$("welcomeForm").addEventListener("submit",e=>{
+ $("themeBtn").textContent="🌙";
 
-e.preventDefault();
-enterWebsite($("visitorName").value);
+ }
 
-});
+ localStorage.removeItem("kahVisitorName");
 
-$("changeNameBtn").onclick=()=>{
+ $("welcomeOverlay").classList.remove("hidden");
 
-$("welcomeOverlay").classList.remove("hidden");
-$("visitorName").value="";
-$("welcomeError").textContent="";
-$("visitorName").focus();
+ $("changeNameBtn").textContent="👤 Guest";
 
-};
+ $("welcomeForm").addEventListener("submit",e=>{
 
-$("themeBtn").onclick=toggleTheme;
-$("languageSelect").onchange=applyLanguage;
+ e.preventDefault();
 
-$("searchInput").oninput=filterTools;
-$("searchBtn").onclick=filterTools;
+ enterWebsite($("visitorName").value);
 
-window.addEventListener("beforeinstallprompt",e=>{
+ });
 
-e.preventDefault();
-window.deferredInstallPrompt=e;
-$("installBtn").hidden=false;
+ $("changeNameBtn").onclick=()=>{
 
-});
+ $("welcomeOverlay").classList.remove("hidden");
 
-$("installBtn").onclick=async()=>{
+ $("visitorName").value="";
 
-if(!window.deferredInstallPrompt){
+ $("welcomeError").textContent="";
 
-showToast("Browser menu se Install App / Add to Home Screen choose karein.");
-return;
+ $("visitorName").focus();
 
-}
+ };
 
-window.deferredInstallPrompt.prompt();
+ $("themeBtn").onclick=toggleTheme;
 
-await window.deferredInstallPrompt.userChoice;
+ $("languageSelect").onchange=applyLanguage;
 
-window.deferredInstallPrompt=null;
-$("installBtn").hidden=true;
+ $("searchInput").oninput=filterTools;
 
-};
+ $("searchBtn").onclick=filterTools;
+
+ $("installBtn").onclick=installWebsite;
+
+ $("showFavBtn").onclick=()=>renderSavedPanel("favourites");
+
+ $("showRecentBtn").onclick=()=>renderSavedPanel("recent");
+
+ $("showPopularBtn").onclick=()=>{
+
+ $("savedToolsTitle").textContent="🔥 Popular Tools";
+
+ const ids=["percentage","age","discount","fuel","marks","gst"];
+
+ $("savedToolsPanel").classList.remove("hidden");
+
+ $("savedToolsGrid").innerHTML=ids
+ .map(id=>tools.find(t=>t.id===id))
+ .filter(Boolean)
+ .map(t=>`
+ <article class="tool">
+ <h3>${t.icon} ${t.name}</h3>
+ <button onclick="jumpToTool('${t.id}')">Open Tool</button>
+ </article>
+ `).join("");
+
+ };
+
+ $("showAllBtn").onclick=()=>{
+
+ $("savedToolsPanel").classList.add("hidden");
+
+ setCategory("all");
+
+ };
 
 });
 
 </script>
+
 </body>
 </html>
